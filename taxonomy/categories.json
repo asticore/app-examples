@@ -1,0 +1,21 @@
+{
+  "sections": [
+    { "id": "header", "label": "Header" },
+    { "id": "navigation", "label": "Navigation" },
+    { "id": "hero", "label": "Hero" },
+    { "id": "cards", "label": "Cards" },
+    { "id": "stats", "label": "Stats" },
+    { "id": "lists", "label": "Lists" },
+    { "id": "forms", "label": "Forms" },
+    { "id": "feedback", "label": "Feedback" }
+  ],
+  "screens": [
+    { "id": "onboarding", "label": "Onboarding" },
+    { "id": "auth", "label": "Auth" },
+    { "id": "home", "label": "Home" },
+    { "id": "shop", "label": "Shop" },
+    { "id": "profile", "label": "Profile" },
+    { "id": "social", "label": "Social" },
+    { "id": "booking", "label": "Booking" }
+  ]
+}

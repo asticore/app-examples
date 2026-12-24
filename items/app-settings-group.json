@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "section",
+  "meta": {
+    "slug": "app-settings-group",
+    "title": "Grouped settings rows with toggles",
+    "category": "lists",
+    "categoryLabel": "Lists",
+    "description": "Native preference list featuring switches for notifications, dark mode, and biometry.",
+    "tags": [
+      "lists",
+      "settings",
+      "toggle"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "settings-group"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Alignment\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppSettingsGroup() {\n    var push by remember { mutableStateOf(true) }\n    var digest by remember { mutableStateOf(false) }\n    var biometrics by remember { mutableStateOf(true) }\n    Column(Modifier.fillMaxWidth().padding(16.dp)) {\n        listOf(\n            Triple(\"Push notifications\", push) { v: Boolean -> push = v },\n            Triple(\"Weekly email digest\", digest) { v: Boolean -> digest = v },\n            Triple(\"Biometric unlock\", biometrics) { v: Boolean -> biometrics = v }\n        ).forEach { (label, checked, onChange) ->\n            Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {\n                Text(label, style = MaterialTheme.typography.bodyLarge)\n                Switch(checked = checked, onCheckedChange = onChange)\n            }\n            HorizontalDivider()\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppSettingsGroup: View {\n    @State private var push = true\n    @State private var digest = false\n    @State private var biometrics = true\n\n    var body: some View {\n        Form {\n            Section(\"Preferences\") {\n                Toggle(\"Push notifications\", isOn: $push)\n                Toggle(\"Weekly email digest\", isOn: $digest)\n                Toggle(\"Face ID unlock\", isOn: $biometrics)\n            }\n        }\n        .frame(height: 220)\n    }\n}"
+}

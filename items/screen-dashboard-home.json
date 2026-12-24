@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "screen",
+  "meta": {
+    "slug": "screen-dashboard-home",
+    "title": "Dashboard home screen",
+    "category": "home",
+    "categoryLabel": "Home",
+    "description": "Mobile home overview with greeting header, 2×2 KPI metrics, activity list, and bottom tab bar.",
+    "tags": [
+      "home",
+      "dashboard",
+      "screen"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "screen-dashboard"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.lazy.LazyColumn\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@OptIn(ExperimentalMaterial3Api::class)\n@Composable\nfun DashboardHomeScreen() {\n    Scaffold(\n        topBar = { TopAppBar(title = { Text(\"Good morning, Alex\") }) },\n        bottomBar = { AppBottomTabBar() }\n    ) { pad ->\n        LazyColumn(Modifier.fillMaxSize().padding(pad), contentPadding = PaddingValues(bottom = 24.dp)) {\n            item { AppKpiGrid() }\n            item { AppHeroBanner() }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct DashboardHomeScreen: View {\n    var body: some View {\n        NavigationStack {\n            ScrollView {\n                VStack(spacing: 8) {\n                    AppKpiGrid()\n                    AppHeroBanner()\n                }\n            }\n            .navigationTitle(\"Good morning, Alex\")\n        }\n    }\n}"
+}

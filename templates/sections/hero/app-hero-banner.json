@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "app-hero-banner",
+    "kind": "section",
+    "category": "hero",
+    "title": "Featured promo hero banner card",
+    "description": "Rounded mobile hero banner with eyebrow label, headline, subtitle, and primary action button.",
+    "tags": [
+      "hero",
+      "banner",
+      "cta"
+    ]
+  },
+  "preview": {
+    "layout": "hero-banner"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppHeroBanner(onExplore: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth().padding(16.dp),\n        shape = RoundedCornerShape(20.dp),\n        color = MaterialTheme.colorScheme.primary\n    ) {\n        Column(Modifier.padding(22.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {\n            Text(\"SPRING RELEASE\", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.8f))\n            Text(\"Build native screens faster\", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onPrimary)\n            Text(\"Kotlin & SwiftUI patterns ready to drop into your app.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.9f))\n            Spacer(Modifier.height(6.dp))\n            Button(\n                onClick = onExplore,\n                colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.surface, contentColor = MaterialTheme.colorScheme.primary)\n            ) {\n                Text(\"Explore kit\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppHeroBanner: View {\n    var onExplore: () -> Void = {}\n\n    var body: some View {\n        VStack(alignment: .leading, spacing: 8) {\n            Text(\"SPRING RELEASE\")\n                .font(.caption.weight(.bold))\n                .foregroundStyle(.white.opacity(0.8))\n            Text(\"Build native screens faster\")\n                .font(.title2.weight(.bold))\n                .foregroundStyle(.white)\n            Text(\"Kotlin & SwiftUI patterns ready to drop into your app.\")\n                .font(.subheadline)\n                .foregroundStyle(.white.opacity(0.9))\n            Button(\"Explore kit\", action: onExplore)\n                .buttonStyle(.borderedProminent)\n                .tint(.white)\n                .foregroundStyle(Color.accentColor)\n                .padding(.top, 6)\n        }\n        .padding(22)\n        .frame(maxWidth: .infinity, alignment: .leading)\n        .background(Color.accentColor, in: RoundedRectangle(cornerRadius: 20, style: .continuous))\n        .padding(16)\n    }\n}"
+}

@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "section",
+  "meta": {
+    "slug": "app-product-card",
+    "title": "Mobile product card with rating",
+    "category": "cards",
+    "categoryLabel": "Cards",
+    "description": "Elevated product tile displaying photo placeholder, star rating, price, and Add button.",
+    "tags": [
+      "cards",
+      "product",
+      "shop"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "product-card"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Alignment\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppProductCard(\n    title: String = \"Studio Headphones\",\n    price: String = \"$189\",\n    rating: String = \"4.9\",\n    onAdd: () -> Unit = {}\n) {\n    ElevatedCard(\n        modifier = Modifier.fillMaxWidth().padding(16.dp),\n        shape = RoundedCornerShape(16.dp)\n    ) {\n        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {\n            Surface(Modifier.fillMaxWidth().height(130.dp), shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.secondaryContainer) {}\n            Text(title, style = MaterialTheme.typography.titleMedium)\n            Text(\"★ $rating (128 reviews)\", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {\n                Text(price, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.primary)\n                FilledTonalButton(onClick = onAdd) { Text(\"Add\") }\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppProductCard: View {\n    var title: String = \"Studio Headphones\"\n    var price: String = \"$189\"\n    var rating: String = \"4.9\"\n    var onAdd: () -> Void = {}\n\n    var body: some View {\n        VStack(alignment: .leading, spacing: 8) {\n            RoundedRectangle(cornerRadius: 12, style: .continuous)\n                .fill(Color.secondary.opacity(0.18))\n                .frame(height: 130)\n            Text(title)\n                .font(.headline)\n            Text(\"★ \\(rating) (128 reviews)\")\n                .font(.caption)\n                .foregroundStyle(.secondary)\n            HStack {\n                Text(price)\n                    .font(.title3.weight(.bold))\n                    .foregroundStyle(Color.accentColor)\n                Spacer()\n                Button(\"Add\", action: onAdd)\n                    .buttonStyle(.borderedProminent)\n                    .controlSize(.small)\n            }\n        }\n        .padding(14)\n        .background(.background, in: RoundedRectangle(cornerRadius: 16, style: .continuous))\n        .shadow(color: .black.opacity(0.08), radius: 8, y: 4)\n        .padding(16)\n    }\n}"
+}

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "screen-appointment-booking",
+    "kind": "screen",
+    "category": "booking",
+    "title": "Appointment booking screen",
+    "description": "Scheduling screen with selectable date strip, time slot chips, and Confirm Booking button.",
+    "tags": [
+      "booking",
+      "calendar",
+      "screen"
+    ]
+  },
+  "preview": {
+    "layout": "screen-booking"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppointmentBookingScreen(onConfirm: (String) -> Unit = {}) {\n    val slots = listOf(\"9:00 AM\", \"10:30 AM\", \"1:00 PM\", \"3:15 PM\")\n    var selected by remember { mutableStateOf(slots.first()) }\n    Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {\n        Text(\"Book appointment\", style = MaterialTheme.typography.headlineSmall)\n        Text(\"Thursday, May 14\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n        slots.chunked(2).forEach { row ->\n            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {\n                row.forEach { slot ->\n                    FilterChip(selected = selected == slot, onClick = { selected = slot }, label = { Text(slot) }, modifier = Modifier.weight(1f))\n                }\n            }\n        }\n        Spacer(Modifier.weight(1f))\n        Button(onClick = { onConfirm(selected) }, modifier = Modifier.fillMaxWidth().height(52.dp)) {\n            Text(\"Confirm $selected\")\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppointmentBookingScreen: View {\n    let slots = [\"9:00 AM\", \"10:30 AM\", \"1:00 PM\", \"3:15 PM\"]\n    @State private var selected = \"9:00 AM\"\n    var onConfirm: (String) -> Void = { _ -> }\n\n    var body: some View {\n        VStack(alignment: .leading, spacing: 16) {\n            Text(\"Book appointment\").font(.title2.weight(.bold))\n            Text(\"Thursday, May 14\").foregroundStyle(.secondary)\n            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {\n                ForEach(slots, id: \\.self) { slot in\n                    Button(slot) { selected = slot }\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 10)\n                        .background(selected == slot ? Color.accentColor : Color.secondary.opacity(0.12), in: RoundedRectangle(cornerRadius: 10))\n                        .foregroundStyle(selected == slot ? .white : .primary)\n                }\n            }\n            Spacer()\n            Button {\n                onConfirm(selected)\n            } label: {\n                Text(\"Confirm \\(selected)\").frame(maxWidth: .infinity).padding(.vertical, 8)\n            }\n            .buttonStyle(.borderedProminent)\n        }\n        .padding(20)\n    }\n}"
+}

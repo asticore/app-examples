@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "app-auth-form",
+    "kind": "section",
+    "category": "forms",
+    "title": "Email and password sign-in form",
+    "description": "Native form block with email input, masked password field, and full-width submit button.",
+    "tags": [
+      "forms",
+      "auth",
+      "login"
+    ]
+  },
+  "preview": {
+    "layout": "auth-form"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.input.PasswordVisualTransformation\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppAuthForm(onSubmit: (String, String) -> Unit = { _, _ -> }) {\n    var email by remember { mutableStateOf(\"\") }\n    var password by remember { mutableStateOf(\"\") }\n    Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n        OutlinedTextField(value = email, onValueChange = { email = it }, label = { Text(\"Email\") }, modifier = Modifier.fillMaxWidth(), singleLine = true)\n        OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text(\"Password\") }, visualTransformation = PasswordVisualTransformation(), modifier = Modifier.fillMaxWidth(), singleLine = true)\n        Button(onClick = { onSubmit(email, password) }, modifier = Modifier.fillMaxWidth().height(50.dp)) {\n            Text(\"Sign in\")\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppAuthForm: View {\n    @State private var email = \"\"\n    @State private var password = \"\"\n    var onSubmit: (String, String) -> Void = { _, _ -> }\n\n    var body: some View {\n        VStack(spacing: 12) {\n            TextField(\"Email\", text: $email)\n                .textContentType(.emailAddress)\n                .autocapitalization(.none)\n                .padding(12)\n                .background(.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 10))\n            SecureField(\"Password\", text: $password)\n                .padding(12)\n                .background(.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 10))\n            Button {\n                onSubmit(email, password)\n            } label: {\n                Text(\"Sign in\").frame(maxWidth: .infinity).padding(.vertical, 6)\n            }\n            .buttonStyle(.borderedProminent)\n        }\n        .padding(16)\n    }\n}"
+}

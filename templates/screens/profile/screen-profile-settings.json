@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "screen-profile-settings",
+    "kind": "screen",
+    "category": "profile",
+    "title": "Profile and settings screen",
+    "description": "User account screen combining avatar header, stats summary, and grouped preference toggles.",
+    "tags": [
+      "profile",
+      "settings",
+      "screen"
+    ]
+  },
+  "preview": {
+    "layout": "screen-profile"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.CircleShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Alignment\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ProfileSettingsScreen() {\n    Scaffold(topBar = { AppTopBar(title = \"Profile\") }) { pad ->\n        Column(Modifier.fillMaxSize().padding(pad)) {\n            Column(Modifier.fillMaxWidth().padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {\n                Surface(Modifier.size(72.dp), shape = CircleShape, color = MaterialTheme.colorScheme.primary) {}\n                Spacer(Modifier.height(10.dp))\n                Text(\"Alex Rivera\", style = MaterialTheme.typography.titleLarge)\n                Text(\"alex@example.com\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n            }\n            AppSettingsGroup()\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ProfileSettingsScreen: View {\n    var body: some View {\n        NavigationStack {\n            VStack(spacing: 0) {\n                VStack(spacing: 6) {\n                    Circle().fill(Color.accentColor).frame(width: 72, height: 72)\n                    Text(\"Alex Rivera\").font(.title3.weight(.bold))\n                    Text(\"alex@example.com\").font(.subheadline).foregroundStyle(.secondary)\n                }\n                .padding(.vertical, 20)\n                AppSettingsGroup()\n            }\n            .navigationTitle(\"Profile\")\n        }\n    }\n}"
+}

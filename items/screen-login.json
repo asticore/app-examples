@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "screen",
+  "meta": {
+    "slug": "screen-login",
+    "title": "Full login screen",
+    "category": "auth",
+    "categoryLabel": "Auth",
+    "description": "Complete authentication screen with brand badge, email/password inputs, forgot link, and submit CTA.",
+    "tags": [
+      "auth",
+      "login",
+      "screen"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "screen-login"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.input.PasswordVisualTransformation\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun LoginScreen(onLogin: () -> Unit = {}, onForgot: () -> Unit = {}) {\n    var email by remember { mutableStateOf(\"\") }\n    var pass by remember { mutableStateOf(\"\") }\n    Scaffold { pad ->\n        Column(Modifier.fillMaxSize().padding(pad).padding(24.dp), verticalArrangement = Arrangement.Center) {\n            Text(\"Sign in\", style = MaterialTheme.typography.headlineLarge)\n            Text(\"Welcome back to your workspace.\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Spacer(Modifier.height(24.dp))\n            OutlinedTextField(email, { email = it }, label = { Text(\"Email address\") }, modifier = Modifier.fillMaxWidth())\n            Spacer(Modifier.height(12.dp))\n            OutlinedTextField(pass, { pass = it }, label = { Text(\"Password\") }, visualTransformation = PasswordVisualTransformation(), modifier = Modifier.fillMaxWidth())\n            TextButton(onClick = onForgot) { Text(\"Forgot password?\") }\n            Spacer(Modifier.height(8.dp))\n            Button(onClick = onLogin, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text(\"Continue\") }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct LoginScreen: View {\n    @State private var email = \"\"\n    @State private var password = \"\"\n    var onLogin: () -> Void = {}\n    var onForgot: () -> Void = {}\n\n    var body: some View {\n        VStack(alignment: .leading, spacing: 14) {\n            Text(\"Sign in\").font(.largeTitle.weight(.bold))\n            Text(\"Welcome back to your workspace.\").foregroundStyle(.secondary)\n            Spacer().frame(height: 12)\n            TextField(\"Email address\", text: $email)\n                .padding(14)\n                .background(.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 12))\n            SecureField(\"Password\", text: $password)\n                .padding(14)\n                .background(.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 12))\n            Button(\"Forgot password?\", action: onForgot).font(.subheadline)\n            Button(action: onLogin) {\n                Text(\"Continue\").frame(maxWidth: .infinity).padding(.vertical, 8)\n            }\n            .buttonStyle(.borderedProminent)\n            .padding(.top, 8)\n        }\n        .padding(24)\n    }\n}"
+}

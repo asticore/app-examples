@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "app-kpi-grid",
+    "kind": "section",
+    "category": "stats",
+    "title": "Two-by-two KPI metric grid",
+    "description": "Compact mobile dashboard grid showing four key metrics with percentage delta labels.",
+    "tags": [
+      "stats",
+      "kpi",
+      "dashboard"
+    ]
+  },
+  "preview": {
+    "layout": "kpi-grid"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppKpiGrid() {\n    val metrics = listOf(\n        Triple(\"Revenue\", \"$24.8k\", \"+12%\"),\n        Triple(\"Orders\", \"1,284\", \"+8%\"),\n        Triple(\"Active\", \"4.9k\", \"+19%\"),\n        Triple(\"Retention\", \"94%\", \"+2%\")\n    )\n    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n        metrics.chunked(2).forEach { row ->\n            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {\n                row.forEach { (label, value, delta) ->\n                    Surface(Modifier.weight(1f), shape = RoundedCornerShape(14.dp), tonalElevation = 2.dp) {\n                        Column(Modifier.padding(14.dp)) {\n                            Text(label, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)\n                            Text(value, style = MaterialTheme.typography.headlineSmall)\n                            Text(delta, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)\n                        }\n                    }\n                }\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppKpiGrid: View {\n    let metrics = [\n        (\"Revenue\", \"$24.8k\", \"+12%\"),\n        (\"Orders\", \"1,284\", \"+8%\"),\n        (\"Active\", \"4.9k\", \"+19%\"),\n        (\"Retention\", \"94%\", \"+2%\")\n    ]\n    let columns = [GridItem(.flexible()), GridItem(.flexible())]\n\n    var body: some View {\n        LazyVGrid(columns: columns, spacing: 12) {\n            ForEach(metrics, id: \\.0) { label, value, delta in\n                VStack(alignment: .leading, spacing: 4) {\n                    Text(label).font(.caption).foregroundStyle(.secondary)\n                    Text(value).font(.title2.weight(.bold))\n                    Text(delta).font(.caption2.weight(.semibold)).foregroundStyle(Color.accentColor)\n                }\n                .padding(14)\n                .frame(maxWidth: .infinity, alignment: .leading)\n                .background(.secondary.opacity(0.1), in: RoundedRectangle(cornerRadius: 14, style: .continuous))\n            }\n        }\n        .padding(16)\n    }\n}"
+}

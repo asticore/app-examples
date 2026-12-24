@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "slug": "app-top-bar",
+    "kind": "section",
+    "category": "header",
+    "title": "Top app bar with back and action",
+    "description": "Native top navigation header with back button, screen title, and trailing action icon.",
+    "tags": [
+      "header",
+      "navigation",
+      "top-bar"
+    ]
+  },
+  "preview": {
+    "layout": "top-bar",
+    "title": "Account"
+  },
+  "kotlin": "import androidx.compose.material3.*\nimport androidx.compose.material.icons.Icons\nimport androidx.compose.material.icons.automirrored.filled.ArrowBack\nimport androidx.compose.material.icons.filled.Settings\nimport androidx.compose.runtime.Composable\n\n@OptIn(ExperimentalMaterial3Api::class)\n@Composable\nfun AppTopBar(\n    title: String = \"Account\",\n    onBack: () -> Unit = {},\n    onAction: () -> Unit = {}\n) {\n    TopAppBar(\n        title = { Text(title, style = MaterialTheme.typography.titleLarge) },\n        navigationIcon = {\n            IconButton(onClick = onBack) {\n                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = \"Back\")\n            }\n        },\n        actions = {\n            IconButton(onClick = onAction) {\n                Icon(Icons.Filled.Settings, contentDescription = \"Settings\")\n            }\n        }\n    )\n}",
+  "swift": "import SwiftUI\n\nstruct AppTopBar: View {\n    var title: String = \"Account\"\n    var onBack: () -> Void = {}\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        HStack {\n            Button(action: onBack) {\n                Image(systemName: \"chevron.left\")\n                    .font(.headline)\n            }\n            Spacer()\n            Text(title)\n                .font(.headline)\n            Spacer()\n            Button(action: onAction) {\n                Image(systemName: \"gearshape\")\n                    .font(.headline)\n            }\n        }\n        .padding(.horizontal, 16)\n        .padding(.vertical, 12)\n        .background(.bar)\n    }\n}"
+}

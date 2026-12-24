@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "section",
+  "meta": {
+    "slug": "app-empty-state",
+    "title": "Empty state card with action",
+    "category": "feedback",
+    "categoryLabel": "Feedback",
+    "description": "Friendly empty state placeholder with icon badge, explanation copy, and CTA button.",
+    "tags": [
+      "feedback",
+      "empty-state",
+      "cta"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "empty-state"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.material.icons.Icons\nimport androidx.compose.material.icons.outlined.Inbox\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Alignment\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.style.TextAlign\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun AppEmptyState(onCreate: () -> Unit = {}) {\n    Column(Modifier.fillMaxWidth().padding(32.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {\n        Icon(Icons.Outlined.Inbox, contentDescription = null, modifier = Modifier.size(48.dp), tint = MaterialTheme.colorScheme.primary)\n        Text(\"No items yet\", style = MaterialTheme.typography.titleLarge)\n        Text(\"Create your first item to see activity right here.\", style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)\n        Button(onClick = onCreate) { Text(\"Create item\") }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppEmptyState: View {\n    var onCreate: () -> Void = {}\n\n    var body: some View {\n        VStack(spacing: 10) {\n            Image(systemName: \"tray\")\n                .font(.system(size: 44))\n                .foregroundStyle(Color.accentColor)\n            Text(\"No items yet\")\n                .font(.title3.weight(.bold))\n            Text(\"Create your first item to see activity right here.\")\n                .font(.subheadline)\n                .foregroundStyle(.secondary)\n                .multilineTextAlignment(.center)\n            Button(\"Create item\", action: onCreate)\n                .buttonStyle(.borderedProminent)\n                .padding(.top, 4)\n        }\n        .padding(32)\n        .frame(maxWidth: .infinity)\n    }\n}"
+}

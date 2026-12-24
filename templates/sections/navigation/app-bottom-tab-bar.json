@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "app-bottom-tab-bar",
+    "kind": "section",
+    "category": "navigation",
+    "title": "Four-tab bottom navigation bar",
+    "description": "Material 3 NavigationBar / SwiftUI TabView bar with Home, Shop, Saved, and Profile tabs.",
+    "tags": [
+      "navigation",
+      "tabs",
+      "bottom-bar"
+    ]
+  },
+  "preview": {
+    "layout": "tab-bar"
+  },
+  "kotlin": "import androidx.compose.material3.*\nimport androidx.compose.material.icons.Icons\nimport androidx.compose.material.icons.filled.*\nimport androidx.compose.runtime.*\n\n@Composable\nfun AppBottomTabBar() {\n    var selected by remember { mutableIntStateOf(0) }\n    val items = listOf(\n        \"Home\" to Icons.Filled.Home,\n        \"Shop\" to Icons.Filled.ShoppingBag,\n        \"Saved\" to Icons.Filled.Favorite,\n        \"Profile\" to Icons.Filled.Person\n    )\n    NavigationBar {\n        items.forEachIndexed { index, (label, icon) ->\n            NavigationBarItem(\n                selected = selected == index,\n                onClick = { selected = index },\n                icon = { Icon(icon, contentDescription = label) },\n                label = { Text(label) }\n            )\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct AppBottomTabBar: View {\n    @State private var selected = 0\n\n    var body: some View {\n        TabView(selection: $selected) {\n            Text(\"Home\").tabItem { Label(\"Home\", systemImage: \"house.fill\") }.tag(0)\n            Text(\"Shop\").tabItem { Label(\"Shop\", systemImage: \"bag.fill\") }.tag(1)\n            Text(\"Saved\").tabItem { Label(\"Saved\", systemImage: \"heart.fill\") }.tag(2)\n            Text(\"Profile\").tabItem { Label(\"Profile\", systemImage: \"person.fill\") }.tag(3)\n        }\n    }\n}"
+}

@@ -1,0 +1,296 @@
+{
+  "format": "app-library",
+  "schemaVersion": 1,
+  "name": "App Examples (Kotlin Jetpack Compose + SwiftUI)",
+  "items": [
+    {
+      "slug": "screen-login",
+      "kind": "screen",
+      "title": "Full login screen",
+      "category": "Auth",
+      "tags": [
+        "auth",
+        "login",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-login.json",
+      "kotlinFile": "items/screen-login.kt",
+      "swiftFile": "items/screen-login.swift"
+    },
+    {
+      "slug": "screen-appointment-booking",
+      "kind": "screen",
+      "title": "Appointment booking screen",
+      "category": "Booking",
+      "tags": [
+        "booking",
+        "calendar",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-appointment-booking.json",
+      "kotlinFile": "items/screen-appointment-booking.kt",
+      "swiftFile": "items/screen-appointment-booking.swift"
+    },
+    {
+      "slug": "screen-dashboard-home",
+      "kind": "screen",
+      "title": "Dashboard home screen",
+      "category": "Home",
+      "tags": [
+        "home",
+        "dashboard",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-dashboard-home.json",
+      "kotlinFile": "items/screen-dashboard-home.kt",
+      "swiftFile": "items/screen-dashboard-home.swift"
+    },
+    {
+      "slug": "screen-onboarding-welcome",
+      "kind": "screen",
+      "title": "Welcome onboarding screen",
+      "category": "Onboarding",
+      "tags": [
+        "onboarding",
+        "welcome",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-onboarding-welcome.json",
+      "kotlinFile": "items/screen-onboarding-welcome.kt",
+      "swiftFile": "items/screen-onboarding-welcome.swift"
+    },
+    {
+      "slug": "screen-profile-settings",
+      "kind": "screen",
+      "title": "Profile and settings screen",
+      "category": "Profile",
+      "tags": [
+        "profile",
+        "settings",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-profile-settings.json",
+      "kotlinFile": "items/screen-profile-settings.kt",
+      "swiftFile": "items/screen-profile-settings.swift"
+    },
+    {
+      "slug": "screen-cart-checkout",
+      "kind": "screen",
+      "title": "Cart and checkout summary screen",
+      "category": "Shop",
+      "tags": [
+        "shop",
+        "cart",
+        "checkout",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-cart-checkout.json",
+      "kotlinFile": "items/screen-cart-checkout.kt",
+      "swiftFile": "items/screen-cart-checkout.swift"
+    },
+    {
+      "slug": "screen-product-detail",
+      "kind": "screen",
+      "title": "Product detail screen",
+      "category": "Shop",
+      "tags": [
+        "shop",
+        "product",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-product-detail.json",
+      "kotlinFile": "items/screen-product-detail.kt",
+      "swiftFile": "items/screen-product-detail.swift"
+    },
+    {
+      "slug": "screen-feed-list",
+      "kind": "screen",
+      "title": "Social activity feed screen",
+      "category": "Social",
+      "tags": [
+        "social",
+        "feed",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/screen-feed-list.json",
+      "kotlinFile": "items/screen-feed-list.kt",
+      "swiftFile": "items/screen-feed-list.swift"
+    },
+    {
+      "slug": "app-product-card",
+      "kind": "section",
+      "title": "Mobile product card with rating",
+      "category": "Cards",
+      "tags": [
+        "cards",
+        "product",
+        "shop"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-product-card.json",
+      "kotlinFile": "items/app-product-card.kt",
+      "swiftFile": "items/app-product-card.swift"
+    },
+    {
+      "slug": "app-empty-state",
+      "kind": "section",
+      "title": "Empty state card with action",
+      "category": "Feedback",
+      "tags": [
+        "feedback",
+        "empty-state",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-empty-state.json",
+      "kotlinFile": "items/app-empty-state.kt",
+      "swiftFile": "items/app-empty-state.swift"
+    },
+    {
+      "slug": "app-auth-form",
+      "kind": "section",
+      "title": "Email and password sign-in form",
+      "category": "Forms",
+      "tags": [
+        "forms",
+        "auth",
+        "login"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-auth-form.json",
+      "kotlinFile": "items/app-auth-form.kt",
+      "swiftFile": "items/app-auth-form.swift"
+    },
+    {
+      "slug": "app-top-bar",
+      "kind": "section",
+      "title": "Top app bar with back and action",
+      "category": "Header",
+      "tags": [
+        "header",
+        "navigation",
+        "top-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-top-bar.json",
+      "kotlinFile": "items/app-top-bar.kt",
+      "swiftFile": "items/app-top-bar.swift"
+    },
+    {
+      "slug": "app-hero-banner",
+      "kind": "section",
+      "title": "Featured promo hero banner card",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "banner",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-hero-banner.json",
+      "kotlinFile": "items/app-hero-banner.kt",
+      "swiftFile": "items/app-hero-banner.swift"
+    },
+    {
+      "slug": "app-settings-group",
+      "kind": "section",
+      "title": "Grouped settings rows with toggles",
+      "category": "Lists",
+      "tags": [
+        "lists",
+        "settings",
+        "toggle"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-settings-group.json",
+      "kotlinFile": "items/app-settings-group.kt",
+      "swiftFile": "items/app-settings-group.swift"
+    },
+    {
+      "slug": "app-bottom-tab-bar",
+      "kind": "section",
+      "title": "Four-tab bottom navigation bar",
+      "category": "Navigation",
+      "tags": [
+        "navigation",
+        "tabs",
+        "bottom-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-bottom-tab-bar.json",
+      "kotlinFile": "items/app-bottom-tab-bar.kt",
+      "swiftFile": "items/app-bottom-tab-bar.swift"
+    },
+    {
+      "slug": "app-kpi-grid",
+      "kind": "section",
+      "title": "Two-by-two KPI metric grid",
+      "category": "Stats",
+      "tags": [
+        "stats",
+        "kpi",
+        "dashboard"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui"
+      ],
+      "file": "items/app-kpi-grid.json",
+      "kotlinFile": "items/app-kpi-grid.kt",
+      "swiftFile": "items/app-kpi-grid.swift"
+    }
+  ]
+}

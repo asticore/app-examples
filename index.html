@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-radius="3" data-shadow="2" style="--sh-primary:#4f46e5">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Examples — Kotlin &amp; SwiftUI Library</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/asticore/shine@main/dist/shine.min.css">
+  <style>
+    :root { --ap-primary: #4f46e5; --ap-accent: #f59e0b; --ap-bg: #f4f6f8; --ap-surface: #ffffff; --ap-text: #0f172a; --ap-muted: #64748b; --ap-border: #e2e8f0; }
+    html[data-theme="dark"] { --ap-bg: #0f172a; --ap-surface: #1e293b; --ap-text: #f8fafc; --ap-muted: #cbd5e1; --ap-border: #334155; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: var(--sh-bg, #fff); border-bottom: 1px solid var(--sh-border, #e2e8f0); }
+    html[data-theme="dark"] .site-header { background: var(--sh-bg, #0b1020); }
+    .swatch { width: 22px; height: 22px; border-radius: 999px; border: 1.5px solid rgba(148,163,184,.55); padding: 0; cursor: pointer; position: relative; }
+    .swatch.selected { box-shadow: 0 0 0 2px var(--sh-bg,#fff), 0 0 0 4px var(--sh-primary,#4f46e5); transform: scale(1.1); }
+    .swatch .ord { position: absolute; top: -5px; right: -5px; min-width: 14px; height: 14px; border-radius: 99px; background: var(--sh-primary,#4f46e5); color: #fff; font-size: 9px; font-weight: 800; line-height: 14px; text-align: center; }
+    .preview-stage { background: var(--sh-surface-2, #eef2ff); border-bottom: 1px solid var(--sh-border, #e2e8f0); padding: 14px; display: flex; gap: 10px; justify-content: center; align-items: stretch; cursor: pointer; min-height: 220px; }
+    .phone { width: 100%; max-width: 240px; background: var(--ap-surface); color: var(--ap-text); border: 4px solid #0f172a; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, -apple-system, sans-serif; box-shadow: 0 8px 20px rgba(15,23,42,.15); }
+    .phone.ios { border-radius: 30px; }
+    .phone.android { border-radius: 18px; }
+    .phone-status { height: 22px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; font-size: 9px; font-weight: 700; color: var(--ap-muted); position: relative; background: var(--ap-surface); }
+    .phone.ios .phone-notch { width: 46px; height: 10px; background: #0f172a; border-radius: 99px; margin: 0 auto; }
+    .phone.android .phone-notch { width: 8px; height: 8px; background: #0f172a; border-radius: 50%; margin: 0 auto; }
+    .phone-body { flex: 1; padding: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 11px; background: var(--ap-bg); }
+    .phone-home { height: 14px; display: flex; align-items: center; justify-content: center; background: var(--ap-surface); }
+    .phone-home span { width: 54px; height: 3px; border-radius: 99px; background: #94a3b8; }
+    .phone.android .phone-home span { width: 40px; height: 4px; }
+    .os-pill { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--ap-muted); text-align: center; margin-bottom: 4px; }
+    .m-card { background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 12px; padding: 10px; }
+    .phone.ios .m-card { border-radius: 14px; border-color: rgba(148,163,184,.25); }
+    .m-btn { background: var(--ap-primary); color: #fff; border-radius: 99px; padding: 7px 12px; font-weight: 700; font-size: 11px; text-align: center; }
+    .phone.ios .m-btn { border-radius: 10px; }
+    .m-input { background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 8px; padding: 6px 8px; font-size: 10px; color: var(--ap-muted); }
+    .m-row { display: flex; align-items: center; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--ap-border); font-size: 10px; }
+    .m-toggle { width: 26px; height: 15px; border-radius: 99px; background: var(--ap-primary); position: relative; }
+    .m-toggle::after { content: ''; position: absolute; right: 2px; top: 2px; width: 11px; height: 11px; border-radius: 50%; background: #fff; }
+    .m-toggle.off { background: #94a3b8; }
+    .m-toggle.off::after { right: auto; left: 2px; }
+    .modal-stage { background: var(--sh-surface-2,#eef2ff); border: 1px solid var(--sh-border,#e2e8f0); border-radius: 12px; padding: 18px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+    .modal-stage .phone { max-width: 280px; min-height: 360px; }
+    .code-box { max-height: 290px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: #0f172a; color: #e2e8f0; margin: 0; }
+    #grid > .card { display: flex; flex-direction: column; height: 100%; }
+    #grid > .card > .card-body { flex: 1; }
+  </style>
+</head>
+<body>
+  <header class="navbar site-header">
+    <div class="center w-full stack" style="--sh-center-max:1280px; gap:0">
+      <div class="w-full flex flex-wrap items-center justify-between gap-3 py-3">
+        <div class="flex items-center gap-3">
+          <span class="font-bold text-lg">App Examples</span>
+          <span id="total-badge" class="badge tone-primary">Loading…</span>
+          <span class="badge badge-outline">Kotlin + SwiftUI</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a class="btn btn-sm btn-ghost" href="https://github.com/asticore/app-examples" target="_blank" rel="noopener">GitHub Repo</a>
+          <button id="theme-toggle" type="button" class="btn btn-sm btn-outline">Dark mode</button>
+        </div>
+      </div>
+      <div class="w-full flex flex-wrap items-center justify-between gap-2" style="border-top:1px solid var(--sh-border,#e2e8f0); padding:.5rem 0">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-muted">Palette:</span>
+          <div id="palette-swatches" class="flex flex-wrap items-center" style="gap:.4rem"></div>
+          <button id="clear-colors" type="button" class="btn btn-xs btn-outline" hidden>Reset</button>
+        </div>
+        <div id="os-toggle" class="cluster" style="gap:.35rem">
+          <button type="button" class="btn btn-xs" data-os="both">Side-by-side</button>
+          <button type="button" class="btn btn-xs btn-outline" data-os="android">Android · Kotlin</button>
+          <button type="button" class="btn btn-xs btn-outline" data-os="ios">iOS · SwiftUI</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="center py-8 stack" style="--sh-center-max:1280px; gap:1.5rem">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-3xl font-bold">Mobile App Library</h1>
+        <p class="text-muted">Every component and full screen includes both Android (Kotlin / Jetpack Compose) and Apple (iOS / SwiftUI).</p>
+      </div>
+      <div id="kind-pills" class="cluster" style="gap:.5rem">
+        <button type="button" class="btn btn-sm" data-kind="all">All</button>
+        <button type="button" class="btn btn-sm btn-outline" data-kind="section">Sections</button>
+        <button type="button" class="btn btn-sm btn-outline" data-kind="screen">Screens</button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2" style="flex:1; min-width:240px">
+        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search login, product, booking, tabs…">
+        <select id="category-select" class="select input-sm" style="max-width:200px">
+          <option value="all">All categories</option>
+        </select>
+      </div>
+      <div id="results-count" class="text-sm text-muted">0 templates</div>
+    </div>
+
+    <section id="grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+  </main>
+
+  <dialog id="item-modal" class="modal modal-lg" closedby="any">
+    <div class="modal-header flex items-center justify-between gap-4">
+      <div>
+        <h2 id="modal-title" class="text-xl font-bold">Template</h2>
+        <p id="modal-meta" class="text-sm text-muted"></p>
+      </div>
+      <form method="dialog"><button type="submit" class="btn-close" aria-label="Close"></button></form>
+    </div>
+    <div class="modal-body stack" style="gap:1rem">
+      <div id="modal-stage" class="modal-stage"></div>
+      <p id="modal-desc" class="text-sm"></p>
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div id="code-tabs" class="cluster" style="gap:.35rem">
+          <button type="button" class="btn btn-xs" data-lang="kotlin">Android · Kotlin</button>
+          <button type="button" class="btn btn-xs btn-outline" data-lang="swift">iOS · SwiftUI</button>
+          <button type="button" class="btn btn-xs btn-outline" data-lang="json">JSON</button>
+        </div>
+        <div class="cluster" style="gap:.35rem">
+          <button id="copy-code" type="button" class="btn btn-sm">Copy Kotlin</button>
+          <a id="open-kt" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">.kt</a>
+          <a id="open-swift" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">.swift</a>
+        </div>
+      </div>
+      <pre id="modal-code" class="code-box"><code></code></pre>
+    </div>
+  </dialog>
+
+  <script>
+    const SWATCHES = {
+      indigo: '#4f46e5', purple: '#7c3aed', blue: '#2563eb', teal: '#0d9488',
+      green: '#16a34a', gold: '#ca8a04', orange: '#ea580c', red: '#dc2626', pink: '#db2777'
+    };
+    const state = { items: [], kind: 'all', category: 'all', search: '', colors: [], shade: 'light', os: 'both', lang: 'kotlin', activeData: null };
+    const cache = new Map();
+    const els = {
+      grid: document.getElementById('grid'),
+      total: document.getElementById('total-badge'),
+      count: document.getElementById('results-count'),
+      search: document.getElementById('search-input'),
+      category: document.getElementById('category-select'),
+      swatches: document.getElementById('palette-swatches'),
+      clearColors: document.getElementById('clear-colors'),
+      themeToggle: document.getElementById('theme-toggle'),
+      modal: document.getElementById('item-modal'),
+      modalTitle: document.getElementById('modal-title'),
+      modalMeta: document.getElementById('modal-meta'),
+      modalDesc: document.getElementById('modal-desc'),
+      modalStage: document.getElementById('modal-stage'),
+      modalCode: document.getElementById('modal-code').querySelector('code'),
+      copyCode: document.getElementById('copy-code'),
+      openKt: document.getElementById('open-kt'),
+      openSwift: document.getElementById('open-swift'),
+    };
+
+    function applyTheme() {
+      document.documentElement.dataset.theme = state.shade;
+      const p = SWATCHES[state.colors[0]] || '#4f46e5';
+      const a = SWATCHES[state.colors[1]] || '#f59e0b';
+      document.documentElement.style.setProperty('--ap-primary', p);
+      document.documentElement.style.setProperty('--ap-accent', a);
+      document.documentElement.style.setProperty('--sh-primary', p);
+    }
+
+    function mockupBody(layout) {
+      switch (layout) {
+        case 'top-bar':
+          return `<div class="m-card" style="display:flex;justify-content:space-between;align-items:center"><span>‹</span><strong>Account</strong><span>⚙</span></div>`;
+        case 'tab-bar':
+          return `<div style="flex:1"></div><div class="m-card" style="display:flex;justify-content:space-around;font-size:9px;font-weight:600"><span style="color:var(--ap-primary)">Home</span><span>Shop</span><span>Saved</span><span>Profile</span></div>`;
+        case 'hero-banner':
+          return `<div class="m-card" style="background:var(--ap-primary);color:#fff;border:0"><div style="font-size:8px;opacity:.85">SPRING RELEASE</div><div style="font-size:14px;font-weight:800;margin:4px 0">Build native screens</div><div style="font-size:9px;opacity:.9;margin-bottom:8px">Kotlin &amp; SwiftUI ready.</div><div class="m-btn" style="background:#fff;color:var(--ap-primary)">Explore kit</div></div>`;
+        case 'product-card':
+          return `<div class="m-card"><div style="height:64px;border-radius:8px;background:var(--ap-bg);margin-bottom:6px"></div><strong>Studio Headphones</strong><div style="font-size:9px;color:var(--ap-accent)">★ 4.9 (128)</div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><strong style="color:var(--ap-primary)">$189</strong><span class="m-btn" style="padding:3px 10px;font-size:9px">Add</span></div></div>`;
+        case 'kpi-grid':
+          return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">${[['Revenue','$24.8k','+12%'],['Orders','1,284','+8%'],['Active','4.9k','+19%'],['Retention','94%','+2%']].map(([l,v,d]) => `<div class="m-card"><div style="font-size:8px;color:var(--ap-muted)">${l}</div><strong style="font-size:13px">${v}</strong><div style="font-size:8px;color:var(--ap-primary)">${d}</div></div>`).join('')}</div>`;
+        case 'settings-group':
+          return `<div class="m-card"><div class="m-row"><span>Notifications</span><span class="m-toggle"></span></div><div class="m-row"><span>Weekly digest</span><span class="m-toggle off"></span></div><div class="m-row" style="border:0"><span>Biometrics</span><span class="m-toggle"></span></div></div>`;
+        case 'auth-form':
+          return `<div class="m-card" style="display:flex;flex-direction:column;gap:6px"><div class="m-input">Email</div><div class="m-input">••••••••</div><div class="m-btn">Sign in</div></div>`;
+        case 'empty-state':
+          return `<div class="m-card" style="text-align:center;padding:18px 10px"><div style="font-size:20px">▭</div><strong>No items yet</strong><div style="font-size:9px;color:var(--ap-muted);margin:4px 0 8px">Create your first item.</div><div class="m-btn">Create item</div></div>`;
+        case 'screen-onboarding':
+          return `<div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px"><div style="width:60px;height:60px;border-radius:16px;background:var(--ap-primary);opacity:.2"></div><strong style="font-size:13px">Welcome aboard</strong><div style="font-size:9px;color:var(--ap-muted)">Collaborate anywhere.</div></div><div class="m-btn">Get started</div>`;
+        case 'screen-login':
+          return `<strong style="font-size:14px">Sign in</strong><div style="font-size:9px;color:var(--ap-muted)">Welcome back.</div><div class="m-input">Email address</div><div class="m-input">Password</div><div class="m-btn" style="margin-top:4px">Continue</div>`;
+        case 'screen-dashboard':
+          return `<strong>Good morning</strong>${mockupBody('kpi-grid')}${mockupBody('tab-bar')}`;
+        case 'screen-product':
+          return `<div style="height:76px;border-radius:10px;background:var(--ap-surface);border:1px solid var(--ap-border)"></div><strong>Studio Headphones</strong><div style="font-size:9px;color:var(--ap-accent)">★ 4.9 · 128 reviews</div><div style="flex:1"></div><div style="display:flex;justify-content:space-between;align-items:center"><strong style="color:var(--ap-primary)">$189</strong><span class="m-btn" style="padding:5px 10px;font-size:9px">Add to cart</span></div>`;
+        case 'screen-cart':
+          return `<strong>Your bag (2)</strong><div class="m-card"><div class="m-row"><span>Headphones</span><strong>$189</strong></div><div class="m-row" style="border:0"><span>Field Watch</span><strong>$129</strong></div></div><div style="flex:1"></div><div class="m-row" style="border:0"><span>Total</span><strong style="color:var(--ap-primary)">$318.00</strong></div><div class="m-btn">Checkout</div>`;
+        case 'screen-profile':
+          return `<div style="text-align:center"><div style="width:40px;height:40px;border-radius:50%;background:var(--ap-primary);margin:0 auto 4px"></div><strong>Alex Rivera</strong></div>${mockupBody('settings-group')}`;
+        case 'screen-feed':
+          return `<div class="m-card"><strong style="font-size:10px">Creator #1</strong><div style="height:50px;border-radius:8px;background:var(--ap-bg);margin:5px 0"></div><div style="font-size:9px;color:var(--ap-primary)">♡ 42 &nbsp; 💬 8</div></div><div class="m-card"><strong style="font-size:10px">Creator #2</strong><div style="height:36px;border-radius:8px;background:var(--ap-bg);margin-top:5px"></div></div>`;
+        case 'screen-booking':
+          return `<strong>Book appointment</strong><div style="font-size:9px;color:var(--ap-muted)">Thursday, May 14</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:5px"><span class="m-btn" style="font-size:9px">9:00 AM</span><span class="m-card" style="padding:6px;text-align:center;font-size:9px">10:30 AM</span><span class="m-card" style="padding:6px;text-align:center;font-size:9px">1:00 PM</span><span class="m-card" style="padding:6px;text-align:center;font-size:9px">3:15 PM</span></div><div style="flex:1"></div><div class="m-btn">Confirm 9:00 AM</div>`;
+        default:
+          return `<div class="m-card">Native component</div>`;
+      }
+    }
+
+    function phoneHtml(os, layout) {
+      const label = os === 'ios' ? 'iOS · SwiftUI' : 'Android · Kotlin';
+      return `<div style="flex:1;min-width:120px;max-width:260px;display:flex;flex-direction:column;align-items:center">
+        <div class="os-pill">${label}</div>
+        <div class="phone ${os}">
+          <div class="phone-status"><span>9:41</span><span class="phone-notch"></span><span>5G</span></div>
+          <div class="phone-body">${mockupBody(layout)}</div>
+          <div class="phone-home"><span></span></div>
+        </div>
+      </div>`;
+    }
+
+    function stageHtml(layout) {
+      if (state.os === 'android') return phoneHtml('android', layout);
+      if (state.os === 'ios') return phoneHtml('ios', layout);
+      return phoneHtml('android', layout) + phoneHtml('ios', layout);
+    }
+
+    function renderSwatches() {
+      els.swatches.innerHTML = '';
+      for (const [name, hex] of Object.entries(SWATCHES)) {
+        const idx = state.colors.indexOf(name);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'swatch' + (idx >= 0 ? ' selected' : '');
+        b.style.background = hex;
+        b.title = name;
+        if (idx >= 0) b.innerHTML = `<span class="ord">${idx + 1}</span>`;
+        b.addEventListener('click', () => {
+          if (idx >= 0) state.colors.splice(idx, 1);
+          else if (state.colors.length < 2) state.colors.push(name);
+          else state.colors[1] = name;
+          els.clearColors.hidden = !state.colors.length;
+          applyTheme();
+          renderSwatches();
+        });
+        els.swatches.appendChild(b);
+      }
+    }
+
+    function updateCategories() {
+      const cats = new Set(state.items.filter((i) => state.kind === 'all' || i.kind === state.kind).map((i) => i.category));
+      const prev = state.category;
+      els.category.innerHTML = '<option value="all">All categories</option>';
+      for (const c of [...cats].sort()) els.category.add(new Option(c, c));
+      state.category = cats.has(prev) ? prev : 'all';
+      els.category.value = state.category;
+    }
+
+    function render() {
+      const q = state.search.trim().toLowerCase();
+      const list = state.items.filter((i) => {
+        if (state.kind !== 'all' && i.kind !== state.kind) return false;
+        if (state.category !== 'all' && i.category !== state.category) return false;
+        if (q && ![i.slug, i.title, i.category, ...(i.tags || [])].join(' ').toLowerCase().includes(q)) return false;
+        return true;
+      });
+      els.count.textContent = `${list.length} of ${state.items.length} templates`;
+      els.grid.innerHTML = '';
+      for (const item of list) {
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="preview-stage">${stageHtml(item.preview?.layout)}</div>
+          <div class="card-body stack" style="gap:.5rem">
+            <div class="cluster" style="gap:.35rem">
+              <span class="badge tone-primary">${item.kind}</span>
+              <span class="badge">${item.category}</span>
+              <span class="badge badge-outline">Kotlin + SwiftUI</span>
+            </div>
+            <h3 class="card-title text-base font-semibold">${item.title}</h3>
+            <p class="text-sm text-muted">${item.description}</p>
+          </div>
+          <div class="card-footer flex items-center justify-between gap-2">
+            <code class="text-xs text-muted">${item.slug}</code>
+            <button type="button" class="btn btn-sm btn-outline">Inspect</button>
+          </div>`;
+        card.querySelector('.preview-stage').addEventListener('click', () => openModal(item));
+        card.querySelector('button').addEventListener('click', () => openModal(item));
+        els.grid.appendChild(card);
+      }
+    }
+
+    function updateModalCode() {
+      if (!state.activeData) return;
+      document.querySelectorAll('#code-tabs button').forEach((b) => b.classList.toggle('btn-outline', b.dataset.lang !== state.lang));
+      if (state.lang === 'kotlin') {
+        els.modalCode.textContent = state.activeData.kotlin;
+        els.copyCode.textContent = 'Copy Kotlin';
+      } else if (state.lang === 'swift') {
+        els.modalCode.textContent = state.activeData.swift;
+        els.copyCode.textContent = 'Copy SwiftUI';
+      } else {
+        els.modalCode.textContent = JSON.stringify(state.activeData, null, 2);
+        els.copyCode.textContent = 'Copy JSON';
+      }
+    }
+
+    async function openModal(item) {
+      els.modalTitle.textContent = item.title;
+      els.modalMeta.textContent = `${item.kind} · ${item.category} · Android (Kotlin) + iOS (SwiftUI)`;
+      els.modalDesc.textContent = item.description;
+      els.modalStage.innerHTML = phoneHtml('android', item.preview?.layout) + phoneHtml('ios', item.preview?.layout);
+      els.openKt.href = item.kotlinFile;
+      els.openSwift.href = item.swiftFile;
+      els.modalCode.textContent = 'Loading…';
+      els.modal.showModal();
+      if (!cache.has(item.file)) cache.set(item.file, fetch(item.file).then((r) => r.json()));
+      state.activeData = await cache.get(item.file);
+      updateModalCode();
+    }
+
+    document.getElementById('code-tabs').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-lang]');
+      if (!b) return;
+      state.lang = b.dataset.lang;
+      updateModalCode();
+    });
+    els.copyCode.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(els.modalCode.textContent);
+      const prev = els.copyCode.textContent;
+      els.copyCode.textContent = 'Copied!';
+      setTimeout(() => (els.copyCode.textContent = prev), 1400);
+    });
+    document.getElementById('os-toggle').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-os]');
+      if (!b) return;
+      state.os = b.dataset.os;
+      for (const x of e.currentTarget.querySelectorAll('button')) x.classList.toggle('btn-outline', x !== b);
+      render();
+    });
+    els.clearColors.addEventListener('click', () => { state.colors = []; els.clearColors.hidden = true; applyTheme(); renderSwatches(); });
+    els.themeToggle.addEventListener('click', () => {
+      state.shade = state.shade === 'dark' ? 'light' : 'dark';
+      els.themeToggle.textContent = state.shade === 'dark' ? 'Light mode' : 'Dark mode';
+      applyTheme();
+    });
+    document.getElementById('kind-pills').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-kind]');
+      if (!b) return;
+      state.kind = b.dataset.kind;
+      for (const x of e.currentTarget.querySelectorAll('button')) x.classList.toggle('btn-outline', x !== b);
+      updateCategories();
+      render();
+    });
+    els.search.addEventListener('input', (e) => { state.search = e.target.value; render(); });
+    els.category.addEventListener('change', (e) => { state.category = e.target.value; render(); });
+
+    applyTheme();
+    renderSwatches();
+    fetch('./catalog.json').then((r) => r.json()).then((cat) => {
+      state.items = cat.items || [];
+      els.total.textContent = `${state.items.length} items`;
+      updateCategories();
+      render();
+    });
+  </script>
+</body>
+</html>

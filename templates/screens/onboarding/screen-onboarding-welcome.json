@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "slug": "screen-onboarding-welcome",
+    "kind": "screen",
+    "category": "onboarding",
+    "title": "Welcome onboarding screen",
+    "description": "Full-screen intro with hero artwork, value headline, Get Started button, and Sign In link.",
+    "tags": [
+      "onboarding",
+      "welcome",
+      "screen"
+    ]
+  },
+  "preview": {
+    "layout": "screen-onboarding"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Alignment\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.style.TextAlign\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun WelcomeOnboardingScreen(onGetStarted: () -> Unit = {}, onSignIn: () -> Unit = {}) {\n    Scaffold { pad ->\n        Column(\n            Modifier.fillMaxSize().padding(pad).padding(24.dp),\n            horizontalAlignment = Alignment.CenterHorizontally,\n            verticalArrangement = Arrangement.SpaceBetween\n        ) {\n            Spacer(Modifier.height(12.dp))\n            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {\n                Surface(Modifier.size(160.dp), shape = RoundedCornerShape(36.dp), color = MaterialTheme.colorScheme.primaryContainer) {}\n                Text(\"Welcome aboard\", style = MaterialTheme.typography.headlineMedium)\n                Text(\"Track projects, organize tasks, and collaborate seamlessly on mobile.\", textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            }\n            Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {\n                Button(onClick = onGetStarted, modifier = Modifier.fillMaxWidth().height(52.dp)) { Text(\"Get started\") }\n                TextButton(onClick = onSignIn, modifier = Modifier.fillMaxWidth()) { Text(\"I already have an account\") }\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct WelcomeOnboardingScreen: View {\n    var onGetStarted: () -> Void = {}\n    var onSignIn: () -> Void = {}\n\n    var body: some View {\n        VStack(spacing: 24) {\n            Spacer()\n            RoundedRectangle(cornerRadius: 36, style: .continuous)\n                .fill(Color.accentColor.opacity(0.18))\n                .frame(width: 160, height: 160)\n            Text(\"Welcome aboard\")\n                .font(.largeTitle.weight(.bold))\n            Text(\"Track projects, organize tasks, and collaborate seamlessly on mobile.\")\n                .font(.body)\n                .foregroundStyle(.secondary)\n                .multilineTextAlignment(.center)\n                .padding(.horizontal)\n            Spacer()\n            VStack(spacing: 10) {\n                Button(action: onGetStarted) {\n                    Text(\"Get started\").frame(maxWidth: .infinity).padding(.vertical, 8)\n                }\n                .buttonStyle(.borderedProminent)\n                Button(\"I already have an account\", action: onSignIn)\n            }\n        }\n        .padding(24)\n    }\n}"
+}

@@ -1,0 +1,26 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "screen",
+  "meta": {
+    "slug": "screen-feed-list",
+    "title": "Social activity feed screen",
+    "category": "social",
+    "categoryLabel": "Social",
+    "description": "Scrollable community feed with author headers, media posts, and like/comment action row.",
+    "tags": [
+      "social",
+      "feed",
+      "screen"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui"
+    ]
+  },
+  "preview": {
+    "layout": "screen-feed"
+  },
+  "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.lazy.LazyColumn\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun SocialFeedScreen() {\n    LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {\n        items(3) { i ->\n            ElevatedCard(shape = RoundedCornerShape(16.dp)) {\n                Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {\n                    Text(\"Creator #${i + 1}\", style = MaterialTheme.typography.titleSmall)\n                    Surface(Modifier.fillMaxWidth().height(120.dp), shape = RoundedCornerShape(10.dp), color = MaterialTheme.colorScheme.secondaryContainer) {}\n                    Text(\"Sharing our latest mobile design system update.\", style = MaterialTheme.typography.bodyMedium)\n                    Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {\n                        Text(\"♡ 42\", color = MaterialTheme.colorScheme.primary)\n                        Text(\"💬 8\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    }\n                }\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct SocialFeedScreen: View {\n    var body: some View {\n        ScrollView {\n            VStack(spacing: 14) {\n                ForEach(1...3, id: \\.self) { i in\n                    VStack(alignment: .leading, spacing: 8) {\n                        Text(\"Creator #\\(i)\").font(.subheadline.weight(.semibold))\n                        RoundedRectangle(cornerRadius: 10).fill(Color.secondary.opacity(0.18)).frame(height: 120)\n                        Text(\"Sharing our latest mobile design system update.\").font(.subheadline)\n                        HStack(spacing: 16) {\n                            Label(\"42\", systemImage: \"heart\")\n                            Label(\"8\", systemImage: \"bubble.right\").foregroundStyle(.secondary)\n                        }\n                        .font(.caption)\n                    }\n                    .padding(14)\n                    .background(.background, in: RoundedRectangle(cornerRadius: 16))\n                    .shadow(color: .black.opacity(0.06), radius: 6, y: 3)\n                }\n            }\n            .padding(16)\n        }\n    }\n}"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "app-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Native mobile app UI sections and full screens in both Kotlin (Jetpack Compose) and Swift (SwiftUI) with side-by-side OS preview portal.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}
