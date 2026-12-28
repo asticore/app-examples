@@ -1,0 +1,46 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "screen",
+  "meta": {
+    "slug": "scr-srch-empty-recovery",
+    "title": "Zero-Results Search With Smart Suggestions",
+    "category": "search",
+    "categoryLabel": "Search, Filters & Discover",
+    "description": "Helpful empty search state offering relaxed query pills and browse links.",
+    "tags": [
+      "search",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui",
+      "web-html"
+    ]
+  },
+  "preview": {
+    "layout": "search",
+    "badge": "NO MATCHES",
+    "headline": "Zero-Results Search With Smart Suggestions",
+    "subtitle": "Helpful empty search state offering relaxed query pills and browse links.",
+    "kpiLabel": "Try Broadening",
+    "kpiVal": "2 Suggestions",
+    "cta": "Clear Query",
+    "rows": [
+      [
+        "Did You Mean",
+        "Chronograph Watch"
+      ],
+      [
+        "Browse",
+        "All New Arrivals"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.search\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrSrchEmptyRecovery(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"NO MATCHES\") })\n            Text(\"Zero-Results Search With Smart Suggestions\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Helpful empty search state offering relaxed query pills and browse links.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Try Broadening\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"2 Suggestions\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Did You Mean\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"Chronograph Watch\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Browse\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"All New Arrivals\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Clear Query\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrSrchEmptyRecoveryView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"NO MATCHES\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Zero-Results Search With Smart Suggestions\")\n                    .font(.title2.bold())\n\n                Text(\"Helpful empty search state offering relaxed query pills and browse links.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Try Broadening\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"2 Suggestions\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Did You Mean\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"Chronograph Watch\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Browse\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"All New Arrivals\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Clear Query\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Zero-Results Search With Smart Suggestions</title>\n  <style>\n    :root { --ap-primary: #4f46e5; --ap-accent: #f59e0b; --ap-secondary: #0891b2; --ap-bg: #f4f6f8; --ap-surface: #ffffff; --ap-surface2: #eef2ff; --ap-text: #111827; --ap-muted: #64748b; --ap-border: #e2e8f0; }\n    * { box-sizing: border-box; }\n    body { margin: 0; padding: 18px; background: var(--ap-bg); color: var(--ap-text); font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; display: flex; justify-content: center; }\n    .ap-phone { width: 100%; max-width: 390px; background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 24px; padding: 16px; box-shadow: 0 12px 32px rgba(15,23,42,.08); }\n    .ap-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--ap-surface2); color: var(--ap-primary); }\n    .ap-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--ap-primary); color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; text-align: center; }\n    .ap-card { border: 1px solid var(--ap-border); border-radius: 14px; padding: 12px; margin-top: 10px; background: var(--ap-surface); }\n    .ap-muted { color: var(--ap-muted); font-size: 12px; }\n    \n  </style>\n</head>\n<body>\n  <div class=\"ap-phone\">\n<span class=\"ap-pill\">NO MATCHES</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Zero-Results Search With Smart Suggestions</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Helpful empty search state offering relaxed query pills and browse links.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Try Broadening</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">2 Suggestions</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Did You Mean</span><strong>Chronograph Watch</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Browse</span><strong>All New Arrivals</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-srch-empty-recovery\">Clear Query</a></div>\n  </div>\n</body>\n</html>"
+}

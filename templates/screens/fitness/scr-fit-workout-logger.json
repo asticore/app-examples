@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "slug": "scr-fit-workout-logger",
+    "kind": "screen",
+    "category": "fitness",
+    "title": "Active Strength Set & Rest Timer Screen",
+    "description": "Live gym logger recording weight, reps, RPE, and 90-second rest countdown.",
+    "tags": [
+      "fitness",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ]
+  },
+  "preview": {
+    "layout": "fitness",
+    "badge": "SET 3 OF 4",
+    "headline": "Active Strength Set & Rest Timer Screen",
+    "subtitle": "Live gym logger recording weight, reps, RPE, and 90-second rest countdown.",
+    "kpiLabel": "Trap-Bar Deadlift",
+    "kpiVal": "275 lbs × 5 (+10 lb)",
+    "cta": "Log Set & Start 90s",
+    "rows": [
+      [
+        "Last Week",
+        "265 lbs × 5"
+      ],
+      [
+        "Volume",
+        "6,840 lbs Total"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.fitness\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrFitWorkoutLogger(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"SET 3 OF 4\") })\n            Text(\"Active Strength Set & Rest Timer Screen\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Live gym logger recording weight, reps, RPE, and 90-second rest countdown.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Trap-Bar Deadlift\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"275 lbs × 5 (+10 lb)\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Last Week\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"265 lbs × 5\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Volume\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"6,840 lbs Total\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Log Set & Start 90s\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrFitWorkoutLoggerView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"SET 3 OF 4\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Active Strength Set & Rest Timer Screen\")\n                    .font(.title2.bold())\n\n                Text(\"Live gym logger recording weight, reps, RPE, and 90-second rest countdown.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Trap-Bar Deadlift\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"275 lbs × 5 (+10 lb)\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Last Week\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"265 lbs × 5\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Volume\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"6,840 lbs Total\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Log Set & Start 90s\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "    <span class=\"ap-pill\">SET 3 OF 4</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Active Strength Set & Rest Timer Screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Live gym logger recording weight, reps, RPE, and 90-second rest countdown.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Trap-Bar Deadlift</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">275 lbs × 5 (+10 lb)</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Last Week</span><strong>265 lbs × 5</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Volume</span><strong>6,840 lbs Total</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-fit-workout-logger\">Log Set & Start 90s</a></div>"
+}

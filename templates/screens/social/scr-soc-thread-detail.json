@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "slug": "scr-soc-thread-detail",
+    "kind": "screen",
+    "category": "social",
+    "title": "Discussion Thread & Nested Replies Screen",
+    "description": "Focused forum post screen with upvote pill, author badge, and reply bar.",
+    "tags": [
+      "social",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ]
+  },
+  "preview": {
+    "layout": "social",
+    "badge": "DISCUSSION",
+    "headline": "Discussion Thread & Nested Replies Screen",
+    "subtitle": "Focused forum post screen with upvote pill, author badge, and reply bar.",
+    "kpiLabel": "Thread #418",
+    "kpiVal": "24 Upvotes · 9 Replies",
+    "cta": "Post Reply",
+    "rows": [
+      [
+        "Channel",
+        "#postgres-internals"
+      ],
+      [
+        "Status",
+        "Solved ✓"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.social\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrSocThreadDetail(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"DISCUSSION\") })\n            Text(\"Discussion Thread & Nested Replies Screen\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Focused forum post screen with upvote pill, author badge, and reply bar.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Thread #418\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"24 Upvotes · 9 Replies\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Channel\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"#postgres-internals\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Status\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"Solved ✓\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Post Reply\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrSocThreadDetailView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"DISCUSSION\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Discussion Thread & Nested Replies Screen\")\n                    .font(.title2.bold())\n\n                Text(\"Focused forum post screen with upvote pill, author badge, and reply bar.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Thread #418\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"24 Upvotes · 9 Replies\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Channel\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"#postgres-internals\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Status\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"Solved ✓\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Post Reply\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "    <span class=\"ap-pill\">DISCUSSION</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Discussion Thread & Nested Replies Screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Focused forum post screen with upvote pill, author badge, and reply bar.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Thread #418</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">24 Upvotes · 9 Replies</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Channel</span><strong>#postgres-internals</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Status</span><strong>Solved ✓</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-soc-thread-detail\">Post Reply</a></div>"
+}

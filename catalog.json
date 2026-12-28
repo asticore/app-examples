@@ -1,167 +1,2667 @@
 {
-  "name": "App Examples (Kotlin Jetpack Compose + SwiftUI)",
+  "name": "App Examples (Android Kotlin + Apple SwiftUI + JSON + HTML)",
   "schemaVersion": 1,
   "platforms": [
     "android-kotlin",
-    "ios-swiftui"
+    "ios-swiftui",
+    "web-html"
   ],
   "categories": {
     "sections": [
       {
         "id": "header",
-        "label": "Header",
-        "count": 1
+        "label": "Top Bars & Headers",
+        "count": 6
       },
       {
         "id": "navigation",
-        "label": "Navigation",
-        "count": 1
+        "label": "Tab Bars & Navigation",
+        "count": 6
       },
       {
         "id": "hero",
-        "label": "Hero",
-        "count": 1
+        "label": "Hero & Banners",
+        "count": 6
       },
       {
         "id": "cards",
-        "label": "Cards",
-        "count": 1
+        "label": "Cards & Media",
+        "count": 6
       },
       {
         "id": "stats",
-        "label": "Stats",
-        "count": 1
+        "label": "Stats, Charts & KPIs",
+        "count": 6
       },
       {
         "id": "lists",
-        "label": "Lists",
-        "count": 1
+        "label": "Lists, Settings & Rows",
+        "count": 6
       },
       {
         "id": "forms",
-        "label": "Forms",
-        "count": 1
+        "label": "Forms, Inputs & OTP",
+        "count": 6
       },
       {
         "id": "feedback",
-        "label": "Feedback",
-        "count": 1
+        "label": "Alerts, Toasts & Empty States",
+        "count": 6
+      },
+      {
+        "id": "sheets",
+        "label": "Bottom Sheets & Modals",
+        "count": 5
+      },
+      {
+        "id": "badges",
+        "label": "Chips, Badges & Timelines",
+        "count": 5
       }
     ],
     "screens": [
       {
         "id": "onboarding",
-        "label": "Onboarding",
-        "count": 1
+        "label": "Onboarding & Welcome",
+        "count": 5
       },
       {
         "id": "auth",
-        "label": "Auth",
-        "count": 1
+        "label": "Auth, Passkey & 2FA",
+        "count": 5
       },
       {
         "id": "home",
-        "label": "Home",
-        "count": 1
+        "label": "Home & Dashboards",
+        "count": 5
       },
       {
         "id": "shop",
-        "label": "Shop",
-        "count": 2
+        "label": "Shop, Cart & Checkout",
+        "count": 6
       },
       {
         "id": "profile",
-        "label": "Profile",
-        "count": 1
+        "label": "Profile, Account & Settings",
+        "count": 5
       },
       {
         "id": "social",
-        "label": "Social",
-        "count": 1
+        "label": "Social Feed & Community",
+        "count": 5
       },
       {
         "id": "booking",
-        "label": "Booking",
-        "count": 1
+        "label": "Booking & Scheduling",
+        "count": 5
+      },
+      {
+        "id": "fintech",
+        "label": "Wallet, Transfers & Cards",
+        "count": 4
+      },
+      {
+        "id": "chat",
+        "label": "Chat & Messaging",
+        "count": 4
+      },
+      {
+        "id": "media",
+        "label": "Audio, Video & Player",
+        "count": 4
+      },
+      {
+        "id": "maps",
+        "label": "Maps & Delivery Tracking",
+        "count": 4
+      },
+      {
+        "id": "fitness",
+        "label": "Health, Workouts & Habits",
+        "count": 4
+      },
+      {
+        "id": "search",
+        "label": "Search, Filters & Discover",
+        "count": 4
+      },
+      {
+        "id": "paywall",
+        "label": "Paywalls, Plans & Billing",
+        "count": 4
       }
     ]
   },
   "items": [
     {
-      "slug": "screen-login",
-      "kind": "screen",
-      "title": "Full login screen",
-      "category": "auth",
-      "categoryLabel": "Auth",
-      "description": "Complete authentication screen with brand badge, email/password inputs, forgot link, and submit CTA.",
+      "slug": "sec-header-search-avatar",
+      "kind": "section",
+      "title": "Collapsible Search App Top Bar",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Top bar combining title, inline search trigger, and circular avatar.",
       "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "header",
+        "badge": "TOP BAR",
+        "headline": "Collapsible Search App Top Bar",
+        "subtitle": "Top bar combining title, inline search trigger, and circular avatar.",
+        "kpiLabel": "Workspace",
+        "kpiVal": "Active",
+        "cta": "Open Search",
+        "rows": [
+          [
+            "Filter",
+            "All Projects"
+          ],
+          [
+            "Status",
+            "Online Sync"
+          ]
+        ]
+      },
+      "file": "items/sec-header-search-avatar.json",
+      "kotlinFile": "items/sec-header-search-avatar.kt",
+      "swiftFile": "items/sec-header-search-avatar.swift",
+      "htmlFile": "items/sec-header-search-avatar.html"
+    },
+    {
+      "slug": "sec-header-location-picker",
+      "kind": "section",
+      "title": "Delivery Address Selector Top Bar",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Commerce/food header with dropdown location pin and notification bell.",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "header",
+        "badge": "LOCATION",
+        "headline": "Delivery Address Selector Top Bar",
+        "subtitle": "Commerce/food header with dropdown location pin and notification bell.",
+        "kpiLabel": "Deliver To",
+        "kpiVal": "412 Mercer St",
+        "cta": "Change Pin",
+        "rows": [
+          [
+            "ETA",
+            "22–30 mins"
+          ],
+          [
+            "Fee",
+            "$0.00 Express"
+          ]
+        ]
+      },
+      "file": "items/sec-header-location-picker.json",
+      "kotlinFile": "items/sec-header-location-picker.kt",
+      "swiftFile": "items/sec-header-location-picker.swift",
+      "htmlFile": "items/sec-header-location-picker.html"
+    },
+    {
+      "slug": "sec-header-back-share",
+      "kind": "section",
+      "title": "Detail Back Navigation + Share Action",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Standard push-navigation header with back chevron, title, and share icon.",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "header",
+        "badge": "NAVIGATION",
+        "headline": "Detail Back Navigation + Share Action",
+        "subtitle": "Standard push-navigation header with back chevron, title, and share icon.",
+        "kpiLabel": "Detail",
+        "kpiVal": "v3.8",
+        "cta": "Share Item",
+        "rows": [
+          [
+            "Route",
+            "Stack Push"
+          ],
+          [
+            "Actions",
+            "Share · Bookmark"
+          ]
+        ]
+      },
+      "file": "items/sec-header-back-share.json",
+      "kotlinFile": "items/sec-header-back-share.kt",
+      "swiftFile": "items/sec-header-back-share.swift",
+      "htmlFile": "items/sec-header-back-share.html"
+    },
+    {
+      "slug": "sec-header-wallet-balance",
+      "kind": "section",
+      "title": "Header With Live Balance Pill",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Fintech top bar showing user greeting and quick balance pill.",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "header",
+        "badge": "FINTECH BAR",
+        "headline": "Header With Live Balance Pill",
+        "subtitle": "Fintech top bar showing user greeting and quick balance pill.",
+        "kpiLabel": "Available",
+        "kpiVal": "$14,820.50",
+        "cta": "Add Funds",
+        "rows": [
+          [
+            "Currency",
+            "USD · Checking"
+          ],
+          [
+            "Yield",
+            "4.95% APY"
+          ]
+        ]
+      },
+      "file": "items/sec-header-wallet-balance.json",
+      "kotlinFile": "items/sec-header-wallet-balance.kt",
+      "swiftFile": "items/sec-header-wallet-balance.swift",
+      "htmlFile": "items/sec-header-wallet-balance.html"
+    },
+    {
+      "slug": "app-top-bar",
+      "kind": "section",
+      "title": "Top app bar with back and action",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Native top navigation header with back button, screen title, and trailing action icon.",
+      "tags": [
+        "header",
+        "navigation",
+        "top-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "top-bar",
+        "title": "Account"
+      },
+      "file": "items/app-top-bar.json",
+      "kotlinFile": "items/app-top-bar.kt",
+      "swiftFile": "items/app-top-bar.swift",
+      "htmlFile": "items/app-top-bar.html"
+    },
+    {
+      "slug": "sec-header-segmented-toggle",
+      "kind": "section",
+      "title": "Top Bar With Segmented Mode Switch",
+      "category": "header",
+      "categoryLabel": "Top Bars & Headers",
+      "description": "Dual-tab header switching cleanly between Overview and Activity views.",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "header",
+        "badge": "SEGMENTED",
+        "headline": "Top Bar With Segmented Mode Switch",
+        "subtitle": "Dual-tab header switching cleanly between Overview and Activity views.",
+        "kpiLabel": "Mode",
+        "kpiVal": "Overview | Feed",
+        "cta": "Switch View",
+        "rows": [
+          [
+            "Badge",
+            "3 Unread"
+          ],
+          [
+            "Sync",
+            "Realtime"
+          ]
+        ]
+      },
+      "file": "items/sec-header-segmented-toggle.json",
+      "kotlinFile": "items/sec-header-segmented-toggle.kt",
+      "swiftFile": "items/sec-header-segmented-toggle.swift",
+      "htmlFile": "items/sec-header-segmented-toggle.html"
+    },
+    {
+      "slug": "sec-nav-stepper-breadcrumb",
+      "kind": "section",
+      "title": "Checkout 3-Step Progress Indicator",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Horizontal numbered progress bar for Cart, Shipping, and Payment.",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "navigation",
+        "badge": "STEPPER",
+        "headline": "Checkout 3-Step Progress Indicator",
+        "subtitle": "Horizontal numbered progress bar for Cart, Shipping, and Payment.",
+        "kpiLabel": "Progress",
+        "kpiVal": "Step 2 of 3",
+        "cta": "Continue",
+        "rows": [
+          [
+            "Current",
+            "Delivery Slot"
+          ],
+          [
+            "Next",
+            "Apple / Google Pay"
+          ]
+        ]
+      },
+      "file": "items/sec-nav-stepper-breadcrumb.json",
+      "kotlinFile": "items/sec-nav-stepper-breadcrumb.kt",
+      "swiftFile": "items/sec-nav-stepper-breadcrumb.swift",
+      "htmlFile": "items/sec-nav-stepper-breadcrumb.html"
+    },
+    {
+      "slug": "sec-nav-floating-pill-dock",
+      "kind": "section",
+      "title": "Floating Glass Bottom Dock",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Modern floating capsule tab bar with 4 icons and center primary action.",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "navigation",
+        "badge": "DOCK",
+        "headline": "Floating Glass Bottom Dock",
+        "subtitle": "Modern floating capsule tab bar with 4 icons and center primary action.",
+        "kpiLabel": "Active Tab",
+        "kpiVal": "Explore",
+        "cta": "Open Quick Add",
+        "rows": [
+          [
+            "Tabs",
+            "Home · Search · Saved · You"
+          ],
+          [
+            "Style",
+            "Blur Capsule"
+          ]
+        ]
+      },
+      "file": "items/sec-nav-floating-pill-dock.json",
+      "kotlinFile": "items/sec-nav-floating-pill-dock.kt",
+      "swiftFile": "items/sec-nav-floating-pill-dock.swift",
+      "htmlFile": "items/sec-nav-floating-pill-dock.html"
+    },
+    {
+      "slug": "app-bottom-tab-bar",
+      "kind": "section",
+      "title": "Four-tab bottom navigation bar",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Material 3 NavigationBar / SwiftUI TabView bar with Home, Shop, Saved, and Profile tabs.",
+      "tags": [
+        "navigation",
+        "tabs",
+        "bottom-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "tab-bar"
+      },
+      "file": "items/app-bottom-tab-bar.json",
+      "kotlinFile": "items/app-bottom-tab-bar.kt",
+      "swiftFile": "items/app-bottom-tab-bar.swift",
+      "htmlFile": "items/app-bottom-tab-bar.html"
+    },
+    {
+      "slug": "sec-nav-top-scrollable-chips",
+      "kind": "section",
+      "title": "Horizontal Scrollable Category Chips",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Sticky filter chip strip for switching product or feed categories.",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "navigation",
+        "badge": "FILTER CHIPS",
+        "headline": "Horizontal Scrollable Category Chips",
+        "subtitle": "Sticky filter chip strip for switching product or feed categories.",
+        "kpiLabel": "Selected",
+        "kpiVal": "All · Trending",
+        "cta": "Apply Chip",
+        "rows": [
+          [
+            "Count",
+            "8 Categories"
+          ],
+          [
+            "Mode",
+            "Single Select"
+          ]
+        ]
+      },
+      "file": "items/sec-nav-top-scrollable-chips.json",
+      "kotlinFile": "items/sec-nav-top-scrollable-chips.kt",
+      "swiftFile": "items/sec-nav-top-scrollable-chips.swift",
+      "htmlFile": "items/sec-nav-top-scrollable-chips.html"
+    },
+    {
+      "slug": "sec-nav-drawer-account-menu",
+      "kind": "section",
+      "title": "Slide-Over Workspace Switcher Row",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Compact account switcher row listing workspace initials and role badge.",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "navigation",
+        "badge": "SWITCHER",
+        "headline": "Slide-Over Workspace Switcher Row",
+        "subtitle": "Compact account switcher row listing workspace initials and role badge.",
+        "kpiLabel": "Workspace",
+        "kpiVal": "Northstar Labs",
+        "cta": "Switch Org",
+        "rows": [
+          [
+            "Role",
+            "Owner · Pro"
+          ],
+          [
+            "Members",
+            "15 Seats"
+          ]
+        ]
+      },
+      "file": "items/sec-nav-drawer-account-menu.json",
+      "kotlinFile": "items/sec-nav-drawer-account-menu.kt",
+      "swiftFile": "items/sec-nav-drawer-account-menu.swift",
+      "htmlFile": "items/sec-nav-drawer-account-menu.html"
+    },
+    {
+      "slug": "sec-nav-rail-adaptive",
+      "kind": "section",
+      "title": "Tablet / Foldable Navigation Rail",
+      "category": "navigation",
+      "categoryLabel": "Tab Bars & Navigation",
+      "description": "Adaptive side navigation rail for large-screen Android & iPadOS layouts.",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "navigation",
+        "badge": "ADAPTIVE RAIL",
+        "headline": "Tablet / Foldable Navigation Rail",
+        "subtitle": "Adaptive side navigation rail for large-screen Android & iPadOS layouts.",
+        "kpiLabel": "Breakpoint",
+        "kpiVal": "600dp / iPad",
+        "cta": "Toggle Rail",
+        "rows": [
+          [
+            "Items",
+            "5 Primary"
+          ],
+          [
+            "Badge",
+            "Inbox (4)"
+          ]
+        ]
+      },
+      "file": "items/sec-nav-rail-adaptive.json",
+      "kotlinFile": "items/sec-nav-rail-adaptive.kt",
+      "swiftFile": "items/sec-nav-rail-adaptive.swift",
+      "htmlFile": "items/sec-nav-rail-adaptive.html"
+    },
+    {
+      "slug": "sec-hero-streak-ring",
+      "kind": "section",
+      "title": "Daily Streak & Goal Ring Hero",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "Fitness/learning hero card pairing streak count with circular goal progress.",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero",
+        "badge": "STREAK",
+        "headline": "Daily Streak & Goal Ring Hero",
+        "subtitle": "Fitness/learning hero card pairing streak count with circular goal progress.",
+        "kpiLabel": "Daily Streak",
+        "kpiVal": "14 Days",
+        "cta": "Log Today",
+        "rows": [
+          [
+            "Goal",
+            "85% Complete"
+          ],
+          [
+            "Shield",
+            "1 Freeze Left"
+          ]
+        ]
+      },
+      "file": "items/sec-hero-streak-ring.json",
+      "kotlinFile": "items/sec-hero-streak-ring.kt",
+      "swiftFile": "items/sec-hero-streak-ring.swift",
+      "htmlFile": "items/sec-hero-streak-ring.html"
+    },
+    {
+      "slug": "sec-hero-membership-pass",
+      "kind": "section",
+      "title": "Digital Member QR Card Hero",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "High-contrast scannable pass card for gym, museum, or store checkout.",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero",
+        "badge": "MEMBER PASS",
+        "headline": "Digital Member QR Card Hero",
+        "subtitle": "High-contrast scannable pass card for gym, museum, or store checkout.",
+        "kpiLabel": "Gold Tier",
+        "kpiVal": "1,450 Points",
+        "cta": "Show Barcode",
+        "rows": [
+          [
+            "Member ID",
+            "#KG-884012"
+          ],
+          [
+            "Perks",
+            "Free 2-Day Air"
+          ]
+        ]
+      },
+      "file": "items/sec-hero-membership-pass.json",
+      "kotlinFile": "items/sec-hero-membership-pass.kt",
+      "swiftFile": "items/sec-hero-membership-pass.swift",
+      "htmlFile": "items/sec-hero-membership-pass.html"
+    },
+    {
+      "slug": "sec-hero-audio-now-playing",
+      "kind": "section",
+      "title": "Featured Podcast / Album Hero",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "Media hero displaying album artwork placeholder, episode title, and Play CTA.",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero",
+        "badge": "NOW PLAYING",
+        "headline": "Featured Podcast / Album Hero",
+        "subtitle": "Media hero displaying album artwork placeholder, episode title, and Play CTA.",
+        "kpiLabel": "Episode #49",
+        "kpiVal": "36m 18s",
+        "cta": "Play Episode",
+        "rows": [
+          [
+            "Speed",
+            "1.25x Ready"
+          ],
+          [
+            "Offline",
+            "Downloaded ✓"
+          ]
+        ]
+      },
+      "file": "items/sec-hero-audio-now-playing.json",
+      "kotlinFile": "items/sec-hero-audio-now-playing.kt",
+      "swiftFile": "items/sec-hero-audio-now-playing.swift",
+      "htmlFile": "items/sec-hero-audio-now-playing.html"
+    },
+    {
+      "slug": "app-hero-banner",
+      "kind": "section",
+      "title": "Featured promo hero banner card",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "Rounded mobile hero banner with eyebrow label, headline, subtitle, and primary action button.",
+      "tags": [
+        "hero",
+        "banner",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero-banner"
+      },
+      "file": "items/app-hero-banner.json",
+      "kotlinFile": "items/app-hero-banner.kt",
+      "swiftFile": "items/app-hero-banner.swift",
+      "htmlFile": "items/app-hero-banner.html"
+    },
+    {
+      "slug": "sec-hero-weather-summary",
+      "kind": "section",
+      "title": "Location Forecast & UV Hero Card",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "Clean meteorological summary card with high/low temps and hourly strip.",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero",
+        "badge": "FORECAST",
+        "headline": "Location Forecast & UV Hero Card",
+        "subtitle": "Clean meteorological summary card with high/low temps and hourly strip.",
+        "kpiLabel": "Seattle, WA",
+        "kpiVal": "68° Clear",
+        "cta": "View 7-Day",
+        "rows": [
+          [
+            "UV Index",
+            "6 High"
+          ],
+          [
+            "Humidity",
+            "48% Comfortable"
+          ]
+        ]
+      },
+      "file": "items/sec-hero-weather-summary.json",
+      "kotlinFile": "items/sec-hero-weather-summary.kt",
+      "swiftFile": "items/sec-hero-weather-summary.swift",
+      "htmlFile": "items/sec-hero-weather-summary.html"
+    },
+    {
+      "slug": "sec-hero-promo-gradient",
+      "kind": "section",
+      "title": "Promo Spotlight Gradient Card",
+      "category": "hero",
+      "categoryLabel": "Hero & Banners",
+      "description": "Rounded hero banner highlighting seasonal launch with bold action button.",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "hero",
+        "badge": "LAUNCH",
+        "headline": "Promo Spotlight Gradient Card",
+        "subtitle": "Rounded hero banner highlighting seasonal launch with bold action button.",
+        "kpiLabel": "Spring Drop",
+        "kpiVal": "25% Off",
+        "cta": "Shop Collection",
+        "rows": [
+          [
+            "Code",
+            "SPRING25"
+          ],
+          [
+            "Ends",
+            "Sunday 23:59"
+          ]
+        ]
+      },
+      "file": "items/sec-hero-promo-gradient.json",
+      "kotlinFile": "items/sec-hero-promo-gradient.kt",
+      "swiftFile": "items/sec-hero-promo-gradient.swift",
+      "htmlFile": "items/sec-hero-promo-gradient.html"
+    },
+    {
+      "slug": "sec-card-compact-order",
+      "kind": "section",
+      "title": "Compact Order Tracking Card",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Status card with carrier badge, ETA date, and 3-stop progress.",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "cards",
+        "badge": "IN TRANSIT",
+        "headline": "Compact Order Tracking Card",
+        "subtitle": "Status card with carrier badge, ETA date, and 3-stop progress.",
+        "kpiLabel": "Arrives Wed",
+        "kpiVal": "UPS Ground",
+        "cta": "Track Package",
+        "rows": [
+          [
+            "Order",
+            "#ORD-90412"
+          ],
+          [
+            "Stop",
+            "Seattle Hub"
+          ]
+        ]
+      },
+      "file": "items/sec-card-compact-order.json",
+      "kotlinFile": "items/sec-card-compact-order.kt",
+      "swiftFile": "items/sec-card-compact-order.swift",
+      "htmlFile": "items/sec-card-compact-order.html"
+    },
+    {
+      "slug": "sec-card-article-bookmark",
+      "kind": "section",
+      "title": "Editorial Story Card With Save Toggle",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Readable feed card with category tag, reading time, and bookmark icon.",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "cards",
+        "badge": "5 MIN READ",
+        "headline": "Editorial Story Card With Save Toggle",
+        "subtitle": "Readable feed card with category tag, reading time, and bookmark icon.",
+        "kpiLabel": "Calm Software",
+        "kpiVal": "Enterprise UX",
+        "cta": "Read Story",
+        "rows": [
+          [
+            "Author",
+            "Clara Vance"
+          ],
+          [
+            "Saved",
+            "In Queue"
+          ]
+        ]
+      },
+      "file": "items/sec-card-article-bookmark.json",
+      "kotlinFile": "items/sec-card-article-bookmark.kt",
+      "swiftFile": "items/sec-card-article-bookmark.swift",
+      "htmlFile": "items/sec-card-article-bookmark.html"
+    },
+    {
+      "slug": "sec-card-flight-leg",
+      "kind": "section",
+      "title": "Mobile Flight Leg Summary Card",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Compact SFO → NRT boarding summary with gate, seat, and boarding time.",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "cards",
+        "badge": "FLIGHT AP 017",
+        "headline": "Mobile Flight Leg Summary Card",
+        "subtitle": "Compact SFO → NRT boarding summary with gate, seat, and boarding time.",
+        "kpiLabel": "SFO → NRT",
+        "kpiVal": "Gate G94 · 14A",
+        "cta": "Open Wallet Pass",
+        "rows": [
+          [
+            "Boarding",
+            "11:00 Group 2"
+          ],
+          [
+            "Status",
+            "On Time ✓"
+          ]
+        ]
+      },
+      "file": "items/sec-card-flight-leg.json",
+      "kotlinFile": "items/sec-card-flight-leg.kt",
+      "swiftFile": "items/sec-card-flight-leg.swift",
+      "htmlFile": "items/sec-card-flight-leg.html"
+    },
+    {
+      "slug": "app-product-card",
+      "kind": "section",
+      "title": "Mobile product card with rating",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Elevated product tile displaying photo placeholder, star rating, price, and Add button.",
+      "tags": [
+        "cards",
+        "product",
+        "shop"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "product-card"
+      },
+      "file": "items/app-product-card.json",
+      "kotlinFile": "items/app-product-card.kt",
+      "swiftFile": "items/app-product-card.swift",
+      "htmlFile": "items/app-product-card.html"
+    },
+    {
+      "slug": "sec-card-property-listing",
+      "kind": "section",
+      "title": "Real Estate Listing Thumbnail Card",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Property preview tile showing price, bed/bath/sqft, and open-house pill.",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "cards",
+        "badge": "JUST LISTED",
+        "headline": "Real Estate Listing Thumbnail Card",
+        "subtitle": "Property preview tile showing price, bed/bath/sqft, and open-house pill.",
+        "kpiLabel": "$985,000",
+        "kpiVal": "3 Bd · 2.5 Ba",
+        "cta": "Book Tour",
+        "rows": [
+          [
+            "Area",
+            "Ballard · 2,140 sf"
+          ],
+          [
+            "Open",
+            "Sat 1–4 PM"
+          ]
+        ]
+      },
+      "file": "items/sec-card-property-listing.json",
+      "kotlinFile": "items/sec-card-property-listing.kt",
+      "swiftFile": "items/sec-card-property-listing.swift",
+      "htmlFile": "items/sec-card-property-listing.html"
+    },
+    {
+      "slug": "sec-card-credit-virtual",
+      "kind": "section",
+      "title": "Virtual Corporate Card Preview",
+      "category": "cards",
+      "categoryLabel": "Cards & Media",
+      "description": "Masked card tile displaying monthly spend progress and freeze toggle.",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "cards",
+        "badge": "VIRTUAL CARD",
+        "headline": "Virtual Corporate Card Preview",
+        "subtitle": "Masked card tile displaying monthly spend progress and freeze toggle.",
+        "kpiLabel": "Infra •••• 3309",
+        "kpiVal": "$1,842 / $5,000",
+        "cta": "Freeze Card",
+        "rows": [
+          [
+            "Holder",
+            "Marcus C."
+          ],
+          [
+            "Auto-OCR",
+            "Enabled"
+          ]
+        ]
+      },
+      "file": "items/sec-card-credit-virtual.json",
+      "kotlinFile": "items/sec-card-credit-virtual.kt",
+      "swiftFile": "items/sec-card-credit-virtual.swift",
+      "htmlFile": "items/sec-card-credit-virtual.html"
+    },
+    {
+      "slug": "sec-stats-quota-progress",
+      "kind": "section",
+      "title": "API Usage & Quota Meter Row",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "Developer usage bar displaying consumed requests and reset date.",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "stats",
+        "badge": "QUOTA",
+        "headline": "API Usage & Quota Meter Row",
+        "subtitle": "Developer usage bar displaying consumed requests and reset date.",
+        "kpiLabel": "Monthly Events",
+        "kpiVal": "610k / 1M",
+        "cta": "Upgrade Quota",
+        "rows": [
+          [
+            "Reset",
+            "June 1 UTC"
+          ],
+          [
+            "Burst",
+            "Enabled"
+          ]
+        ]
+      },
+      "file": "items/sec-stats-quota-progress.json",
+      "kotlinFile": "items/sec-stats-quota-progress.kt",
+      "swiftFile": "items/sec-stats-quota-progress.swift",
+      "htmlFile": "items/sec-stats-quota-progress.html"
+    },
+    {
+      "slug": "sec-stats-portfolio-split",
+      "kind": "section",
+      "title": "Asset Allocation Horizontal Bar",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "Finance breakdown contrasting equities, bonds, and high-yield cash.",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "stats",
+        "badge": "ALLOCATION",
+        "headline": "Asset Allocation Horizontal Bar",
+        "subtitle": "Finance breakdown contrasting equities, bonds, and high-yield cash.",
+        "kpiLabel": "Total Assets",
+        "kpiVal": "$240,000",
+        "cta": "Rebalance",
+        "rows": [
+          [
+            "Equities",
+            "62% ($148.8k)"
+          ],
+          [
+            "Cash + T-Bills",
+            "38% ($91.2k)"
+          ]
+        ]
+      },
+      "file": "items/sec-stats-portfolio-split.json",
+      "kotlinFile": "items/sec-stats-portfolio-split.kt",
+      "swiftFile": "items/sec-stats-portfolio-split.swift",
+      "htmlFile": "items/sec-stats-portfolio-split.html"
+    },
+    {
+      "slug": "sec-stats-battery-solar",
+      "kind": "section",
+      "title": "Home Solar & Battery Flow Card",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "IoT energy summary showing solar generation, home load, and battery SOC.",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "stats",
+        "badge": "SOLAR + GRID",
+        "headline": "Home Solar & Battery Flow Card",
+        "subtitle": "IoT energy summary showing solar generation, home load, and battery SOC.",
+        "kpiLabel": "Battery SOC",
+        "kpiVal": "96% (25.9 kWh)",
+        "cta": "Manage Modes",
+        "rows": [
+          [
+            "Solar Now",
+            "5.4 kW"
+          ],
+          [
+            "Grid Export",
+            "+3.1 kW"
+          ]
+        ]
+      },
+      "file": "items/sec-stats-battery-solar.json",
+      "kotlinFile": "items/sec-stats-battery-solar.kt",
+      "swiftFile": "items/sec-stats-battery-solar.swift",
+      "htmlFile": "items/sec-stats-battery-solar.html"
+    },
+    {
+      "slug": "sec-stats-sparkline-mrr",
+      "kind": "section",
+      "title": "Revenue & Growth Metric Tile",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "KPI card highlighting MRR total, delta pill, and weekly trend bars.",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "stats",
+        "badge": "MONTHLY MRR",
+        "headline": "Revenue & Growth Metric Tile",
+        "subtitle": "KPI card highlighting MRR total, delta pill, and weekly trend bars.",
+        "kpiLabel": "Net MRR",
+        "kpiVal": "$68,420 (+14%)",
+        "cta": "Open Analytics",
+        "rows": [
+          [
+            "Churn",
+            "1.2% Low"
+          ],
+          [
+            "NRR",
+            "118%"
+          ]
+        ]
+      },
+      "file": "items/sec-stats-sparkline-mrr.json",
+      "kotlinFile": "items/sec-stats-sparkline-mrr.kt",
+      "swiftFile": "items/sec-stats-sparkline-mrr.swift",
+      "htmlFile": "items/sec-stats-sparkline-mrr.html"
+    },
+    {
+      "slug": "sec-stats-sleep-recovery",
+      "kind": "section",
+      "title": "Sleep & HRV Recovery Score Row",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "Health metric block comparing sleep duration, deep sleep, and readiness.",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "stats",
+        "badge": "READINESS",
+        "headline": "Sleep & HRV Recovery Score Row",
+        "subtitle": "Health metric block comparing sleep duration, deep sleep, and readiness.",
+        "kpiLabel": "Sleep Score",
+        "kpiVal": "91 / 100",
+        "cta": "View Trends",
+        "rows": [
+          [
+            "Duration",
+            "7h 42m"
+          ],
+          [
+            "Resting HR",
+            "54 bpm"
+          ]
+        ]
+      },
+      "file": "items/sec-stats-sleep-recovery.json",
+      "kotlinFile": "items/sec-stats-sleep-recovery.kt",
+      "swiftFile": "items/sec-stats-sleep-recovery.swift",
+      "htmlFile": "items/sec-stats-sleep-recovery.html"
+    },
+    {
+      "slug": "app-kpi-grid",
+      "kind": "section",
+      "title": "Two-by-two KPI metric grid",
+      "category": "stats",
+      "categoryLabel": "Stats, Charts & KPIs",
+      "description": "Compact mobile dashboard grid showing four key metrics with percentage delta labels.",
+      "tags": [
+        "stats",
+        "kpi",
+        "dashboard"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "kpi-grid"
+      },
+      "file": "items/app-kpi-grid.json",
+      "kotlinFile": "items/app-kpi-grid.kt",
+      "swiftFile": "items/app-kpi-grid.swift",
+      "htmlFile": "items/app-kpi-grid.html"
+    },
+    {
+      "slug": "sec-list-connected-devices",
+      "kind": "section",
+      "title": "Active Signed-In Devices Security List",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Account security list showing OS, city, last active, and Sign Out button.",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "lists",
+        "badge": "SESSIONS",
+        "headline": "Active Signed-In Devices Security List",
+        "subtitle": "Account security list showing OS, city, last active, and Sign Out button.",
+        "kpiLabel": "Trusted Devices",
+        "kpiVal": "2 Active",
+        "cta": "Revoke Others",
+        "rows": [
+          [
+            "MacBook Pro",
+            "Seattle · Now"
+          ],
+          [
+            "iPhone 16 Pro",
+            "Biometric ✓"
+          ]
+        ]
+      },
+      "file": "items/sec-list-connected-devices.json",
+      "kotlinFile": "items/sec-list-connected-devices.kt",
+      "swiftFile": "items/sec-list-connected-devices.swift",
+      "htmlFile": "items/sec-list-connected-devices.html"
+    },
+    {
+      "slug": "sec-list-faq-expandable",
+      "kind": "section",
+      "title": "Expandable Accordion FAQ Rows",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Native disclosure/accordion rows for billing and shipping answers.",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "lists",
+        "badge": "HELP & FAQ",
+        "headline": "Expandable Accordion FAQ Rows",
+        "subtitle": "Native disclosure/accordion rows for billing and shipping answers.",
+        "kpiLabel": "Common Qs",
+        "kpiVal": "4 Topics",
+        "cta": "Contact Support",
+        "rows": [
+          [
+            "60-Day Returns",
+            "Free Label"
+          ],
+          [
+            "Seats",
+            "Prorated Daily"
+          ]
+        ]
+      },
+      "file": "items/sec-list-faq-expandable.json",
+      "kotlinFile": "items/sec-list-faq-expandable.kt",
+      "swiftFile": "items/sec-list-faq-expandable.swift",
+      "htmlFile": "items/sec-list-faq-expandable.html"
+    },
+    {
+      "slug": "app-settings-group",
+      "kind": "section",
+      "title": "Grouped settings rows with toggles",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Native preference list featuring switches for notifications, dark mode, and biometry.",
+      "tags": [
+        "lists",
+        "settings",
+        "toggle"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "settings-group"
+      },
+      "file": "items/app-settings-group.json",
+      "kotlinFile": "items/app-settings-group.kt",
+      "swiftFile": "items/app-settings-group.swift",
+      "htmlFile": "items/app-settings-group.html"
+    },
+    {
+      "slug": "sec-list-checklist-tasks",
+      "kind": "section",
+      "title": "Interactive To-Do / Onboarding Checklist",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Checkable task rows with completion badge and next-step deep link.",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "lists",
+        "badge": "CHECKLIST",
+        "headline": "Interactive To-Do / Onboarding Checklist",
+        "subtitle": "Checkable task rows with completion badge and next-step deep link.",
+        "kpiLabel": "Setup Tasks",
+        "kpiVal": "3 of 5 Done",
+        "cta": "Finish Setup",
+        "rows": [
+          [
+            "Postgres Sync",
+            "Completed ✓"
+          ],
+          [
+            "Slack Alerts",
+            "Pending"
+          ]
+        ]
+      },
+      "file": "items/sec-list-checklist-tasks.json",
+      "kotlinFile": "items/sec-list-checklist-tasks.kt",
+      "swiftFile": "items/sec-list-checklist-tasks.swift",
+      "htmlFile": "items/sec-list-checklist-tasks.html"
+    },
+    {
+      "slug": "sec-list-tx-ledger-rows",
+      "kind": "section",
+      "title": "Recent Bank Transactions List",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Clean merchant rows with category icons, timestamps, and +/- amounts.",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "lists",
+        "badge": "LEDGER",
+        "headline": "Recent Bank Transactions List",
+        "subtitle": "Clean merchant rows with category icons, timestamps, and +/- amounts.",
+        "kpiLabel": "Recent Activity",
+        "kpiVal": "3 Settled",
+        "cta": "Export CSV",
+        "rows": [
+          [
+            "Northstar Payroll",
+            "+$3,840.00"
+          ],
+          [
+            "AWS EMEA",
+            "-$142.19"
+          ]
+        ]
+      },
+      "file": "items/sec-list-tx-ledger-rows.json",
+      "kotlinFile": "items/sec-list-tx-ledger-rows.kt",
+      "swiftFile": "items/sec-list-tx-ledger-rows.swift",
+      "htmlFile": "items/sec-list-tx-ledger-rows.html"
+    },
+    {
+      "slug": "sec-list-notification-prefs",
+      "kind": "section",
+      "title": "Toggleable Notification Preference Rows",
+      "category": "lists",
+      "categoryLabel": "Lists, Settings & Rows",
+      "description": "Grouped settings switches for Push, Email Digest, and Quiet Hours.",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "lists",
+        "badge": "PREFERENCES",
+        "headline": "Toggleable Notification Preference Rows",
+        "subtitle": "Grouped settings switches for Push, Email Digest, and Quiet Hours.",
+        "kpiLabel": "Push & Alerts",
+        "kpiVal": "3 Channels",
+        "cta": "Save Settings",
+        "rows": [
+          [
+            "Critical P1",
+            "Always On"
+          ],
+          [
+            "Quiet Hours",
+            "22:00–07:00"
+          ]
+        ]
+      },
+      "file": "items/sec-list-notification-prefs.json",
+      "kotlinFile": "items/sec-list-notification-prefs.kt",
+      "swiftFile": "items/sec-list-notification-prefs.swift",
+      "htmlFile": "items/sec-list-notification-prefs.html"
+    },
+    {
+      "slug": "sec-form-rating-feedback",
+      "kind": "section",
+      "title": "5-Star Rating + Optional Note Form",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Post-delivery feedback block with star selector and comment field.",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "forms",
+        "badge": "FEEDBACK",
+        "headline": "5-Star Rating + Optional Note Form",
+        "subtitle": "Post-delivery feedback block with star selector and comment field.",
+        "kpiLabel": "Rate Experience",
+        "kpiVal": "★ ★ ★ ★ ★",
+        "cta": "Submit Rating",
+        "rows": [
+          [
+            "Reward",
+            "+150 Points"
+          ],
+          [
+            "Time",
+            "15 Seconds"
+          ]
+        ]
+      },
+      "file": "items/sec-form-rating-feedback.json",
+      "kotlinFile": "items/sec-form-rating-feedback.kt",
+      "swiftFile": "items/sec-form-rating-feedback.swift",
+      "htmlFile": "items/sec-form-rating-feedback.html"
+    },
+    {
+      "slug": "sec-form-otp-six-digit",
+      "kind": "section",
+      "title": "6-Digit Verification OTP Input Row",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Auto-focus segmented 6-box code entry with countdown resend timer.",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "forms",
+        "badge": "2FA CODE",
+        "headline": "6-Digit Verification OTP Input Row",
+        "subtitle": "Auto-focus segmented 6-box code entry with countdown resend timer.",
+        "kpiLabel": "Verify Email",
+        "kpiVal": "849 - 201",
+        "cta": "Verify Code",
+        "rows": [
+          [
+            "Expires",
+            "09:42 Left"
+          ],
+          [
+            "Method",
+            "Authenticator / Email"
+          ]
+        ]
+      },
+      "file": "items/sec-form-otp-six-digit.json",
+      "kotlinFile": "items/sec-form-otp-six-digit.kt",
+      "swiftFile": "items/sec-form-otp-six-digit.swift",
+      "htmlFile": "items/sec-form-otp-six-digit.html"
+    },
+    {
+      "slug": "sec-form-credit-card-pay",
+      "kind": "section",
+      "title": "Card & Express Pay Input Block",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Payment sheet inputs with Apple Pay / Google Pay express button.",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "forms",
+        "badge": "PAYMENT",
+        "headline": "Card & Express Pay Input Block",
+        "subtitle": "Payment sheet inputs with Apple Pay / Google Pay express button.",
+        "kpiLabel": "Total Due",
+        "kpiVal": "$184.00",
+        "cta": "Pay $184.00",
+        "rows": [
+          [
+            "Apple / Google Pay",
+            "1-Tap Ready"
+          ],
+          [
+            "Security",
+            "PCI Tokenized"
+          ]
+        ]
+      },
+      "file": "items/sec-form-credit-card-pay.json",
+      "kotlinFile": "items/sec-form-credit-card-pay.kt",
+      "swiftFile": "items/sec-form-credit-card-pay.swift",
+      "htmlFile": "items/sec-form-credit-card-pay.html"
+    },
+    {
+      "slug": "app-auth-form",
+      "kind": "section",
+      "title": "Email and password sign-in form",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Native form block with email input, masked password field, and full-width submit button.",
+      "tags": [
+        "forms",
         "auth",
-        "login",
-        "screen"
+        "login"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "screen-login"
+        "layout": "auth-form"
       },
-      "file": "items/screen-login.json",
-      "kotlinFile": "items/screen-login.kt",
-      "swiftFile": "items/screen-login.swift"
+      "file": "items/app-auth-form.json",
+      "kotlinFile": "items/app-auth-form.kt",
+      "swiftFile": "items/app-auth-form.swift",
+      "htmlFile": "items/app-auth-form.html"
     },
     {
-      "slug": "screen-appointment-booking",
-      "kind": "screen",
-      "title": "Appointment booking screen",
-      "category": "booking",
-      "categoryLabel": "Booking",
-      "description": "Scheduling screen with selectable date strip, time slot chips, and Confirm Booking button.",
+      "slug": "sec-form-password-strength",
+      "kind": "section",
+      "title": "New Password + Live Strength Meter",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Account security form displaying 4-rule complexity checklist.",
       "tags": [
-        "booking",
-        "calendar",
-        "screen"
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "screen-booking"
+        "layout": "forms",
+        "badge": "PASSWORD",
+        "headline": "New Password + Live Strength Meter",
+        "subtitle": "Account security form displaying 4-rule complexity checklist.",
+        "kpiLabel": "Strength",
+        "kpiVal": "Strong (16 chars)",
+        "cta": "Update Password",
+        "rows": [
+          [
+            "Passkey Alt",
+            "Recommended ✓"
+          ],
+          [
+            "Min Length",
+            "12+ Chars"
+          ]
+        ]
       },
-      "file": "items/screen-appointment-booking.json",
-      "kotlinFile": "items/screen-appointment-booking.kt",
-      "swiftFile": "items/screen-appointment-booking.swift"
+      "file": "items/sec-form-password-strength.json",
+      "kotlinFile": "items/sec-form-password-strength.kt",
+      "swiftFile": "items/sec-form-password-strength.swift",
+      "htmlFile": "items/sec-form-password-strength.html"
     },
     {
-      "slug": "screen-dashboard-home",
-      "kind": "screen",
-      "title": "Dashboard home screen",
-      "category": "home",
-      "categoryLabel": "Home",
-      "description": "Mobile home overview with greeting header, 2×2 KPI metrics, activity list, and bottom tab bar.",
+      "slug": "sec-form-address-shipping",
+      "kind": "section",
+      "title": "Shipping Address Entry Form Group",
+      "category": "forms",
+      "categoryLabel": "Forms, Inputs & OTP",
+      "description": "Structured mobile form fields for Street, Apt, City, and Postal Code.",
       "tags": [
-        "home",
-        "dashboard",
-        "screen"
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "screen-dashboard"
+        "layout": "forms",
+        "badge": "ADDRESS",
+        "headline": "Shipping Address Entry Form Group",
+        "subtitle": "Structured mobile form fields for Street, Apt, City, and Postal Code.",
+        "kpiLabel": "Delivery Details",
+        "kpiVal": "Auto-Complete",
+        "cta": "Save Address",
+        "rows": [
+          [
+            "Validation",
+            "USPS Verified"
+          ],
+          [
+            "Default",
+            "Primary Home"
+          ]
+        ]
       },
-      "file": "items/screen-dashboard-home.json",
-      "kotlinFile": "items/screen-dashboard-home.kt",
-      "swiftFile": "items/screen-dashboard-home.swift"
+      "file": "items/sec-form-address-shipping.json",
+      "kotlinFile": "items/sec-form-address-shipping.kt",
+      "swiftFile": "items/sec-form-address-shipping.swift",
+      "htmlFile": "items/sec-form-address-shipping.html"
+    },
+    {
+      "slug": "app-empty-state",
+      "kind": "section",
+      "title": "Empty state card with action",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Friendly empty state placeholder with icon badge, explanation copy, and CTA button.",
+      "tags": [
+        "feedback",
+        "empty-state",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "empty-state"
+      },
+      "file": "items/app-empty-state.json",
+      "kotlinFile": "items/app-empty-state.kt",
+      "swiftFile": "items/app-empty-state.swift",
+      "htmlFile": "items/app-empty-state.html"
+    },
+    {
+      "slug": "sec-fb-snackbar-undo",
+      "kind": "section",
+      "title": "Floating Undo Toast / Snackbar",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Bottom confirmation bar with 5-second Undo action after archive/delete.",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "feedback",
+        "badge": "UNDO TOAST",
+        "headline": "Floating Undo Toast / Snackbar",
+        "subtitle": "Bottom confirmation bar with 5-second Undo action after archive/delete.",
+        "kpiLabel": "Archived",
+        "kpiVal": "Item Moved",
+        "cta": "Undo Action",
+        "rows": [
+          [
+            "Duration",
+            "5 Seconds"
+          ],
+          [
+            "Shortcut",
+            "Cmd+Z"
+          ]
+        ]
+      },
+      "file": "items/sec-fb-snackbar-undo.json",
+      "kotlinFile": "items/sec-fb-snackbar-undo.kt",
+      "swiftFile": "items/sec-fb-snackbar-undo.swift",
+      "htmlFile": "items/sec-fb-snackbar-undo.html"
+    },
+    {
+      "slug": "sec-fb-offline-banner",
+      "kind": "section",
+      "title": "Offline Sync Queue Status Banner",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Graceful offline indicator showing queued local edits waiting for LTE.",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "feedback",
+        "badge": "OFFLINE MODE",
+        "headline": "Offline Sync Queue Status Banner",
+        "subtitle": "Graceful offline indicator showing queued local edits waiting for LTE.",
+        "kpiLabel": "Local Queue",
+        "kpiVal": "3 Edits Saved",
+        "cta": "Retry Sync",
+        "rows": [
+          [
+            "Storage",
+            "Encrypted SQLite"
+          ],
+          [
+            "Auto-Sync",
+            "On Reconnect"
+          ]
+        ]
+      },
+      "file": "items/sec-fb-offline-banner.json",
+      "kotlinFile": "items/sec-fb-offline-banner.kt",
+      "swiftFile": "items/sec-fb-offline-banner.swift",
+      "htmlFile": "items/sec-fb-offline-banner.html"
+    },
+    {
+      "slug": "sec-fb-success-confetti",
+      "kind": "section",
+      "title": "Payment / Order Confirmed Success Hero",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Reassuring checkmark badge + transaction reference + receipt action.",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "feedback",
+        "badge": "CONFIRMED",
+        "headline": "Payment / Order Confirmed Success Hero",
+        "subtitle": "Reassuring checkmark badge + transaction reference + receipt action.",
+        "kpiLabel": "Order Paid",
+        "kpiVal": "#ORD-90412",
+        "cta": "View Receipt",
+        "rows": [
+          [
+            "Amount",
+            "$184.00"
+          ],
+          [
+            "ETA",
+            "Wed May 22"
+          ]
+        ]
+      },
+      "file": "items/sec-fb-success-confetti.json",
+      "kotlinFile": "items/sec-fb-success-confetti.kt",
+      "swiftFile": "items/sec-fb-success-confetti.swift",
+      "htmlFile": "items/sec-fb-success-confetti.html"
+    },
+    {
+      "slug": "sec-fb-permission-primer",
+      "kind": "section",
+      "title": "Pre-Prompt Location / Notification Primer",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Friendly value-first explanation modal before OS permission dialog.",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "feedback",
+        "badge": "PERMISSION",
+        "headline": "Pre-Prompt Location / Notification Primer",
+        "subtitle": "Friendly value-first explanation modal before OS permission dialog.",
+        "kpiLabel": "Enable Alerts",
+        "kpiVal": "Live Delivery",
+        "cta": "Allow Alerts",
+        "rows": [
+          [
+            "Privacy",
+            "Order updates only"
+          ],
+          [
+            "Skip",
+            "Not Now"
+          ]
+        ]
+      },
+      "file": "items/sec-fb-permission-primer.json",
+      "kotlinFile": "items/sec-fb-permission-primer.kt",
+      "swiftFile": "items/sec-fb-permission-primer.swift",
+      "htmlFile": "items/sec-fb-permission-primer.html"
+    },
+    {
+      "slug": "sec-fb-skeleton-loading",
+      "kind": "section",
+      "title": "Shimmer Loading Placeholder Card",
+      "category": "feedback",
+      "categoryLabel": "Alerts, Toasts & Empty States",
+      "description": "Smooth skeleton placeholder geometry matching final feed card layout.",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "feedback",
+        "badge": "LOADING",
+        "headline": "Shimmer Loading Placeholder Card",
+        "subtitle": "Smooth skeleton placeholder geometry matching final feed card layout.",
+        "kpiLabel": "Fetching Data",
+        "kpiVal": "Skeleton UI",
+        "cta": "Cancel",
+        "rows": [
+          [
+            "Latency",
+            "~180ms"
+          ],
+          [
+            "Cache",
+            "Stale-While-Reval"
+          ]
+        ]
+      },
+      "file": "items/sec-fb-skeleton-loading.json",
+      "kotlinFile": "items/sec-fb-skeleton-loading.kt",
+      "swiftFile": "items/sec-fb-skeleton-loading.swift",
+      "htmlFile": "items/sec-fb-skeleton-loading.html"
+    },
+    {
+      "slug": "sec-sheet-date-time-picker",
+      "kind": "section",
+      "title": "Appointment Slot Picker Sheet",
+      "category": "sheets",
+      "categoryLabel": "Bottom Sheets & Modals",
+      "description": "Day strip + morning/afternoon time-slot grid inside a modal sheet.",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "sheets",
+        "badge": "BOOK SLOT",
+        "headline": "Appointment Slot Picker Sheet",
+        "subtitle": "Day strip + morning/afternoon time-slot grid inside a modal sheet.",
+        "kpiLabel": "Selected Slot",
+        "kpiVal": "Thu May 28 · 10:30",
+        "cta": "Confirm Slot",
+        "rows": [
+          [
+            "Duration",
+            "45 Mins"
+          ],
+          [
+            "Timezone",
+            "America/Los_Angeles"
+          ]
+        ]
+      },
+      "file": "items/sec-sheet-date-time-picker.json",
+      "kotlinFile": "items/sec-sheet-date-time-picker.kt",
+      "swiftFile": "items/sec-sheet-date-time-picker.swift",
+      "htmlFile": "items/sec-sheet-date-time-picker.html"
+    },
+    {
+      "slug": "sec-sheet-biometric-confirm",
+      "kind": "section",
+      "title": "Biometric Transfer Approval Sheet",
+      "category": "sheets",
+      "categoryLabel": "Bottom Sheets & Modals",
+      "description": "High-assurance Face ID / Fingerprint confirmation sheet before wire transfer.",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "sheets",
+        "badge": "BIOMETRIC",
+        "headline": "Biometric Transfer Approval Sheet",
+        "subtitle": "High-assurance Face ID / Fingerprint confirmation sheet before wire transfer.",
+        "kpiLabel": "Confirm Wire",
+        "kpiVal": "$2,500.00 → Elena",
+        "cta": "Confirm w/ Biometric",
+        "rows": [
+          [
+            "Fee",
+            "$0.00 ACH"
+          ],
+          [
+            "Arrival",
+            "Instant"
+          ]
+        ]
+      },
+      "file": "items/sec-sheet-biometric-confirm.json",
+      "kotlinFile": "items/sec-sheet-biometric-confirm.kt",
+      "swiftFile": "items/sec-sheet-biometric-confirm.swift",
+      "htmlFile": "items/sec-sheet-biometric-confirm.html"
+    },
+    {
+      "slug": "sec-sheet-destructive-confirm",
+      "kind": "section",
+      "title": "Destructive Delete Confirmation Sheet",
+      "category": "sheets",
+      "categoryLabel": "Bottom Sheets & Modals",
+      "description": "Safety sheet requiring explicit confirmation before workspace deletion.",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "sheets",
+        "badge": "CONFIRM",
+        "headline": "Destructive Delete Confirmation Sheet",
+        "subtitle": "Safety sheet requiring explicit confirmation before workspace deletion.",
+        "kpiLabel": "Delete Workspace?",
+        "kpiVal": "staging-v1",
+        "cta": "Delete Forever",
+        "rows": [
+          [
+            "Grace",
+            "14-Day Archive"
+          ],
+          [
+            "Undo",
+            "Export JSON First"
+          ]
+        ]
+      },
+      "file": "items/sec-sheet-destructive-confirm.json",
+      "kotlinFile": "items/sec-sheet-destructive-confirm.kt",
+      "swiftFile": "items/sec-sheet-destructive-confirm.swift",
+      "htmlFile": "items/sec-sheet-destructive-confirm.html"
+    },
+    {
+      "slug": "sec-sheet-filter-sort",
+      "kind": "section",
+      "title": "Filter & Sort Bottom Sheet",
+      "category": "sheets",
+      "categoryLabel": "Bottom Sheets & Modals",
+      "description": "Draggable modal sheet for price range, in-stock toggle, and sort order.",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "sheets",
+        "badge": "FILTER SHEET",
+        "headline": "Filter & Sort Bottom Sheet",
+        "subtitle": "Draggable modal sheet for price range, in-stock toggle, and sort order.",
+        "kpiLabel": "Matching Items",
+        "kpiVal": "42 Results",
+        "cta": "Apply Filters",
+        "rows": [
+          [
+            "Sort By",
+            "Best Match"
+          ],
+          [
+            "In Stock",
+            "Enabled ✓"
+          ]
+        ]
+      },
+      "file": "items/sec-sheet-filter-sort.json",
+      "kotlinFile": "items/sec-sheet-filter-sort.kt",
+      "swiftFile": "items/sec-sheet-filter-sort.swift",
+      "htmlFile": "items/sec-sheet-filter-sort.html"
+    },
+    {
+      "slug": "sec-sheet-share-referral",
+      "kind": "section",
+      "title": "Share & Referral Copy Link Sheet",
+      "category": "sheets",
+      "categoryLabel": "Bottom Sheets & Modals",
+      "description": "Bottom sheet displaying personal referral URL, QR code, and share targets.",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "sheets",
+        "badge": "REFERRAL",
+        "headline": "Share & Referral Copy Link Sheet",
+        "subtitle": "Bottom sheet displaying personal referral URL, QR code, and share targets.",
+        "kpiLabel": "Give $25, Get $25",
+        "kpiVal": "northstar.io/r/alex",
+        "cta": "Copy Invite Link",
+        "rows": [
+          [
+            "Earned YTD",
+            "$125.00"
+          ],
+          [
+            "Friends",
+            "5 Joined"
+          ]
+        ]
+      },
+      "file": "items/sec-sheet-share-referral.json",
+      "kotlinFile": "items/sec-sheet-share-referral.kt",
+      "swiftFile": "items/sec-sheet-share-referral.swift",
+      "htmlFile": "items/sec-sheet-share-referral.html"
+    },
+    {
+      "slug": "sec-badge-order-timeline",
+      "kind": "section",
+      "title": "4-Stop Vertical Delivery Timeline",
+      "category": "badges",
+      "categoryLabel": "Chips, Badges & Timelines",
+      "description": "Connected vertical status dots showing Ordered, Packed, Shipped, Delivered.",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "badges",
+        "badge": "TIMELINE",
+        "headline": "4-Stop Vertical Delivery Timeline",
+        "subtitle": "Connected vertical status dots showing Ordered, Packed, Shipped, Delivered.",
+        "kpiLabel": "Stage 3 of 4",
+        "kpiVal": "Out for Delivery",
+        "cta": "Open Carrier Map",
+        "rows": [
+          [
+            "Carrier",
+            "UPS Ground"
+          ],
+          [
+            "ETA",
+            "Today by 18:00"
+          ]
+        ]
+      },
+      "file": "items/sec-badge-order-timeline.json",
+      "kotlinFile": "items/sec-badge-order-timeline.kt",
+      "swiftFile": "items/sec-badge-order-timeline.swift",
+      "htmlFile": "items/sec-badge-order-timeline.html"
+    },
+    {
+      "slug": "sec-badge-countdown-timer",
+      "kind": "section",
+      "title": "Flash Sale Countdown Pill Strip",
+      "category": "badges",
+      "categoryLabel": "Chips, Badges & Timelines",
+      "description": "Monospace hours/minutes/seconds urgency chip row.",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "badges",
+        "badge": "COUNTDOWN",
+        "headline": "Flash Sale Countdown Pill Strip",
+        "subtitle": "Monospace hours/minutes/seconds urgency chip row.",
+        "kpiLabel": "Ends In",
+        "kpiVal": "07h : 42m : 19s",
+        "cta": "Shop Flash Sale",
+        "rows": [
+          [
+            "Offer",
+            "25% Off"
+          ],
+          [
+            "Code",
+            "FLASH25"
+          ]
+        ]
+      },
+      "file": "items/sec-badge-countdown-timer.json",
+      "kotlinFile": "items/sec-badge-countdown-timer.kt",
+      "swiftFile": "items/sec-badge-countdown-timer.swift",
+      "htmlFile": "items/sec-badge-countdown-timer.html"
+    },
+    {
+      "slug": "sec-badge-loyalty-tier-bar",
+      "kind": "section",
+      "title": "Loyalty Tier Progress Pill & Meter",
+      "category": "badges",
+      "categoryLabel": "Chips, Badges & Timelines",
+      "description": "Compact tier badge + spend meter toward Platinum status.",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "badges",
+        "badge": "LOYALTY",
+        "headline": "Loyalty Tier Progress Pill & Meter",
+        "subtitle": "Compact tier badge + spend meter toward Platinum status.",
+        "kpiLabel": "Gold Tier",
+        "kpiVal": "$418 / $500 YTD",
+        "cta": "View Perks",
+        "rows": [
+          [
+            "Multiplier",
+            "2.0x Points"
+          ],
+          [
+            "Next",
+            "Platinum Free Air"
+          ]
+        ]
+      },
+      "file": "items/sec-badge-loyalty-tier-bar.json",
+      "kotlinFile": "items/sec-badge-loyalty-tier-bar.kt",
+      "swiftFile": "items/sec-badge-loyalty-tier-bar.swift",
+      "htmlFile": "items/sec-badge-loyalty-tier-bar.html"
+    },
+    {
+      "slug": "sec-badge-avatar-stack",
+      "kind": "section",
+      "title": "Overlapping Teammate Avatar Stack",
+      "category": "badges",
+      "categoryLabel": "Chips, Badges & Timelines",
+      "description": "Compact collaborator pile showing active workspace editors + count.",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "badges",
+        "badge": "COLLABORATORS",
+        "headline": "Overlapping Teammate Avatar Stack",
+        "subtitle": "Compact collaborator pile showing active workspace editors + count.",
+        "kpiLabel": "Active Now",
+        "kpiVal": "8 Teammates",
+        "cta": "Invite More",
+        "rows": [
+          [
+            "Viewers",
+            "Free Unlimited"
+          ],
+          [
+            "Editors",
+            "10 Seats"
+          ]
+        ]
+      },
+      "file": "items/sec-badge-avatar-stack.json",
+      "kotlinFile": "items/sec-badge-avatar-stack.kt",
+      "swiftFile": "items/sec-badge-avatar-stack.swift",
+      "htmlFile": "items/sec-badge-avatar-stack.html"
+    },
+    {
+      "slug": "sec-badge-status-pills",
+      "kind": "section",
+      "title": "Semantic Status & SLA Badges Row",
+      "category": "badges",
+      "categoryLabel": "Chips, Badges & Timelines",
+      "description": "Reusable status pills for Paid, Pending, Overdue, and Verified.",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "badges",
+        "badge": "STATUS PILLS",
+        "headline": "Semantic Status & SLA Badges Row",
+        "subtitle": "Reusable status pills for Paid, Pending, Overdue, and Verified.",
+        "kpiLabel": "Variants",
+        "kpiVal": "4 Semantic Tones",
+        "cta": "Copy Tokens",
+        "rows": [
+          [
+            "Success",
+            "Paid · Verified"
+          ],
+          [
+            "Warning",
+            "Past Due · Retry"
+          ]
+        ]
+      },
+      "file": "items/sec-badge-status-pills.json",
+      "kotlinFile": "items/sec-badge-status-pills.kt",
+      "swiftFile": "items/sec-badge-status-pills.swift",
+      "htmlFile": "items/sec-badge-status-pills.html"
+    },
+    {
+      "slug": "scr-onb-workspace-create",
+      "kind": "screen",
+      "title": "Create Team Workspace Screen",
+      "category": "onboarding",
+      "categoryLabel": "Onboarding & Welcome",
+      "description": "Guided workspace naming, URL slug check, and invite-peers flow.",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "onboarding",
+        "badge": "WORKSPACE",
+        "headline": "Create Team Workspace Screen",
+        "subtitle": "Guided workspace naming, URL slug check, and invite-peers flow.",
+        "kpiLabel": "Name Your Team",
+        "kpiVal": "northstar.io/acme",
+        "cta": "Create Workspace",
+        "rows": [
+          [
+            "Plan",
+            "14-Day Pro Trial"
+          ],
+          [
+            "Card Needed",
+            "No"
+          ]
+        ]
+      },
+      "file": "items/scr-onb-workspace-create.json",
+      "kotlinFile": "items/scr-onb-workspace-create.kt",
+      "swiftFile": "items/scr-onb-workspace-create.swift",
+      "htmlFile": "items/scr-onb-workspace-create.html"
+    },
+    {
+      "slug": "scr-onb-goal-personalize",
+      "kind": "screen",
+      "title": "Goal Personalization Onboarding Screen",
+      "category": "onboarding",
+      "categoryLabel": "Onboarding & Welcome",
+      "description": "Selectable multi-chip interest picker tailoring home feed on Day 0.",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "onboarding",
+        "badge": "STEP 2 OF 3",
+        "headline": "Goal Personalization Onboarding Screen",
+        "subtitle": "Selectable multi-chip interest picker tailoring home feed on Day 0.",
+        "kpiLabel": "Pick Your Focus",
+        "kpiVal": "Finance · Fitness · Ops",
+        "cta": "Continue Setup",
+        "rows": [
+          [
+            "Selected",
+            "2 Goals"
+          ],
+          [
+            "Skip",
+            "Anytime"
+          ]
+        ]
+      },
+      "file": "items/scr-onb-goal-personalize.json",
+      "kotlinFile": "items/scr-onb-goal-personalize.kt",
+      "swiftFile": "items/scr-onb-goal-personalize.swift",
+      "htmlFile": "items/scr-onb-goal-personalize.html"
+    },
+    {
+      "slug": "scr-onb-push-primer",
+      "kind": "screen",
+      "title": "Notification & Biometric Primer Screen",
+      "category": "onboarding",
+      "categoryLabel": "Onboarding & Welcome",
+      "description": "Clean value-first onboarding screen explaining push alerts and Face ID.",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "onboarding",
+        "badge": "PERMISSIONS",
+        "headline": "Notification & Biometric Primer Screen",
+        "subtitle": "Clean value-first onboarding screen explaining push alerts and Face ID.",
+        "kpiLabel": "Stay in the Loop",
+        "kpiVal": "Zero Marketing Spam",
+        "cta": "Enable Notifications",
+        "rows": [
+          [
+            "Security",
+            "Face ID / Biometrics"
+          ],
+          [
+            "Control",
+            "Mute Anytime"
+          ]
+        ]
+      },
+      "file": "items/scr-onb-push-primer.json",
+      "kotlinFile": "items/scr-onb-push-primer.kt",
+      "swiftFile": "items/scr-onb-push-primer.swift",
+      "htmlFile": "items/scr-onb-push-primer.html"
+    },
+    {
+      "slug": "scr-onb-plan-starter",
+      "kind": "screen",
+      "title": "Onboarding Starter Template Chooser",
+      "category": "onboarding",
+      "categoryLabel": "Onboarding & Welcome",
+      "description": "Pick a pre-built dashboard template before landing on home screen.",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "onboarding",
+        "badge": "TEMPLATES",
+        "headline": "Onboarding Starter Template Chooser",
+        "subtitle": "Pick a pre-built dashboard template before landing on home screen.",
+        "kpiLabel": "Start Fast",
+        "kpiVal": "3 Proven Boards",
+        "cta": "Clone & Launch",
+        "rows": [
+          [
+            "SaaS Metrics",
+            "MRR & Churn"
+          ],
+          [
+            "Ops",
+            "SLAs & Latency"
+          ]
+        ]
+      },
+      "file": "items/scr-onb-plan-starter.json",
+      "kotlinFile": "items/scr-onb-plan-starter.kt",
+      "swiftFile": "items/scr-onb-plan-starter.swift",
+      "htmlFile": "items/scr-onb-plan-starter.html"
     },
     {
       "slug": "screen-onboarding-welcome",
       "kind": "screen",
       "title": "Welcome onboarding screen",
       "category": "onboarding",
-      "categoryLabel": "Onboarding",
+      "categoryLabel": "Onboarding & Welcome",
       "description": "Full-screen intro with hero artwork, value headline, Get Started button, and Sign In link.",
       "tags": [
         "onboarding",
@@ -170,44 +2670,460 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
         "layout": "screen-onboarding"
       },
       "file": "items/screen-onboarding-welcome.json",
       "kotlinFile": "items/screen-onboarding-welcome.kt",
-      "swiftFile": "items/screen-onboarding-welcome.swift"
+      "swiftFile": "items/screen-onboarding-welcome.swift",
+      "htmlFile": "items/screen-onboarding-welcome.html"
     },
     {
-      "slug": "screen-profile-settings",
+      "slug": "scr-auth-otp-verify",
       "kind": "screen",
-      "title": "Profile and settings screen",
-      "category": "profile",
-      "categoryLabel": "Profile",
-      "description": "User account screen combining avatar header, stats summary, and grouped preference toggles.",
+      "title": "6-Digit 2FA Verification Screen",
+      "category": "auth",
+      "categoryLabel": "Auth, Passkey & 2FA",
+      "description": "Focused OTP verification screen with paste support and 30s resend timer.",
       "tags": [
-        "profile",
-        "settings",
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "auth",
+        "badge": "2FA VERIFY",
+        "headline": "6-Digit 2FA Verification Screen",
+        "subtitle": "Focused OTP verification screen with paste support and 30s resend timer.",
+        "kpiLabel": "Check Your Inbox",
+        "kpiVal": "Sent to a***@co.io",
+        "cta": "Confirm 6-Digit Code",
+        "rows": [
+          [
+            "Resend",
+            "Available in 28s"
+          ],
+          [
+            "Trust",
+            "Remember 30d"
+          ]
+        ]
+      },
+      "file": "items/scr-auth-otp-verify.json",
+      "kotlinFile": "items/scr-auth-otp-verify.kt",
+      "swiftFile": "items/scr-auth-otp-verify.swift",
+      "htmlFile": "items/scr-auth-otp-verify.html"
+    },
+    {
+      "slug": "scr-auth-sso-domain",
+      "kind": "screen",
+      "title": "Enterprise Domain SSO Login Screen",
+      "category": "auth",
+      "categoryLabel": "Auth, Passkey & 2FA",
+      "description": "Work-email lookup routing corporate users straight to Okta or Azure AD.",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "auth",
+        "badge": "SAML 2.0 SSO",
+        "headline": "Enterprise Domain SSO Login Screen",
+        "subtitle": "Work-email lookup routing corporate users straight to Okta or Azure AD.",
+        "kpiLabel": "Enterprise Login",
+        "kpiVal": "@company.com",
+        "cta": "Continue With SSO",
+        "rows": [
+          [
+            "IdP",
+            "Okta · Entra ID"
+          ],
+          [
+            "SCIM",
+            "Auto-Provisioned"
+          ]
+        ]
+      },
+      "file": "items/scr-auth-sso-domain.json",
+      "kotlinFile": "items/scr-auth-sso-domain.kt",
+      "swiftFile": "items/scr-auth-sso-domain.swift",
+      "htmlFile": "items/scr-auth-sso-domain.html"
+    },
+    {
+      "slug": "screen-login",
+      "kind": "screen",
+      "title": "Full login screen",
+      "category": "auth",
+      "categoryLabel": "Auth, Passkey & 2FA",
+      "description": "Complete authentication screen with brand badge, email/password inputs, forgot link, and submit CTA.",
+      "tags": [
+        "auth",
+        "login",
         "screen"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "screen-profile"
+        "layout": "screen-login"
       },
-      "file": "items/screen-profile-settings.json",
-      "kotlinFile": "items/screen-profile-settings.kt",
-      "swiftFile": "items/screen-profile-settings.swift"
+      "file": "items/screen-login.json",
+      "kotlinFile": "items/screen-login.kt",
+      "swiftFile": "items/screen-login.swift",
+      "htmlFile": "items/screen-login.html"
+    },
+    {
+      "slug": "scr-auth-passkey-signin",
+      "kind": "screen",
+      "title": "Passkey & Magic-Link Sign-In Screen",
+      "category": "auth",
+      "categoryLabel": "Auth, Passkey & 2FA",
+      "description": "Modern passwordless login prioritizing biometrics with email magic-link fallback.",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "auth",
+        "badge": "PASSWORDLESS",
+        "headline": "Passkey & Magic-Link Sign-In Screen",
+        "subtitle": "Modern passwordless login prioritizing biometrics with email magic-link fallback.",
+        "kpiLabel": "Sign In Faster",
+        "kpiVal": "Face ID / Passkey",
+        "cta": "Continue With Passkey",
+        "rows": [
+          [
+            "Fallback",
+            "Email Magic Link"
+          ],
+          [
+            "SSO",
+            "Okta / Google"
+          ]
+        ]
+      },
+      "file": "items/scr-auth-passkey-signin.json",
+      "kotlinFile": "items/scr-auth-passkey-signin.kt",
+      "swiftFile": "items/scr-auth-passkey-signin.swift",
+      "htmlFile": "items/scr-auth-passkey-signin.html"
+    },
+    {
+      "slug": "scr-auth-forgot-password",
+      "kind": "screen",
+      "title": "Reset Password & Recovery Screen",
+      "category": "auth",
+      "categoryLabel": "Auth, Passkey & 2FA",
+      "description": "Calm password reset flow confirming check-your-inbox state.",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "auth",
+        "badge": "RECOVERY",
+        "headline": "Reset Password & Recovery Screen",
+        "subtitle": "Calm password reset flow confirming check-your-inbox state.",
+        "kpiLabel": "Reset Access",
+        "kpiVal": "Encrypted Link",
+        "cta": "Send Reset Link",
+        "rows": [
+          [
+            "Expiry",
+            "15 Minutes"
+          ],
+          [
+            "Support",
+            "Need 2FA Help?"
+          ]
+        ]
+      },
+      "file": "items/scr-auth-forgot-password.json",
+      "kotlinFile": "items/scr-auth-forgot-password.kt",
+      "swiftFile": "items/scr-auth-forgot-password.swift",
+      "htmlFile": "items/scr-auth-forgot-password.html"
+    },
+    {
+      "slug": "scr-home-creator-hub",
+      "kind": "screen",
+      "title": "Creator Analytics & Payout Home Screen",
+      "category": "home",
+      "categoryLabel": "Home & Dashboards",
+      "description": "Creator mobile dashboard tracking subscribers, views, and Friday payout.",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "home",
+        "badge": "CREATOR",
+        "headline": "Creator Analytics & Payout Home Screen",
+        "subtitle": "Creator mobile dashboard tracking subscribers, views, and Friday payout.",
+        "kpiLabel": "Paid Subscribers",
+        "kpiVal": "1,002 ($7.2k/mo)",
+        "cta": "View Payouts",
+        "rows": [
+          [
+            "Next ACH",
+            "Friday $1,840"
+          ],
+          [
+            "Open Rate",
+            "58.4% Avg"
+          ]
+        ]
+      },
+      "file": "items/scr-home-creator-hub.json",
+      "kotlinFile": "items/scr-home-creator-hub.kt",
+      "swiftFile": "items/scr-home-creator-hub.swift",
+      "htmlFile": "items/scr-home-creator-hub.html"
+    },
+    {
+      "slug": "screen-dashboard-home",
+      "kind": "screen",
+      "title": "Dashboard home screen",
+      "category": "home",
+      "categoryLabel": "Home & Dashboards",
+      "description": "Mobile home overview with greeting header, 2×2 KPI metrics, activity list, and bottom tab bar.",
+      "tags": [
+        "home",
+        "dashboard",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "screen-dashboard"
+      },
+      "file": "items/screen-dashboard-home.json",
+      "kotlinFile": "items/screen-dashboard-home.kt",
+      "swiftFile": "items/screen-dashboard-home.swift",
+      "htmlFile": "items/screen-dashboard-home.html"
+    },
+    {
+      "slug": "scr-home-ecommerce-store",
+      "kind": "screen",
+      "title": "Retail Brand Storefront Home Screen",
+      "category": "home",
+      "categoryLabel": "Home & Dashboards",
+      "description": "Visual shop home pairing seasonal hero, category chips, and 2-col grid.",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "home",
+        "badge": "STOREFRONT",
+        "headline": "Retail Brand Storefront Home Screen",
+        "subtitle": "Visual shop home pairing seasonal hero, category chips, and 2-col grid.",
+        "kpiLabel": "Autumn Edit",
+        "kpiVal": "New Arrivals",
+        "cta": "Shop Collection",
+        "rows": [
+          [
+            "Free Ship",
+            "Orders > $75"
+          ],
+          [
+            "Member",
+            "2x Points Active"
+          ]
+        ]
+      },
+      "file": "items/scr-home-ecommerce-store.json",
+      "kotlinFile": "items/scr-home-ecommerce-store.kt",
+      "swiftFile": "items/scr-home-ecommerce-store.swift",
+      "htmlFile": "items/scr-home-ecommerce-store.html"
+    },
+    {
+      "slug": "scr-home-saas-pulse",
+      "kind": "screen",
+      "title": "SaaS Metrics Mobile Command Screen",
+      "category": "home",
+      "categoryLabel": "Home & Dashboards",
+      "description": "Founder home screen with MRR hero, active users sparkline, and recent events.",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "home",
+        "badge": "COMMAND",
+        "headline": "SaaS Metrics Mobile Command Screen",
+        "subtitle": "Founder home screen with MRR hero, active users sparkline, and recent events.",
+        "kpiLabel": "Today’s Revenue",
+        "kpiVal": "$6,410 (+18%)",
+        "cta": "View Full Report",
+        "rows": [
+          [
+            "Active Trials",
+            "42 Workspaces"
+          ],
+          [
+            "P1 Incidents",
+            "0 Open ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-home-saas-pulse.json",
+      "kotlinFile": "items/scr-home-saas-pulse.kt",
+      "swiftFile": "items/scr-home-saas-pulse.swift",
+      "htmlFile": "items/scr-home-saas-pulse.html"
+    },
+    {
+      "slug": "scr-home-iot-smart-home",
+      "kind": "screen",
+      "title": "Smart Home Room & Climate Control Screen",
+      "category": "home",
+      "categoryLabel": "Home & Dashboards",
+      "description": "Connected home dashboard toggling lights, thermostat 69°F, and lock state.",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "home",
+        "badge": "HOME CONTROL",
+        "headline": "Smart Home Room & Climate Control Screen",
+        "subtitle": "Connected home dashboard toggling lights, thermostat 69°F, and lock state.",
+        "kpiLabel": "All Systems OK",
+        "kpiVal": "69°F · Locked ✓",
+        "cta": "Arm Away Mode",
+        "rows": [
+          [
+            "Front Door",
+            "Locked (94% Bat)"
+          ],
+          [
+            "Solar",
+            "+4.2 kW Clean"
+          ]
+        ]
+      },
+      "file": "items/scr-home-iot-smart-home.json",
+      "kotlinFile": "items/scr-home-iot-smart-home.kt",
+      "swiftFile": "items/scr-home-iot-smart-home.swift",
+      "htmlFile": "items/scr-home-iot-smart-home.html"
+    },
+    {
+      "slug": "scr-shop-promo-code-cart",
+      "kind": "screen",
+      "title": "Bag With Promo Code & Shipping Meter",
+      "category": "shop",
+      "categoryLabel": "Shop, Cart & Checkout",
+      "description": "High-converting cart screen showing free-shipping progress bar and coupon input.",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "shop",
+        "badge": "BAG (2 ITEMS)",
+        "headline": "Bag With Promo Code & Shipping Meter",
+        "subtitle": "High-converting cart screen showing free-shipping progress bar and coupon input.",
+        "kpiLabel": "Subtotal",
+        "kpiVal": "$184.00 (Free Ship ✓)",
+        "cta": "Proceed to Checkout",
+        "rows": [
+          [
+            "Code Applied",
+            "WELCOME15 (-$27.60)"
+          ],
+          [
+            "Express",
+            "Apple / Google Pay"
+          ]
+        ]
+      },
+      "file": "items/scr-shop-promo-code-cart.json",
+      "kotlinFile": "items/scr-shop-promo-code-cart.kt",
+      "swiftFile": "items/scr-shop-promo-code-cart.swift",
+      "htmlFile": "items/scr-shop-promo-code-cart.html"
     },
     {
       "slug": "screen-cart-checkout",
       "kind": "screen",
       "title": "Cart and checkout summary screen",
       "category": "shop",
-      "categoryLabel": "Shop",
+      "categoryLabel": "Shop, Cart & Checkout",
       "description": "Shopping bag screen listing items, subtotal breakdown, and full-width Checkout button.",
       "tags": [
         "shop",
@@ -217,21 +3133,109 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
         "layout": "screen-cart"
       },
       "file": "items/screen-cart-checkout.json",
       "kotlinFile": "items/screen-cart-checkout.kt",
-      "swiftFile": "items/screen-cart-checkout.swift"
+      "swiftFile": "items/screen-cart-checkout.swift",
+      "htmlFile": "items/screen-cart-checkout.html"
+    },
+    {
+      "slug": "scr-shop-order-history",
+      "kind": "screen",
+      "title": "Order History & Reorder Screen",
+      "category": "shop",
+      "categoryLabel": "Shop, Cart & Checkout",
+      "description": "Past purchases list with tracking status pills and 1-tap Buy Again.",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "shop",
+        "badge": "ORDERS",
+        "headline": "Order History & Reorder Screen",
+        "subtitle": "Past purchases list with tracking status pills and 1-tap Buy Again.",
+        "kpiLabel": "Past Orders",
+        "kpiVal": "6 Completed",
+        "cta": "Reorder Essentials",
+        "rows": [
+          [
+            "Latest",
+            "#ORD-90412 Arrived"
+          ],
+          [
+            "Returns",
+            "60-Day Free"
+          ]
+        ]
+      },
+      "file": "items/scr-shop-order-history.json",
+      "kotlinFile": "items/scr-shop-order-history.kt",
+      "swiftFile": "items/scr-shop-order-history.swift",
+      "htmlFile": "items/scr-shop-order-history.html"
+    },
+    {
+      "slug": "scr-shop-order-confirmed",
+      "kind": "screen",
+      "title": "Post-Checkout Celebration & Track Screen",
+      "category": "shop",
+      "categoryLabel": "Shop, Cart & Checkout",
+      "description": "Confirmed order screen displaying order ID, delivery date, and Wallet receipt.",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "shop",
+        "badge": "CONFIRMED ✓",
+        "headline": "Post-Checkout Celebration & Track Screen",
+        "subtitle": "Confirmed order screen displaying order ID, delivery date, and Wallet receipt.",
+        "kpiLabel": "Thank You!",
+        "kpiVal": "#ORD-90412",
+        "cta": "Track Live Parcel",
+        "rows": [
+          [
+            "Arrival",
+            "Wed May 22"
+          ],
+          [
+            "Carrier",
+            "UPS Ground"
+          ]
+        ]
+      },
+      "file": "items/scr-shop-order-confirmed.json",
+      "kotlinFile": "items/scr-shop-order-confirmed.kt",
+      "swiftFile": "items/scr-shop-order-confirmed.swift",
+      "htmlFile": "items/scr-shop-order-confirmed.html"
     },
     {
       "slug": "screen-product-detail",
       "kind": "screen",
       "title": "Product detail screen",
       "category": "shop",
-      "categoryLabel": "Shop",
+      "categoryLabel": "Shop, Cart & Checkout",
       "description": "E-commerce product view with image gallery placeholder, title, rating, price, and Add to Cart bar.",
       "tags": [
         "shop",
@@ -240,21 +3244,435 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
         "layout": "screen-product"
       },
       "file": "items/screen-product-detail.json",
       "kotlinFile": "items/screen-product-detail.kt",
-      "swiftFile": "items/screen-product-detail.swift"
+      "swiftFile": "items/screen-product-detail.swift",
+      "htmlFile": "items/screen-product-detail.html"
+    },
+    {
+      "slug": "scr-shop-wishlist-saved",
+      "kind": "screen",
+      "title": "Saved Wishlist & Price-Drop Screen",
+      "category": "shop",
+      "categoryLabel": "Shop, Cart & Checkout",
+      "description": "Shopper saved items screen flagging markdown badges and 1-tap Move to Bag.",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "shop",
+        "badge": "WISHLIST",
+        "headline": "Saved Wishlist & Price-Drop Screen",
+        "subtitle": "Shopper saved items screen flagging markdown badges and 1-tap Move to Bag.",
+        "kpiLabel": "Saved Items",
+        "kpiVal": "4 Pieces · 1 On Sale",
+        "cta": "Move Sale Item to Bag",
+        "rows": [
+          [
+            "Price Drop",
+            "Merino Shirt -20%"
+          ],
+          [
+            "Stock",
+            "Low (4 Left)"
+          ]
+        ]
+      },
+      "file": "items/scr-shop-wishlist-saved.json",
+      "kotlinFile": "items/scr-shop-wishlist-saved.kt",
+      "swiftFile": "items/scr-shop-wishlist-saved.swift",
+      "htmlFile": "items/scr-shop-wishlist-saved.html"
+    },
+    {
+      "slug": "scr-prof-security-center",
+      "kind": "screen",
+      "title": "Account Security & Passkeys Screen",
+      "category": "profile",
+      "categoryLabel": "Profile, Account & Settings",
+      "description": "Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "profile",
+        "badge": "SECURITY",
+        "headline": "Account Security & Passkeys Screen",
+        "subtitle": "Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.",
+        "kpiLabel": "Posture Score",
+        "kpiVal": "100 / 100 Strong",
+        "cta": "Add Passkey",
+        "rows": [
+          [
+            "Sessions",
+            "2 Trusted Devices"
+          ],
+          [
+            "Backup Codes",
+            "Saved ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-prof-security-center.json",
+      "kotlinFile": "items/scr-prof-security-center.kt",
+      "swiftFile": "items/scr-prof-security-center.swift",
+      "htmlFile": "items/scr-prof-security-center.html"
+    },
+    {
+      "slug": "scr-prof-data-export-gdpr",
+      "kind": "screen",
+      "title": "Privacy, Export & Account Deletion Screen",
+      "category": "profile",
+      "categoryLabel": "Profile, Account & Settings",
+      "description": "Self-serve GDPR JSON/CSV archive request and 14-day deletion controls.",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "profile",
+        "badge": "PRIVACY",
+        "headline": "Privacy, Export & Account Deletion Screen",
+        "subtitle": "Self-serve GDPR JSON/CSV archive request and 14-day deletion controls.",
+        "kpiLabel": "Your Data",
+        "kpiVal": "100% Portable",
+        "cta": "Request Archive ZIP",
+        "rows": [
+          [
+            "Analytics",
+            "Opted Out"
+          ],
+          [
+            "Retention",
+            "Zero AI Training"
+          ]
+        ]
+      },
+      "file": "items/scr-prof-data-export-gdpr.json",
+      "kotlinFile": "items/scr-prof-data-export-gdpr.kt",
+      "swiftFile": "items/scr-prof-data-export-gdpr.swift",
+      "htmlFile": "items/scr-prof-data-export-gdpr.html"
+    },
+    {
+      "slug": "screen-profile-settings",
+      "kind": "screen",
+      "title": "Profile and settings screen",
+      "category": "profile",
+      "categoryLabel": "Profile, Account & Settings",
+      "description": "User account screen combining avatar header, stats summary, and grouped preference toggles.",
+      "tags": [
+        "profile",
+        "settings",
+        "screen"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "screen-profile"
+      },
+      "file": "items/screen-profile-settings.json",
+      "kotlinFile": "items/screen-profile-settings.kt",
+      "swiftFile": "items/screen-profile-settings.swift",
+      "htmlFile": "items/screen-profile-settings.html"
+    },
+    {
+      "slug": "scr-prof-billing-plan",
+      "kind": "screen",
+      "title": "Subscription Plan & Invoices Screen",
+      "category": "profile",
+      "categoryLabel": "Profile, Account & Settings",
+      "description": "View active Pro plan, seat usage, card on file, and downloadable PDF receipts.",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "profile",
+        "badge": "BILLING",
+        "headline": "Subscription Plan & Invoices Screen",
+        "subtitle": "View active Pro plan, seat usage, card on file, and downloadable PDF receipts.",
+        "kpiLabel": "Pro Annual",
+        "kpiVal": "$79/mo (10 Seats)",
+        "cta": "Manage Plan & Seats",
+        "rows": [
+          [
+            "Next Bill",
+            "June 18, 2026"
+          ],
+          [
+            "Invoices",
+            "Download PDF"
+          ]
+        ]
+      },
+      "file": "items/scr-prof-billing-plan.json",
+      "kotlinFile": "items/scr-prof-billing-plan.kt",
+      "swiftFile": "items/scr-prof-billing-plan.swift",
+      "htmlFile": "items/scr-prof-billing-plan.html"
+    },
+    {
+      "slug": "scr-prof-appearance-theme",
+      "kind": "screen",
+      "title": "Theme, Accent Color & Density Screen",
+      "category": "profile",
+      "categoryLabel": "Profile, Account & Settings",
+      "description": "In-app customization screen for Light/Dark/System mode and brand accent.",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "profile",
+        "badge": "APPEARANCE",
+        "headline": "Theme, Accent Color & Density Screen",
+        "subtitle": "In-app customization screen for Light/Dark/System mode and brand accent.",
+        "kpiLabel": "Active Theme",
+        "kpiVal": "System · Indigo",
+        "cta": "Apply Theme",
+        "rows": [
+          [
+            "Contrast",
+            "WCAG AAA"
+          ],
+          [
+            "Font Size",
+            "Dynamic Type"
+          ]
+        ]
+      },
+      "file": "items/scr-prof-appearance-theme.json",
+      "kotlinFile": "items/scr-prof-appearance-theme.kt",
+      "swiftFile": "items/scr-prof-appearance-theme.swift",
+      "htmlFile": "items/scr-prof-appearance-theme.html"
+    },
+    {
+      "slug": "scr-soc-member-directory",
+      "kind": "screen",
+      "title": "Community Builders Directory Screen",
+      "category": "social",
+      "categoryLabel": "Social Feed & Community",
+      "description": "Searchable member cards showing role, city, and shared topic tags.",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "social",
+        "badge": "MEMBERS",
+        "headline": "Community Builders Directory Screen",
+        "subtitle": "Searchable member cards showing role, city, and shared topic tags.",
+        "kpiLabel": "Builders",
+        "kpiVal": "18,400 Members",
+        "cta": "Connect / Coffee",
+        "rows": [
+          [
+            "Pod",
+            "Seattle / UTC-8"
+          ],
+          [
+            "Topics",
+            "Rust · Postgres"
+          ]
+        ]
+      },
+      "file": "items/scr-soc-member-directory.json",
+      "kotlinFile": "items/scr-soc-member-directory.kt",
+      "swiftFile": "items/scr-soc-member-directory.swift",
+      "htmlFile": "items/scr-soc-member-directory.html"
+    },
+    {
+      "slug": "scr-soc-create-post",
+      "kind": "screen",
+      "title": "Compose New Post & Tag Picker Screen",
+      "category": "social",
+      "categoryLabel": "Social Feed & Community",
+      "description": "Clean mobile composer with title, Markdown preview, and channel tags.",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "social",
+        "badge": "NEW POST",
+        "headline": "Compose New Post & Tag Picker Screen",
+        "subtitle": "Clean mobile composer with title, Markdown preview, and channel tags.",
+        "kpiLabel": "Publishing To",
+        "kpiVal": "#show-and-tell",
+        "cta": "Publish Post",
+        "rows": [
+          [
+            "Drafts",
+            "Auto-Saved"
+          ],
+          [
+            "Attach",
+            "Code · Image"
+          ]
+        ]
+      },
+      "file": "items/scr-soc-create-post.json",
+      "kotlinFile": "items/scr-soc-create-post.kt",
+      "swiftFile": "items/scr-soc-create-post.swift",
+      "htmlFile": "items/scr-soc-create-post.html"
+    },
+    {
+      "slug": "scr-soc-thread-detail",
+      "kind": "screen",
+      "title": "Discussion Thread & Nested Replies Screen",
+      "category": "social",
+      "categoryLabel": "Social Feed & Community",
+      "description": "Focused forum post screen with upvote pill, author badge, and reply bar.",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "social",
+        "badge": "DISCUSSION",
+        "headline": "Discussion Thread & Nested Replies Screen",
+        "subtitle": "Focused forum post screen with upvote pill, author badge, and reply bar.",
+        "kpiLabel": "Thread #418",
+        "kpiVal": "24 Upvotes · 9 Replies",
+        "cta": "Post Reply",
+        "rows": [
+          [
+            "Channel",
+            "#postgres-internals"
+          ],
+          [
+            "Status",
+            "Solved ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-soc-thread-detail.json",
+      "kotlinFile": "items/scr-soc-thread-detail.kt",
+      "swiftFile": "items/scr-soc-thread-detail.swift",
+      "htmlFile": "items/scr-soc-thread-detail.html"
+    },
+    {
+      "slug": "scr-soc-notifications-inbox",
+      "kind": "screen",
+      "title": "Mentions, Likes & Activity Inbox Screen",
+      "category": "social",
+      "categoryLabel": "Social Feed & Community",
+      "description": "Grouped notification feed separating @mentions, replies, and milestones.",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "social",
+        "badge": "ACTIVITY",
+        "headline": "Mentions, Likes & Activity Inbox Screen",
+        "subtitle": "Grouped notification feed separating @mentions, replies, and milestones.",
+        "kpiLabel": "Unread",
+        "kpiVal": "5 Mentions",
+        "cta": "Mark All Read",
+        "rows": [
+          [
+            "@marcus_dba",
+            "Tagged you 12m ago"
+          ],
+          [
+            "Karma",
+            "+50 Accepted Answer"
+          ]
+        ]
+      },
+      "file": "items/scr-soc-notifications-inbox.json",
+      "kotlinFile": "items/scr-soc-notifications-inbox.kt",
+      "swiftFile": "items/scr-soc-notifications-inbox.swift",
+      "htmlFile": "items/scr-soc-notifications-inbox.html"
     },
     {
       "slug": "screen-feed-list",
       "kind": "screen",
       "title": "Social activity feed screen",
       "category": "social",
-      "categoryLabel": "Social",
+      "categoryLabel": "Social Feed & Community",
       "description": "Scrollable community feed with author headers, media posts, and like/comment action row.",
       "tags": [
         "social",
@@ -263,199 +3681,1417 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
         "layout": "screen-feed"
       },
       "file": "items/screen-feed-list.json",
       "kotlinFile": "items/screen-feed-list.kt",
-      "swiftFile": "items/screen-feed-list.swift"
+      "swiftFile": "items/screen-feed-list.swift",
+      "htmlFile": "items/screen-feed-list.html"
     },
     {
-      "slug": "app-product-card",
-      "kind": "section",
-      "title": "Mobile product card with rating",
-      "category": "cards",
-      "categoryLabel": "Cards",
-      "description": "Elevated product tile displaying photo placeholder, star rating, price, and Add button.",
+      "slug": "screen-appointment-booking",
+      "kind": "screen",
+      "title": "Appointment booking screen",
+      "category": "booking",
+      "categoryLabel": "Booking & Scheduling",
+      "description": "Scheduling screen with selectable date strip, time slot chips, and Confirm Booking button.",
       "tags": [
-        "cards",
-        "product",
-        "shop"
+        "booking",
+        "calendar",
+        "screen"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "product-card"
+        "layout": "screen-booking"
       },
-      "file": "items/app-product-card.json",
-      "kotlinFile": "items/app-product-card.kt",
-      "swiftFile": "items/app-product-card.swift"
+      "file": "items/screen-appointment-booking.json",
+      "kotlinFile": "items/screen-appointment-booking.kt",
+      "swiftFile": "items/screen-appointment-booking.swift",
+      "htmlFile": "items/screen-appointment-booking.html"
     },
     {
-      "slug": "app-empty-state",
-      "kind": "section",
-      "title": "Empty state card with action",
-      "category": "feedback",
-      "categoryLabel": "Feedback",
-      "description": "Friendly empty state placeholder with icon badge, explanation copy, and CTA button.",
+      "slug": "scr-bk-service-menu",
+      "kind": "screen",
+      "title": "Service Catalog & Duration Picker Screen",
+      "category": "booking",
+      "categoryLabel": "Booking & Scheduling",
+      "description": "Salon/clinic/studio booking screen listing treatments, durations, and prices.",
       "tags": [
-        "feedback",
-        "empty-state",
-        "cta"
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "empty-state"
+        "layout": "booking",
+        "badge": "BOOKING",
+        "headline": "Service Catalog & Duration Picker Screen",
+        "subtitle": "Salon/clinic/studio booking screen listing treatments, durations, and prices.",
+        "kpiLabel": "Select Service",
+        "kpiVal": "45–90 Mins",
+        "cta": "Choose Time Slot",
+        "rows": [
+          [
+            "Popular",
+            "Deep Tissue (75m)"
+          ],
+          [
+            "Cancel",
+            "24h Free"
+          ]
+        ]
       },
-      "file": "items/app-empty-state.json",
-      "kotlinFile": "items/app-empty-state.kt",
-      "swiftFile": "items/app-empty-state.swift"
+      "file": "items/scr-bk-service-menu.json",
+      "kotlinFile": "items/scr-bk-service-menu.kt",
+      "swiftFile": "items/scr-bk-service-menu.swift",
+      "htmlFile": "items/scr-bk-service-menu.html"
     },
     {
-      "slug": "app-auth-form",
-      "kind": "section",
-      "title": "Email and password sign-in form",
-      "category": "forms",
-      "categoryLabel": "Forms",
-      "description": "Native form block with email input, masked password field, and full-width submit button.",
+      "slug": "scr-bk-upcoming-passes",
+      "kind": "screen",
+      "title": "Upcoming Appointments & Reschedule Screen",
+      "category": "booking",
+      "categoryLabel": "Booking & Scheduling",
+      "description": "Confirmed bookings agenda with calendar sync, directions, and 1-tap swap.",
       "tags": [
-        "forms",
-        "auth",
-        "login"
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "auth-form"
+        "layout": "booking",
+        "badge": "UPCOMING",
+        "headline": "Upcoming Appointments & Reschedule Screen",
+        "subtitle": "Confirmed bookings agenda with calendar sync, directions, and 1-tap swap.",
+        "kpiLabel": "Next Visit",
+        "kpiVal": "Fri May 22 · 14:00",
+        "cta": "Add to Calendar",
+        "rows": [
+          [
+            "Provider",
+            "Elena Vance"
+          ],
+          [
+            "Location",
+            "Ballard Studio"
+          ]
+        ]
       },
-      "file": "items/app-auth-form.json",
-      "kotlinFile": "items/app-auth-form.kt",
-      "swiftFile": "items/app-auth-form.swift"
+      "file": "items/scr-bk-upcoming-passes.json",
+      "kotlinFile": "items/scr-bk-upcoming-passes.kt",
+      "swiftFile": "items/scr-bk-upcoming-passes.swift",
+      "htmlFile": "items/scr-bk-upcoming-passes.html"
     },
     {
-      "slug": "app-top-bar",
-      "kind": "section",
-      "title": "Top app bar with back and action",
-      "category": "header",
-      "categoryLabel": "Header",
-      "description": "Native top navigation header with back button, screen title, and trailing action icon.",
+      "slug": "scr-bk-waitlist-claim",
+      "kind": "screen",
+      "title": "Waitlist Slot Opened Claim Screen",
+      "category": "booking",
+      "categoryLabel": "Booking & Scheduling",
+      "description": "Urgent 30-minute countdown screen to grab a newly opened prime reservation.",
       "tags": [
-        "header",
-        "navigation",
-        "top-bar"
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "top-bar",
-        "title": "Account"
+        "layout": "booking",
+        "badge": "WAITLIST",
+        "headline": "Waitlist Slot Opened Claim Screen",
+        "subtitle": "Urgent 30-minute countdown screen to grab a newly opened prime reservation.",
+        "kpiLabel": "Hold Expires In",
+        "kpiVal": "24m 18s Left",
+        "cta": "Claim Table Now",
+        "rows": [
+          [
+            "Party",
+            "2 Guests · 19:00"
+          ],
+          [
+            "Deposit",
+            "$0 Hold"
+          ]
+        ]
       },
-      "file": "items/app-top-bar.json",
-      "kotlinFile": "items/app-top-bar.kt",
-      "swiftFile": "items/app-top-bar.swift"
+      "file": "items/scr-bk-waitlist-claim.json",
+      "kotlinFile": "items/scr-bk-waitlist-claim.kt",
+      "swiftFile": "items/scr-bk-waitlist-claim.swift",
+      "htmlFile": "items/scr-bk-waitlist-claim.html"
     },
     {
-      "slug": "app-hero-banner",
-      "kind": "section",
-      "title": "Featured promo hero banner card",
-      "category": "hero",
-      "categoryLabel": "Hero",
-      "description": "Rounded mobile hero banner with eyebrow label, headline, subtitle, and primary action button.",
+      "slug": "scr-bk-class-schedule",
+      "kind": "screen",
+      "title": "Weekly Studio Class Timetable Screen",
+      "category": "booking",
+      "categoryLabel": "Booking & Scheduling",
+      "description": "Day-selector fitness/workshop schedule with remaining spot counters.",
       "tags": [
-        "hero",
-        "banner",
-        "cta"
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "hero-banner"
+        "layout": "booking",
+        "badge": "TIMETABLE",
+        "headline": "Weekly Studio Class Timetable Screen",
+        "subtitle": "Day-selector fitness/workshop schedule with remaining spot counters.",
+        "kpiLabel": "Thursday",
+        "kpiVal": "6 Classes Open",
+        "cta": "Reserve Spot #08",
+        "rows": [
+          [
+            "07:00 AM",
+            "Reformer Flow (2 left)"
+          ],
+          [
+            "18:00 PM",
+            "Strength 45 (5 left)"
+          ]
+        ]
       },
-      "file": "items/app-hero-banner.json",
-      "kotlinFile": "items/app-hero-banner.kt",
-      "swiftFile": "items/app-hero-banner.swift"
+      "file": "items/scr-bk-class-schedule.json",
+      "kotlinFile": "items/scr-bk-class-schedule.kt",
+      "swiftFile": "items/scr-bk-class-schedule.swift",
+      "htmlFile": "items/scr-bk-class-schedule.html"
     },
     {
-      "slug": "app-settings-group",
-      "kind": "section",
-      "title": "Grouped settings rows with toggles",
-      "category": "lists",
-      "categoryLabel": "Lists",
-      "description": "Native preference list featuring switches for notifications, dark mode, and biometry.",
+      "slug": "scr-fin-savings-vaults",
+      "kind": "screen",
+      "title": "High-Yield Goals & Auto-Sweep Vaults Screen",
+      "category": "fintech",
+      "categoryLabel": "Wallet, Transfers & Cards",
+      "description": "Dedicated savings buckets (Taxes, Emergency, Lisbon) earning 4.95% APY.",
       "tags": [
-        "lists",
-        "settings",
-        "toggle"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "settings-group"
+        "layout": "fintech",
+        "badge": "VAULTS",
+        "headline": "High-Yield Goals & Auto-Sweep Vaults Screen",
+        "subtitle": "Dedicated savings buckets (Taxes, Emergency, Lisbon) earning 4.95% APY.",
+        "kpiLabel": "YTD Interest",
+        "kpiVal": "+$2,814.90 Earned",
+        "cta": "Create New Vault",
+        "rows": [
+          [
+            "Tax Reserve",
+            "$42,000 (100% Goal)"
+          ],
+          [
+            "Auto-Rule",
+            "15% Every Payroll"
+          ]
+        ]
       },
-      "file": "items/app-settings-group.json",
-      "kotlinFile": "items/app-settings-group.kt",
-      "swiftFile": "items/app-settings-group.swift"
+      "file": "items/scr-fin-savings-vaults.json",
+      "kotlinFile": "items/scr-fin-savings-vaults.kt",
+      "swiftFile": "items/scr-fin-savings-vaults.swift",
+      "htmlFile": "items/scr-fin-savings-vaults.html"
     },
     {
-      "slug": "app-bottom-tab-bar",
-      "kind": "section",
-      "title": "Four-tab bottom navigation bar",
-      "category": "navigation",
-      "categoryLabel": "Navigation",
-      "description": "Material 3 NavigationBar / SwiftUI TabView bar with Home, Shop, Saved, and Profile tabs.",
+      "slug": "scr-fin-send-money-fx",
+      "kind": "screen",
+      "title": "International FX Transfer Calculator Screen",
+      "category": "fintech",
+      "categoryLabel": "Wallet, Transfers & Cards",
+      "description": "Live currency converter showing mid-market rate, transparent fee, and arrival.",
       "tags": [
-        "navigation",
-        "tabs",
-        "bottom-bar"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "tab-bar"
+        "layout": "fintech",
+        "badge": "SEND EUR",
+        "headline": "International FX Transfer Calculator Screen",
+        "subtitle": "Live currency converter showing mid-market rate, transparent fee, and arrival.",
+        "kpiLabel": "Recipient Gets",
+        "kpiVal": "€7,831.90 EUR",
+        "cta": "Review & Send Wire",
+        "rows": [
+          [
+            "Rate Locked",
+            "1 USD = 0.9214 EUR"
+          ],
+          [
+            "Arrival",
+            "SEPA Instant (~30m)"
+          ]
+        ]
       },
-      "file": "items/app-bottom-tab-bar.json",
-      "kotlinFile": "items/app-bottom-tab-bar.kt",
-      "swiftFile": "items/app-bottom-tab-bar.swift"
+      "file": "items/scr-fin-send-money-fx.json",
+      "kotlinFile": "items/scr-fin-send-money-fx.kt",
+      "swiftFile": "items/scr-fin-send-money-fx.swift",
+      "htmlFile": "items/scr-fin-send-money-fx.html"
     },
     {
-      "slug": "app-kpi-grid",
-      "kind": "section",
-      "title": "Two-by-two KPI metric grid",
-      "category": "stats",
-      "categoryLabel": "Stats",
-      "description": "Compact mobile dashboard grid showing four key metrics with percentage delta labels.",
+      "slug": "scr-fin-wallet-home",
+      "kind": "screen",
+      "title": "Multi-Currency Wallet & Quick Actions Screen",
+      "category": "fintech",
+      "categoryLabel": "Wallet, Transfers & Cards",
+      "description": "Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.",
       "tags": [
-        "stats",
-        "kpi",
-        "dashboard"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "preview": {
-        "layout": "kpi-grid"
+        "layout": "fintech",
+        "badge": "TREASURY",
+        "headline": "Multi-Currency Wallet & Quick Actions Screen",
+        "subtitle": "Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.",
+        "kpiLabel": "Total Cash",
+        "kpiVal": "$162,090.25",
+        "cta": "Send Transfer",
+        "rows": [
+          [
+            "USD Checking",
+            "$84,210"
+          ],
+          [
+            "4.95% Vault",
+            "$77,880"
+          ]
+        ]
       },
-      "file": "items/app-kpi-grid.json",
-      "kotlinFile": "items/app-kpi-grid.kt",
-      "swiftFile": "items/app-kpi-grid.swift"
+      "file": "items/scr-fin-wallet-home.json",
+      "kotlinFile": "items/scr-fin-wallet-home.kt",
+      "swiftFile": "items/scr-fin-wallet-home.swift",
+      "htmlFile": "items/scr-fin-wallet-home.html"
+    },
+    {
+      "slug": "scr-fin-card-controls",
+      "kind": "screen",
+      "title": "Physical & Virtual Card Controls Screen",
+      "category": "fintech",
+      "categoryLabel": "Wallet, Transfers & Cards",
+      "description": "Freeze card, reveal CVV, set monthly spend cap, and toggle international ATM.",
+      "tags": [
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "fintech",
+        "badge": "CARD •••• 4821",
+        "headline": "Physical & Virtual Card Controls Screen",
+        "subtitle": "Freeze card, reveal CVV, set monthly spend cap, and toggle international ATM.",
+        "kpiLabel": "Monthly Spend",
+        "kpiVal": "$1,842 / $5,000",
+        "cta": "Adjust Spend Cap",
+        "rows": [
+          [
+            "Apple Pay",
+            "Added ✓"
+          ],
+          [
+            "Travel Lock",
+            "Unlocked Worldwide"
+          ]
+        ]
+      },
+      "file": "items/scr-fin-card-controls.json",
+      "kotlinFile": "items/scr-fin-card-controls.kt",
+      "swiftFile": "items/scr-fin-card-controls.swift",
+      "htmlFile": "items/scr-fin-card-controls.html"
+    },
+    {
+      "slug": "scr-chat-conversation",
+      "kind": "screen",
+      "title": "1:1 & Group Chat Bubble Thread Screen",
+      "category": "chat",
+      "categoryLabel": "Chat & Messaging",
+      "description": "Rich message thread with read receipts, attachment pill, and quick-reply bar.",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "chat",
+        "badge": "LIVE CHAT",
+        "headline": "1:1 & Group Chat Bubble Thread Screen",
+        "subtitle": "Rich message thread with read receipts, attachment pill, and quick-reply bar.",
+        "kpiLabel": "Maya Sterling",
+        "kpiVal": "Online · Replies < 5m",
+        "cta": "Send Message",
+        "rows": [
+          [
+            "Attachment",
+            "architecture-v3.pdf"
+          ],
+          [
+            "Encryption",
+            "TLS + E2E Ready"
+          ]
+        ]
+      },
+      "file": "items/scr-chat-conversation.json",
+      "kotlinFile": "items/scr-chat-conversation.kt",
+      "swiftFile": "items/scr-chat-conversation.swift",
+      "htmlFile": "items/scr-chat-conversation.html"
+    },
+    {
+      "slug": "scr-chat-channel-details",
+      "kind": "screen",
+      "title": "Channel Info, Shared Files & Members Screen",
+      "category": "chat",
+      "categoryLabel": "Chat & Messaging",
+      "description": "Group chat inspector listing pinned links, PDF files, and mute toggle.",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "chat",
+        "badge": "CHANNEL INFO",
+        "headline": "Channel Info, Shared Files & Members Screen",
+        "subtitle": "Group chat inspector listing pinned links, PDF files, and mute toggle.",
+        "kpiLabel": "#ext-northstar",
+        "kpiVal": "14 Members",
+        "cta": "Mute Notifications",
+        "rows": [
+          [
+            "Pinned",
+            "2 Runbooks · 1 Repo"
+          ],
+          [
+            "Files",
+            "8 Shared PDFs"
+          ]
+        ]
+      },
+      "file": "items/scr-chat-channel-details.json",
+      "kotlinFile": "items/scr-chat-channel-details.kt",
+      "swiftFile": "items/scr-chat-channel-details.swift",
+      "htmlFile": "items/scr-chat-channel-details.html"
+    },
+    {
+      "slug": "scr-chat-inbox-list",
+      "kind": "screen",
+      "title": "Conversations Inbox With Unread Badges",
+      "category": "chat",
+      "categoryLabel": "Chat & Messaging",
+      "description": "Messaging thread list with pinned chats, typing status, and search bar.",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "chat",
+        "badge": "MESSAGES",
+        "headline": "Conversations Inbox With Unread Badges",
+        "subtitle": "Messaging thread list with pinned chats, typing status, and search bar.",
+        "kpiLabel": "Active Threads",
+        "kpiVal": "3 Unread",
+        "cta": "New Message",
+        "rows": [
+          [
+            "Design Pod",
+            "Hannah: Shared v4 specs"
+          ],
+          [
+            "Support #482",
+            "Tomasz: Fixed ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-chat-inbox-list.json",
+      "kotlinFile": "items/scr-chat-inbox-list.kt",
+      "swiftFile": "items/scr-chat-inbox-list.swift",
+      "htmlFile": "items/scr-chat-inbox-list.html"
+    },
+    {
+      "slug": "scr-chat-support-help",
+      "kind": "screen",
+      "title": "In-App Support Bot-to-Engineer Handoff",
+      "category": "chat",
+      "categoryLabel": "Chat & Messaging",
+      "description": "Clean support chat showing matched runbook card and 1-tap Talk to Human.",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "chat",
+        "badge": "HELP DESK",
+        "headline": "In-App Support Bot-to-Engineer Handoff",
+        "subtitle": "Clean support chat showing matched runbook card and 1-tap Talk to Human.",
+        "kpiLabel": "Median Reply",
+        "kpiVal": "8 Minutes",
+        "cta": "Message Engineer",
+        "rows": [
+          [
+            "Ticket",
+            "#SUP-48291"
+          ],
+          [
+            "Status",
+            "Engineer Assigned"
+          ]
+        ]
+      },
+      "file": "items/scr-chat-support-help.json",
+      "kotlinFile": "items/scr-chat-support-help.kt",
+      "swiftFile": "items/scr-chat-support-help.swift",
+      "htmlFile": "items/scr-chat-support-help.html"
+    },
+    {
+      "slug": "scr-med-photo-lightbox",
+      "kind": "screen",
+      "title": "Editorial Photo Gallery & EXIF Sheet Screen",
+      "category": "media",
+      "categoryLabel": "Audio, Video & Player",
+      "description": "Swipeable high-res photo viewer with caption, camera EXIF, and Save action.",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "media",
+        "badge": "GALLERY",
+        "headline": "Editorial Photo Gallery & EXIF Sheet Screen",
+        "subtitle": "Swipeable high-res photo viewer with caption, camera EXIF, and Save action.",
+        "kpiLabel": "Kyoto Dawn Firing",
+        "kpiVal": "4 of 12 Photos",
+        "cta": "Download Wallpaper",
+        "rows": [
+          [
+            "Camera",
+            "Mamiya 7 · 80mm f/4"
+          ],
+          [
+            "Location",
+            "Shigaraki Kiln"
+          ]
+        ]
+      },
+      "file": "items/scr-med-photo-lightbox.json",
+      "kotlinFile": "items/scr-med-photo-lightbox.kt",
+      "swiftFile": "items/scr-med-photo-lightbox.swift",
+      "htmlFile": "items/scr-med-photo-lightbox.html"
+    },
+    {
+      "slug": "scr-med-audio-player",
+      "kind": "screen",
+      "title": "Full-Screen Podcast & Audio Player Screen",
+      "category": "media",
+      "categoryLabel": "Audio, Video & Player",
+      "description": "Scrubber bar, 15s/30s skip, 1.25x speed pill, sleep timer, and AirPlay.",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "media",
+        "badge": "PLAYING",
+        "headline": "Full-Screen Podcast & Audio Player Screen",
+        "subtitle": "Scrubber bar, 15s/30s skip, 1.25x speed pill, sleep timer, and AirPlay.",
+        "kpiLabel": "Ep #49 · SQLite Edge",
+        "kpiVal": "14:20 / 36:18",
+        "cta": "Pause / Chapters",
+        "rows": [
+          [
+            "Playback",
+            "1.25x · Voice Boost"
+          ],
+          [
+            "Queue",
+            "3 Episodes Left"
+          ]
+        ]
+      },
+      "file": "items/scr-med-audio-player.json",
+      "kotlinFile": "items/scr-med-audio-player.kt",
+      "swiftFile": "items/scr-med-audio-player.swift",
+      "htmlFile": "items/scr-med-audio-player.html"
+    },
+    {
+      "slug": "scr-med-offline-downloads",
+      "kind": "screen",
+      "title": "Offline Library & Storage Manager Screen",
+      "category": "media",
+      "categoryLabel": "Audio, Video & Player",
+      "description": "Manage cached podcasts, PDFs, and course videos for flights.",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "media",
+        "badge": "OFFLINE",
+        "headline": "Offline Library & Storage Manager Screen",
+        "subtitle": "Manage cached podcasts, PDFs, and course videos for flights.",
+        "kpiLabel": "Saved Storage",
+        "kpiVal": "412 MB Used",
+        "cta": "Download All Queue",
+        "rows": [
+          [
+            "Episodes",
+            "6 Cached Locally"
+          ],
+          [
+            "Wi-Fi Only",
+            "Enabled ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-med-offline-downloads.json",
+      "kotlinFile": "items/scr-med-offline-downloads.kt",
+      "swiftFile": "items/scr-med-offline-downloads.swift",
+      "htmlFile": "items/scr-med-offline-downloads.html"
+    },
+    {
+      "slug": "scr-med-video-chapters",
+      "kind": "screen",
+      "title": "Video Course Lesson + Chapter List Screen",
+      "category": "media",
+      "categoryLabel": "Audio, Video & Player",
+      "description": "16:9 player area paired with clickable timestamped chapter rows.",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "media",
+        "badge": "LESSON 03",
+        "headline": "Video Course Lesson + Chapter List Screen",
+        "subtitle": "16:9 player area paired with clickable timestamped chapter rows.",
+        "kpiLabel": "Raft Leader Election",
+        "kpiVal": "28m HD Video",
+        "cta": "Mark Lesson Complete",
+        "rows": [
+          [
+            "00:00",
+            "Split-Brain Scenarios"
+          ],
+          [
+            "12:40",
+            "Fault Injection Demo"
+          ]
+        ]
+      },
+      "file": "items/scr-med-video-chapters.json",
+      "kotlinFile": "items/scr-med-video-chapters.kt",
+      "swiftFile": "items/scr-med-video-chapters.swift",
+      "htmlFile": "items/scr-med-video-chapters.html"
+    },
+    {
+      "slug": "scr-map-ev-chargers",
+      "kind": "screen",
+      "title": "EV Fast-Charger Map & Stall Availability",
+      "category": "maps",
+      "categoryLabel": "Maps & Delivery Tracking",
+      "description": "Station finder filtering 150kW+ stalls with live open-connector counts.",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "maps",
+        "badge": "350 KW STALLS",
+        "headline": "EV Fast-Charger Map & Stall Availability",
+        "subtitle": "Station finder filtering 150kW+ stalls with live open-connector counts.",
+        "kpiLabel": "Cascade Pass Plaza",
+        "kpiVal": "6 of 8 Stalls Open",
+        "cta": "Route to Charger",
+        "rows": [
+          [
+            "Rate",
+            "$0.36/kWh Member"
+          ],
+          [
+            "Amenities",
+            "Espresso · Restrooms"
+          ]
+        ]
+      },
+      "file": "items/scr-map-ev-chargers.json",
+      "kotlinFile": "items/scr-map-ev-chargers.kt",
+      "swiftFile": "items/scr-map-ev-chargers.swift",
+      "htmlFile": "items/scr-map-ev-chargers.html"
+    },
+    {
+      "slug": "scr-map-live-delivery",
+      "kind": "screen",
+      "title": "Live Courier Map & ETA Tracking Screen",
+      "category": "maps",
+      "categoryLabel": "Maps & Delivery Tracking",
+      "description": "Split map + bottom card tracking driver stop, vehicle plate, and porch photo.",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "maps",
+        "badge": "LIVE TRACKING",
+        "headline": "Live Courier Map & ETA Tracking Screen",
+        "subtitle": "Split map + bottom card tracking driver stop, vehicle plate, and porch photo.",
+        "kpiLabel": "Arriving In",
+        "kpiVal": "9 Minutes Away",
+        "cta": "Message Courier",
+        "rows": [
+          [
+            "Order",
+            "#FD-8812 · Sealed"
+          ],
+          [
+            "Drop Note",
+            "Blue Porch Bench"
+          ]
+        ]
+      },
+      "file": "items/scr-map-live-delivery.json",
+      "kotlinFile": "items/scr-map-live-delivery.kt",
+      "swiftFile": "items/scr-map-live-delivery.swift",
+      "htmlFile": "items/scr-map-live-delivery.html"
+    },
+    {
+      "slug": "scr-map-store-locator",
+      "kind": "screen",
+      "title": "Nearby Flagships & Pickup Inventory Screen",
+      "category": "maps",
+      "categoryLabel": "Maps & Delivery Tracking",
+      "description": "Map + list view checking live in-store stock before 2-hour pickup.",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "maps",
+        "badge": "STORES NEARBY",
+        "headline": "Nearby Flagships & Pickup Inventory Screen",
+        "subtitle": "Map + list view checking live in-store stock before 2-hour pickup.",
+        "kpiLabel": "Ballard Flagship",
+        "kpiVal": "0.8 mi · Open til 8",
+        "cta": "Reserve 2h Pickup",
+        "rows": [
+          [
+            "Stock",
+            "4 in Medium ✓"
+          ],
+          [
+            "Parking",
+            "Validated Garage"
+          ]
+        ]
+      },
+      "file": "items/scr-map-store-locator.json",
+      "kotlinFile": "items/scr-map-store-locator.kt",
+      "swiftFile": "items/scr-map-store-locator.swift",
+      "htmlFile": "items/scr-map-store-locator.html"
+    },
+    {
+      "slug": "scr-map-walk-route-stats",
+      "kind": "screen",
+      "title": "Recorded Trail / Run Route Summary Screen",
+      "category": "maps",
+      "categoryLabel": "Maps & Delivery Tracking",
+      "description": "Outdoor GPS route recap displaying distance, elevation gain, and mile splits.",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "maps",
+        "badge": "ROUTE LOGGED",
+        "headline": "Recorded Trail / Run Route Summary Screen",
+        "subtitle": "Outdoor GPS route recap displaying distance, elevation gain, and mile splits.",
+        "kpiLabel": "Cougar Mtn Loop",
+        "kpiVal": "10.4 mi · +1,640 ft",
+        "cta": "Export GPX File",
+        "rows": [
+          [
+            "Pace Avg",
+            "8:24 / mi"
+          ],
+          [
+            "Shoes",
+            "Pegasus Trail #2"
+          ]
+        ]
+      },
+      "file": "items/scr-map-walk-route-stats.json",
+      "kotlinFile": "items/scr-map-walk-route-stats.kt",
+      "swiftFile": "items/scr-map-walk-route-stats.swift",
+      "htmlFile": "items/scr-map-walk-route-stats.html"
+    },
+    {
+      "slug": "scr-fit-workout-logger",
+      "kind": "screen",
+      "title": "Active Strength Set & Rest Timer Screen",
+      "category": "fitness",
+      "categoryLabel": "Health, Workouts & Habits",
+      "description": "Live gym logger recording weight, reps, RPE, and 90-second rest countdown.",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "fitness",
+        "badge": "SET 3 OF 4",
+        "headline": "Active Strength Set & Rest Timer Screen",
+        "subtitle": "Live gym logger recording weight, reps, RPE, and 90-second rest countdown.",
+        "kpiLabel": "Trap-Bar Deadlift",
+        "kpiVal": "275 lbs × 5 (+10 lb)",
+        "cta": "Log Set & Start 90s",
+        "rows": [
+          [
+            "Last Week",
+            "265 lbs × 5"
+          ],
+          [
+            "Volume",
+            "6,840 lbs Total"
+          ]
+        ]
+      },
+      "file": "items/scr-fit-workout-logger.json",
+      "kotlinFile": "items/scr-fit-workout-logger.kt",
+      "swiftFile": "items/scr-fit-workout-logger.swift",
+      "htmlFile": "items/scr-fit-workout-logger.html"
+    },
+    {
+      "slug": "scr-fit-today-dashboard",
+      "kind": "screen",
+      "title": "Daily Activity Rings, Steps & Recovery Screen",
+      "category": "fitness",
+      "categoryLabel": "Health, Workouts & Habits",
+      "description": "Calm morning health overview tracking active mins, Zone 2, and hydration.",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "fitness",
+        "badge": "TODAY",
+        "headline": "Daily Activity Rings, Steps & Recovery Screen",
+        "subtitle": "Calm morning health overview tracking active mins, Zone 2, and hydration.",
+        "kpiLabel": "Move Goal",
+        "kpiVal": "520 / 600 kcal",
+        "cta": "Start Workout",
+        "rows": [
+          [
+            "Zone 2 Wk",
+            "145 / 180 mins"
+          ],
+          [
+            "Resting HR",
+            "54 bpm"
+          ]
+        ]
+      },
+      "file": "items/scr-fit-today-dashboard.json",
+      "kotlinFile": "items/scr-fit-today-dashboard.kt",
+      "swiftFile": "items/scr-fit-today-dashboard.swift",
+      "htmlFile": "items/scr-fit-today-dashboard.html"
+    },
+    {
+      "slug": "scr-fit-sleep-stages",
+      "kind": "screen",
+      "title": "Sleep Stages & Overnight HRV Screen",
+      "category": "fitness",
+      "categoryLabel": "Health, Workouts & Habits",
+      "description": "Clean sleep-duration bar contrasting Deep, REM, Light, and Awake windows.",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "fitness",
+        "badge": "SLEEP REPORT",
+        "headline": "Sleep Stages & Overnight HRV Screen",
+        "subtitle": "Clean sleep-duration bar contrasting Deep, REM, Light, and Awake windows.",
+        "kpiLabel": "Total Sleep",
+        "kpiVal": "7h 42m (91 Score)",
+        "cta": "View 30-Day Avg",
+        "rows": [
+          [
+            "Deep / REM",
+            "1h 38m / 1h 52m"
+          ],
+          [
+            "Bedtime",
+            "22:48 Consistent ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-fit-sleep-stages.json",
+      "kotlinFile": "items/scr-fit-sleep-stages.kt",
+      "swiftFile": "items/scr-fit-sleep-stages.swift",
+      "htmlFile": "items/scr-fit-sleep-stages.html"
+    },
+    {
+      "slug": "scr-fit-habit-heatmap",
+      "kind": "screen",
+      "title": "Weekly Habit Tracker & Streak Calendar Screen",
+      "category": "fitness",
+      "categoryLabel": "Health, Workouts & Habits",
+      "description": "7-day habit grid for reading, mobility, meditation, and hydration.",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "fitness",
+        "badge": "STREAKS",
+        "headline": "Weekly Habit Tracker & Streak Calendar Screen",
+        "subtitle": "7-day habit grid for reading, mobility, meditation, and hydration.",
+        "kpiLabel": "Consistency",
+        "kpiVal": "91% This Month",
+        "cta": "Check Off Today",
+        "rows": [
+          [
+            "Mobility 10m",
+            "6 / 7 Days ✓"
+          ],
+          [
+            "Reading",
+            "14-Day Streak"
+          ]
+        ]
+      },
+      "file": "items/scr-fit-habit-heatmap.json",
+      "kotlinFile": "items/scr-fit-habit-heatmap.kt",
+      "swiftFile": "items/scr-fit-habit-heatmap.swift",
+      "htmlFile": "items/scr-fit-habit-heatmap.html"
+    },
+    {
+      "slug": "scr-srch-instant-history",
+      "kind": "screen",
+      "title": "Instant Search With Recent & Trending Tags",
+      "category": "search",
+      "categoryLabel": "Search, Filters & Discover",
+      "description": "Zero-state search screen surfacing recent queries and popular category pills.",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "search",
+        "badge": "SEARCH",
+        "headline": "Instant Search With Recent & Trending Tags",
+        "subtitle": "Zero-state search screen surfacing recent queries and popular category pills.",
+        "kpiLabel": "Recent Queries",
+        "kpiVal": "4 Saved Searches",
+        "cta": "Clear History",
+        "rows": [
+          [
+            "Trending",
+            "Merino · Pour-Over"
+          ],
+          [
+            "Scope",
+            "All 1,900+ Items"
+          ]
+        ]
+      },
+      "file": "items/scr-srch-instant-history.json",
+      "kotlinFile": "items/scr-srch-instant-history.kt",
+      "swiftFile": "items/scr-srch-instant-history.swift",
+      "htmlFile": "items/scr-srch-instant-history.html"
+    },
+    {
+      "slug": "scr-srch-command-palette",
+      "kind": "screen",
+      "title": "Mobile Global Command & Quick-Jump Screen",
+      "category": "search",
+      "categoryLabel": "Search, Filters & Discover",
+      "description": "Keyboard-friendly quick-switcher jumping to boards, orders, or teammates.",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "search",
+        "badge": "QUICK JUMP",
+        "headline": "Mobile Global Command & Quick-Jump Screen",
+        "subtitle": "Keyboard-friendly quick-switcher jumping to boards, orders, or teammates.",
+        "kpiLabel": "Matches",
+        "kpiVal": "6 Instant Actions",
+        "cta": "Run Selected",
+        "rows": [
+          [
+            "Shortcut",
+            "Cmd+K / Swipe Down"
+          ],
+          [
+            "Recent",
+            "Q2 Revenue Board"
+          ]
+        ]
+      },
+      "file": "items/scr-srch-command-palette.json",
+      "kotlinFile": "items/scr-srch-command-palette.kt",
+      "swiftFile": "items/scr-srch-command-palette.swift",
+      "htmlFile": "items/scr-srch-command-palette.html"
+    },
+    {
+      "slug": "scr-srch-multi-filter-results",
+      "kind": "screen",
+      "title": "Multi-Filter Catalog Grid & Sort Screen",
+      "category": "search",
+      "categoryLabel": "Search, Filters & Discover",
+      "description": "Results screen with active filter chips, item count, and 2-col product cards.",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "search",
+        "badge": "RESULTS",
+        "headline": "Multi-Filter Catalog Grid & Sort Screen",
+        "subtitle": "Results screen with active filter chips, item count, and 2-col product cards.",
+        "kpiLabel": "Active Filters",
+        "kpiVal": "3 Applied (42 Hits)",
+        "cta": "Reset All Filters",
+        "rows": [
+          [
+            "Price",
+            "Under $150"
+          ],
+          [
+            "Availability",
+            "In Stock Only ✓"
+          ]
+        ]
+      },
+      "file": "items/scr-srch-multi-filter-results.json",
+      "kotlinFile": "items/scr-srch-multi-filter-results.kt",
+      "swiftFile": "items/scr-srch-multi-filter-results.swift",
+      "htmlFile": "items/scr-srch-multi-filter-results.html"
+    },
+    {
+      "slug": "scr-srch-empty-recovery",
+      "kind": "screen",
+      "title": "Zero-Results Search With Smart Suggestions",
+      "category": "search",
+      "categoryLabel": "Search, Filters & Discover",
+      "description": "Helpful empty search state offering relaxed query pills and browse links.",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "search",
+        "badge": "NO MATCHES",
+        "headline": "Zero-Results Search With Smart Suggestions",
+        "subtitle": "Helpful empty search state offering relaxed query pills and browse links.",
+        "kpiLabel": "Try Broadening",
+        "kpiVal": "2 Suggestions",
+        "cta": "Clear Query",
+        "rows": [
+          [
+            "Did You Mean",
+            "Chronograph Watch"
+          ],
+          [
+            "Browse",
+            "All New Arrivals"
+          ]
+        ]
+      },
+      "file": "items/scr-srch-empty-recovery.json",
+      "kotlinFile": "items/scr-srch-empty-recovery.kt",
+      "swiftFile": "items/scr-srch-empty-recovery.swift",
+      "htmlFile": "items/scr-srch-empty-recovery.html"
+    },
+    {
+      "slug": "scr-pay-feature-matrix",
+      "kind": "screen",
+      "title": "Free vs Pro vs Team Comparison Paywall",
+      "category": "paywall",
+      "categoryLabel": "Paywalls, Plans & Billing",
+      "description": "Scrollable plan matrix highlighting key limits and transparent overage rules.",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "paywall",
+        "badge": "COMPARE PLANS",
+        "headline": "Free vs Pro vs Team Comparison Paywall",
+        "subtitle": "Scrollable plan matrix highlighting key limits and transparent overage rules.",
+        "kpiLabel": "Recommended",
+        "kpiVal": "Team ($19/seat)",
+        "cta": "Upgrade Workspace",
+        "rows": [
+          [
+            "Viewers",
+            "Free Forever"
+          ],
+          [
+            "Audit Logs",
+            "1-Year Retention"
+          ]
+        ]
+      },
+      "file": "items/scr-pay-feature-matrix.json",
+      "kotlinFile": "items/scr-pay-feature-matrix.kt",
+      "swiftFile": "items/scr-pay-feature-matrix.swift",
+      "htmlFile": "items/scr-pay-feature-matrix.html"
+    },
+    {
+      "slug": "scr-pay-two-tier-toggle",
+      "kind": "screen",
+      "title": "Monthly vs Annual Paywall With 2 Months Free",
+      "category": "paywall",
+      "categoryLabel": "Paywalls, Plans & Billing",
+      "description": "Clear subscription upgrade screen comparing Monthly vs Annual savings.",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "paywall",
+        "badge": "PRO PLAN",
+        "headline": "Monthly vs Annual Paywall With 2 Months Free",
+        "subtitle": "Clear subscription upgrade screen comparing Monthly vs Annual savings.",
+        "kpiLabel": "Annual Billing",
+        "kpiVal": "$79/mo (Save $240)",
+        "cta": "Start 14-Day Free Trial",
+        "rows": [
+          [
+            "Included",
+            "Unlimited Boards + SSO"
+          ],
+          [
+            "Cancel",
+            "1-Click Anytime"
+          ]
+        ]
+      },
+      "file": "items/scr-pay-two-tier-toggle.json",
+      "kotlinFile": "items/scr-pay-two-tier-toggle.kt",
+      "swiftFile": "items/scr-pay-two-tier-toggle.swift",
+      "htmlFile": "items/scr-pay-two-tier-toggle.html"
+    },
+    {
+      "slug": "scr-pay-consumable-credits",
+      "kind": "screen",
+      "title": "One-Time Credit Pack & Top-Up Store Screen",
+      "category": "paywall",
+      "categoryLabel": "Paywalls, Plans & Billing",
+      "description": "In-app purchase screen offering 3 transparent credit bundles (never expire).",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "paywall",
+        "badge": "CREDITS",
+        "headline": "One-Time Credit Pack & Top-Up Store Screen",
+        "subtitle": "In-app purchase screen offering 3 transparent credit bundles (never expire).",
+        "kpiLabel": "Best Value",
+        "kpiVal": "500 Credits ($39)",
+        "cta": "Buy Credits via Store",
+        "rows": [
+          [
+            "Expiration",
+            "Never Expires ✓"
+          ],
+          [
+            "Balance",
+            "42 Credits Left"
+          ]
+        ]
+      },
+      "file": "items/scr-pay-consumable-credits.json",
+      "kotlinFile": "items/scr-pay-consumable-credits.kt",
+      "swiftFile": "items/scr-pay-consumable-credits.swift",
+      "htmlFile": "items/scr-pay-consumable-credits.html"
+    },
+    {
+      "slug": "scr-pay-trial-ending-save",
+      "kind": "screen",
+      "title": "Trial Wrap-Up Offer With Honest Free Downgrade",
+      "category": "paywall",
+      "categoryLabel": "Paywalls, Plans & Billing",
+      "description": "Respectful end-of-trial paywall letting users keep Free Starter with 0 data loss.",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "preview": {
+        "layout": "paywall",
+        "badge": "TRIAL ENDS",
+        "headline": "Trial Wrap-Up Offer With Honest Free Downgrade",
+        "subtitle": "Respectful end-of-trial paywall letting users keep Free Starter with 0 data loss.",
+        "kpiLabel": "3 Days Left",
+        "kpiVal": "Keep Pro (-20%)",
+        "cta": "Continue With Pro",
+        "rows": [
+          [
+            "Or Downgrade",
+            "Free Starter (0 Loss)"
+          ],
+          [
+            "Export",
+            "CSV / JSON Always Free"
+          ]
+        ]
+      },
+      "file": "items/scr-pay-trial-ending-save.json",
+      "kotlinFile": "items/scr-pay-trial-ending-save.kt",
+      "swiftFile": "items/scr-pay-trial-ending-save.swift",
+      "htmlFile": "items/scr-pay-trial-ending-save.html"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "slug": "scr-prof-security-center",
+    "kind": "screen",
+    "category": "profile",
+    "title": "Account Security & Passkeys Screen",
+    "description": "Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.",
+    "tags": [
+      "profile",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ]
+  },
+  "preview": {
+    "layout": "profile",
+    "badge": "SECURITY",
+    "headline": "Account Security & Passkeys Screen",
+    "subtitle": "Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.",
+    "kpiLabel": "Posture Score",
+    "kpiVal": "100 / 100 Strong",
+    "cta": "Add Passkey",
+    "rows": [
+      [
+        "Sessions",
+        "2 Trusted Devices"
+      ],
+      [
+        "Backup Codes",
+        "Saved ✓"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.profile\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrProfSecurityCenter(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"SECURITY\") })\n            Text(\"Account Security & Passkeys Screen\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Posture Score\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"100 / 100 Strong\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Sessions\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"2 Trusted Devices\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Backup Codes\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"Saved ✓\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Add Passkey\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrProfSecurityCenterView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"SECURITY\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Account Security & Passkeys Screen\")\n                    .font(.title2.bold())\n\n                Text(\"Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Posture Score\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"100 / 100 Strong\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Sessions\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"2 Trusted Devices\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Backup Codes\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"Saved ✓\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Add Passkey\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "    <span class=\"ap-pill\">SECURITY</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Account Security & Passkeys Screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Manage Passkeys, FIDO2 YubiKeys, active sessions, and 2FA backup codes.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Posture Score</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">100 / 100 Strong</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Sessions</span><strong>2 Trusted Devices</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Backup Codes</span><strong>Saved ✓</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-prof-security-center\">Add Passkey</a></div>"
+}

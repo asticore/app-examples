@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "slug": "scr-home-ecommerce-store",
+    "kind": "screen",
+    "category": "home",
+    "title": "Retail Brand Storefront Home Screen",
+    "description": "Visual shop home pairing seasonal hero, category chips, and 2-col grid.",
+    "tags": [
+      "home",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ]
+  },
+  "preview": {
+    "layout": "home",
+    "badge": "STOREFRONT",
+    "headline": "Retail Brand Storefront Home Screen",
+    "subtitle": "Visual shop home pairing seasonal hero, category chips, and 2-col grid.",
+    "kpiLabel": "Autumn Edit",
+    "kpiVal": "New Arrivals",
+    "cta": "Shop Collection",
+    "rows": [
+      [
+        "Free Ship",
+        "Orders > $75"
+      ],
+      [
+        "Member",
+        "2x Points Active"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.home\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrHomeEcommerceStore(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"STOREFRONT\") })\n            Text(\"Retail Brand Storefront Home Screen\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Visual shop home pairing seasonal hero, category chips, and 2-col grid.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Autumn Edit\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"New Arrivals\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Free Ship\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"Orders > $75\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Member\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"2x Points Active\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Shop Collection\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrHomeEcommerceStoreView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"STOREFRONT\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Retail Brand Storefront Home Screen\")\n                    .font(.title2.bold())\n\n                Text(\"Visual shop home pairing seasonal hero, category chips, and 2-col grid.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Autumn Edit\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"New Arrivals\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Free Ship\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"Orders > $75\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Member\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"2x Points Active\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Shop Collection\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "    <span class=\"ap-pill\">STOREFRONT</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Retail Brand Storefront Home Screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Visual shop home pairing seasonal hero, category chips, and 2-col grid.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Autumn Edit</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">New Arrivals</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Free Ship</span><strong>Orders > $75</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Member</span><strong>2x Points Active</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-home-ecommerce-store\">Shop Collection</a></div>"
+}

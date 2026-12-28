@@ -1,0 +1,46 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "section",
+  "meta": {
+    "slug": "sec-form-credit-card-pay",
+    "title": "Card & Express Pay Input Block",
+    "category": "forms",
+    "categoryLabel": "Forms, Inputs & OTP",
+    "description": "Payment sheet inputs with Apple Pay / Google Pay express button.",
+    "tags": [
+      "forms",
+      "section",
+      "kotlin",
+      "swiftui",
+      "html"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui",
+      "web-html"
+    ]
+  },
+  "preview": {
+    "layout": "forms",
+    "badge": "PAYMENT",
+    "headline": "Card & Express Pay Input Block",
+    "subtitle": "Payment sheet inputs with Apple Pay / Google Pay express button.",
+    "kpiLabel": "Total Due",
+    "kpiVal": "$184.00",
+    "cta": "Pay $184.00",
+    "rows": [
+      [
+        "Apple / Google Pay",
+        "1-Tap Ready"
+      ],
+      [
+        "Security",
+        "PCI Tokenized"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.forms\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun SecFormCreditCardPay(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"PAYMENT\") })\n            Text(\"Card & Express Pay Input Block\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Payment sheet inputs with Apple Pay / Google Pay express button.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Total Due\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"$184.00\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Apple / Google Pay\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"1-Tap Ready\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Security\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"PCI Tokenized\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Pay $184.00\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct SecFormCreditCardPayView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"PAYMENT\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Card & Express Pay Input Block\")\n                    .font(.title2.bold())\n\n                Text(\"Payment sheet inputs with Apple Pay / Google Pay express button.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Total Due\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"$184.00\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Apple / Google Pay\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"1-Tap Ready\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Security\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"PCI Tokenized\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Pay $184.00\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Card &amp; Express Pay Input Block</title>\n  <style>\n    :root { --ap-primary: #4f46e5; --ap-accent: #f59e0b; --ap-secondary: #0891b2; --ap-bg: #f4f6f8; --ap-surface: #ffffff; --ap-surface2: #eef2ff; --ap-text: #111827; --ap-muted: #64748b; --ap-border: #e2e8f0; }\n    * { box-sizing: border-box; }\n    body { margin: 0; padding: 18px; background: var(--ap-bg); color: var(--ap-text); font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; display: flex; justify-content: center; }\n    .ap-phone { width: 100%; max-width: 390px; background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 24px; padding: 16px; box-shadow: 0 12px 32px rgba(15,23,42,.08); }\n    .ap-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--ap-surface2); color: var(--ap-primary); }\n    .ap-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--ap-primary); color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; text-align: center; }\n    .ap-card { border: 1px solid var(--ap-border); border-radius: 14px; padding: 12px; margin-top: 10px; background: var(--ap-surface); }\n    .ap-muted { color: var(--ap-muted); font-size: 12px; }\n    \n  </style>\n</head>\n<body>\n  <div class=\"ap-phone\">\n<span class=\"ap-pill\">PAYMENT</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Card & Express Pay Input Block</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Payment sheet inputs with Apple Pay / Google Pay express button.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Total Due</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">$184.00</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Apple / Google Pay</span><strong>1-Tap Ready</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Security</span><strong>PCI Tokenized</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#sec-form-credit-card-pay\">Pay $184.00</a></div>\n  </div>\n</body>\n</html>"
+}

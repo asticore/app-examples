@@ -1,13 +1,1405 @@
 {
   "format": "app-library",
   "schemaVersion": 1,
-  "name": "App Examples (Kotlin Jetpack Compose + SwiftUI)",
+  "name": "App Examples (Android Kotlin + Apple SwiftUI + JSON + HTML)",
   "items": [
+    {
+      "slug": "app-empty-state",
+      "kind": "section",
+      "title": "Empty state card with action",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "empty-state",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-empty-state.json",
+      "kotlinFile": "items/app-empty-state.kt",
+      "swiftFile": "items/app-empty-state.swift",
+      "htmlFile": "items/app-empty-state.html"
+    },
+    {
+      "slug": "sec-fb-snackbar-undo",
+      "kind": "section",
+      "title": "Floating Undo Toast / Snackbar",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-fb-snackbar-undo.json",
+      "kotlinFile": "items/sec-fb-snackbar-undo.kt",
+      "swiftFile": "items/sec-fb-snackbar-undo.swift",
+      "htmlFile": "items/sec-fb-snackbar-undo.html"
+    },
+    {
+      "slug": "sec-fb-offline-banner",
+      "kind": "section",
+      "title": "Offline Sync Queue Status Banner",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-fb-offline-banner.json",
+      "kotlinFile": "items/sec-fb-offline-banner.kt",
+      "swiftFile": "items/sec-fb-offline-banner.swift",
+      "htmlFile": "items/sec-fb-offline-banner.html"
+    },
+    {
+      "slug": "sec-fb-success-confetti",
+      "kind": "section",
+      "title": "Payment / Order Confirmed Success Hero",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-fb-success-confetti.json",
+      "kotlinFile": "items/sec-fb-success-confetti.kt",
+      "swiftFile": "items/sec-fb-success-confetti.swift",
+      "htmlFile": "items/sec-fb-success-confetti.html"
+    },
+    {
+      "slug": "sec-fb-permission-primer",
+      "kind": "section",
+      "title": "Pre-Prompt Location / Notification Primer",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-fb-permission-primer.json",
+      "kotlinFile": "items/sec-fb-permission-primer.kt",
+      "swiftFile": "items/sec-fb-permission-primer.swift",
+      "htmlFile": "items/sec-fb-permission-primer.html"
+    },
+    {
+      "slug": "sec-fb-skeleton-loading",
+      "kind": "section",
+      "title": "Shimmer Loading Placeholder Card",
+      "category": "Alerts, Toasts & Empty States",
+      "tags": [
+        "feedback",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-fb-skeleton-loading.json",
+      "kotlinFile": "items/sec-fb-skeleton-loading.kt",
+      "swiftFile": "items/sec-fb-skeleton-loading.swift",
+      "htmlFile": "items/sec-fb-skeleton-loading.html"
+    },
+    {
+      "slug": "sec-sheet-date-time-picker",
+      "kind": "section",
+      "title": "Appointment Slot Picker Sheet",
+      "category": "Bottom Sheets & Modals",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-sheet-date-time-picker.json",
+      "kotlinFile": "items/sec-sheet-date-time-picker.kt",
+      "swiftFile": "items/sec-sheet-date-time-picker.swift",
+      "htmlFile": "items/sec-sheet-date-time-picker.html"
+    },
+    {
+      "slug": "sec-sheet-biometric-confirm",
+      "kind": "section",
+      "title": "Biometric Transfer Approval Sheet",
+      "category": "Bottom Sheets & Modals",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-sheet-biometric-confirm.json",
+      "kotlinFile": "items/sec-sheet-biometric-confirm.kt",
+      "swiftFile": "items/sec-sheet-biometric-confirm.swift",
+      "htmlFile": "items/sec-sheet-biometric-confirm.html"
+    },
+    {
+      "slug": "sec-sheet-destructive-confirm",
+      "kind": "section",
+      "title": "Destructive Delete Confirmation Sheet",
+      "category": "Bottom Sheets & Modals",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-sheet-destructive-confirm.json",
+      "kotlinFile": "items/sec-sheet-destructive-confirm.kt",
+      "swiftFile": "items/sec-sheet-destructive-confirm.swift",
+      "htmlFile": "items/sec-sheet-destructive-confirm.html"
+    },
+    {
+      "slug": "sec-sheet-filter-sort",
+      "kind": "section",
+      "title": "Filter & Sort Bottom Sheet",
+      "category": "Bottom Sheets & Modals",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-sheet-filter-sort.json",
+      "kotlinFile": "items/sec-sheet-filter-sort.kt",
+      "swiftFile": "items/sec-sheet-filter-sort.swift",
+      "htmlFile": "items/sec-sheet-filter-sort.html"
+    },
+    {
+      "slug": "sec-sheet-share-referral",
+      "kind": "section",
+      "title": "Share & Referral Copy Link Sheet",
+      "category": "Bottom Sheets & Modals",
+      "tags": [
+        "sheets",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-sheet-share-referral.json",
+      "kotlinFile": "items/sec-sheet-share-referral.kt",
+      "swiftFile": "items/sec-sheet-share-referral.swift",
+      "htmlFile": "items/sec-sheet-share-referral.html"
+    },
+    {
+      "slug": "sec-card-compact-order",
+      "kind": "section",
+      "title": "Compact Order Tracking Card",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-card-compact-order.json",
+      "kotlinFile": "items/sec-card-compact-order.kt",
+      "swiftFile": "items/sec-card-compact-order.swift",
+      "htmlFile": "items/sec-card-compact-order.html"
+    },
+    {
+      "slug": "sec-card-article-bookmark",
+      "kind": "section",
+      "title": "Editorial Story Card With Save Toggle",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-card-article-bookmark.json",
+      "kotlinFile": "items/sec-card-article-bookmark.kt",
+      "swiftFile": "items/sec-card-article-bookmark.swift",
+      "htmlFile": "items/sec-card-article-bookmark.html"
+    },
+    {
+      "slug": "sec-card-flight-leg",
+      "kind": "section",
+      "title": "Mobile Flight Leg Summary Card",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-card-flight-leg.json",
+      "kotlinFile": "items/sec-card-flight-leg.kt",
+      "swiftFile": "items/sec-card-flight-leg.swift",
+      "htmlFile": "items/sec-card-flight-leg.html"
+    },
+    {
+      "slug": "app-product-card",
+      "kind": "section",
+      "title": "Mobile product card with rating",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "product",
+        "shop"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-product-card.json",
+      "kotlinFile": "items/app-product-card.kt",
+      "swiftFile": "items/app-product-card.swift",
+      "htmlFile": "items/app-product-card.html"
+    },
+    {
+      "slug": "sec-card-property-listing",
+      "kind": "section",
+      "title": "Real Estate Listing Thumbnail Card",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-card-property-listing.json",
+      "kotlinFile": "items/sec-card-property-listing.kt",
+      "swiftFile": "items/sec-card-property-listing.swift",
+      "htmlFile": "items/sec-card-property-listing.html"
+    },
+    {
+      "slug": "sec-card-credit-virtual",
+      "kind": "section",
+      "title": "Virtual Corporate Card Preview",
+      "category": "Cards & Media",
+      "tags": [
+        "cards",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-card-credit-virtual.json",
+      "kotlinFile": "items/sec-card-credit-virtual.kt",
+      "swiftFile": "items/sec-card-credit-virtual.swift",
+      "htmlFile": "items/sec-card-credit-virtual.html"
+    },
+    {
+      "slug": "sec-badge-order-timeline",
+      "kind": "section",
+      "title": "4-Stop Vertical Delivery Timeline",
+      "category": "Chips, Badges & Timelines",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-badge-order-timeline.json",
+      "kotlinFile": "items/sec-badge-order-timeline.kt",
+      "swiftFile": "items/sec-badge-order-timeline.swift",
+      "htmlFile": "items/sec-badge-order-timeline.html"
+    },
+    {
+      "slug": "sec-badge-countdown-timer",
+      "kind": "section",
+      "title": "Flash Sale Countdown Pill Strip",
+      "category": "Chips, Badges & Timelines",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-badge-countdown-timer.json",
+      "kotlinFile": "items/sec-badge-countdown-timer.kt",
+      "swiftFile": "items/sec-badge-countdown-timer.swift",
+      "htmlFile": "items/sec-badge-countdown-timer.html"
+    },
+    {
+      "slug": "sec-badge-loyalty-tier-bar",
+      "kind": "section",
+      "title": "Loyalty Tier Progress Pill & Meter",
+      "category": "Chips, Badges & Timelines",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-badge-loyalty-tier-bar.json",
+      "kotlinFile": "items/sec-badge-loyalty-tier-bar.kt",
+      "swiftFile": "items/sec-badge-loyalty-tier-bar.swift",
+      "htmlFile": "items/sec-badge-loyalty-tier-bar.html"
+    },
+    {
+      "slug": "sec-badge-avatar-stack",
+      "kind": "section",
+      "title": "Overlapping Teammate Avatar Stack",
+      "category": "Chips, Badges & Timelines",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-badge-avatar-stack.json",
+      "kotlinFile": "items/sec-badge-avatar-stack.kt",
+      "swiftFile": "items/sec-badge-avatar-stack.swift",
+      "htmlFile": "items/sec-badge-avatar-stack.html"
+    },
+    {
+      "slug": "sec-badge-status-pills",
+      "kind": "section",
+      "title": "Semantic Status & SLA Badges Row",
+      "category": "Chips, Badges & Timelines",
+      "tags": [
+        "badges",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-badge-status-pills.json",
+      "kotlinFile": "items/sec-badge-status-pills.kt",
+      "swiftFile": "items/sec-badge-status-pills.swift",
+      "htmlFile": "items/sec-badge-status-pills.html"
+    },
+    {
+      "slug": "sec-form-rating-feedback",
+      "kind": "section",
+      "title": "5-Star Rating + Optional Note Form",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-form-rating-feedback.json",
+      "kotlinFile": "items/sec-form-rating-feedback.kt",
+      "swiftFile": "items/sec-form-rating-feedback.swift",
+      "htmlFile": "items/sec-form-rating-feedback.html"
+    },
+    {
+      "slug": "sec-form-otp-six-digit",
+      "kind": "section",
+      "title": "6-Digit Verification OTP Input Row",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-form-otp-six-digit.json",
+      "kotlinFile": "items/sec-form-otp-six-digit.kt",
+      "swiftFile": "items/sec-form-otp-six-digit.swift",
+      "htmlFile": "items/sec-form-otp-six-digit.html"
+    },
+    {
+      "slug": "sec-form-credit-card-pay",
+      "kind": "section",
+      "title": "Card & Express Pay Input Block",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-form-credit-card-pay.json",
+      "kotlinFile": "items/sec-form-credit-card-pay.kt",
+      "swiftFile": "items/sec-form-credit-card-pay.swift",
+      "htmlFile": "items/sec-form-credit-card-pay.html"
+    },
+    {
+      "slug": "app-auth-form",
+      "kind": "section",
+      "title": "Email and password sign-in form",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "auth",
+        "login"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-auth-form.json",
+      "kotlinFile": "items/app-auth-form.kt",
+      "swiftFile": "items/app-auth-form.swift",
+      "htmlFile": "items/app-auth-form.html"
+    },
+    {
+      "slug": "sec-form-password-strength",
+      "kind": "section",
+      "title": "New Password + Live Strength Meter",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-form-password-strength.json",
+      "kotlinFile": "items/sec-form-password-strength.kt",
+      "swiftFile": "items/sec-form-password-strength.swift",
+      "htmlFile": "items/sec-form-password-strength.html"
+    },
+    {
+      "slug": "sec-form-address-shipping",
+      "kind": "section",
+      "title": "Shipping Address Entry Form Group",
+      "category": "Forms, Inputs & OTP",
+      "tags": [
+        "forms",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-form-address-shipping.json",
+      "kotlinFile": "items/sec-form-address-shipping.kt",
+      "swiftFile": "items/sec-form-address-shipping.swift",
+      "htmlFile": "items/sec-form-address-shipping.html"
+    },
+    {
+      "slug": "sec-hero-streak-ring",
+      "kind": "section",
+      "title": "Daily Streak & Goal Ring Hero",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-hero-streak-ring.json",
+      "kotlinFile": "items/sec-hero-streak-ring.kt",
+      "swiftFile": "items/sec-hero-streak-ring.swift",
+      "htmlFile": "items/sec-hero-streak-ring.html"
+    },
+    {
+      "slug": "sec-hero-membership-pass",
+      "kind": "section",
+      "title": "Digital Member QR Card Hero",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-hero-membership-pass.json",
+      "kotlinFile": "items/sec-hero-membership-pass.kt",
+      "swiftFile": "items/sec-hero-membership-pass.swift",
+      "htmlFile": "items/sec-hero-membership-pass.html"
+    },
+    {
+      "slug": "sec-hero-audio-now-playing",
+      "kind": "section",
+      "title": "Featured Podcast / Album Hero",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-hero-audio-now-playing.json",
+      "kotlinFile": "items/sec-hero-audio-now-playing.kt",
+      "swiftFile": "items/sec-hero-audio-now-playing.swift",
+      "htmlFile": "items/sec-hero-audio-now-playing.html"
+    },
+    {
+      "slug": "app-hero-banner",
+      "kind": "section",
+      "title": "Featured promo hero banner card",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "banner",
+        "cta"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-hero-banner.json",
+      "kotlinFile": "items/app-hero-banner.kt",
+      "swiftFile": "items/app-hero-banner.swift",
+      "htmlFile": "items/app-hero-banner.html"
+    },
+    {
+      "slug": "sec-hero-weather-summary",
+      "kind": "section",
+      "title": "Location Forecast & UV Hero Card",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-hero-weather-summary.json",
+      "kotlinFile": "items/sec-hero-weather-summary.kt",
+      "swiftFile": "items/sec-hero-weather-summary.swift",
+      "htmlFile": "items/sec-hero-weather-summary.html"
+    },
+    {
+      "slug": "sec-hero-promo-gradient",
+      "kind": "section",
+      "title": "Promo Spotlight Gradient Card",
+      "category": "Hero & Banners",
+      "tags": [
+        "hero",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-hero-promo-gradient.json",
+      "kotlinFile": "items/sec-hero-promo-gradient.kt",
+      "swiftFile": "items/sec-hero-promo-gradient.swift",
+      "htmlFile": "items/sec-hero-promo-gradient.html"
+    },
+    {
+      "slug": "sec-list-connected-devices",
+      "kind": "section",
+      "title": "Active Signed-In Devices Security List",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-list-connected-devices.json",
+      "kotlinFile": "items/sec-list-connected-devices.kt",
+      "swiftFile": "items/sec-list-connected-devices.swift",
+      "htmlFile": "items/sec-list-connected-devices.html"
+    },
+    {
+      "slug": "sec-list-faq-expandable",
+      "kind": "section",
+      "title": "Expandable Accordion FAQ Rows",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-list-faq-expandable.json",
+      "kotlinFile": "items/sec-list-faq-expandable.kt",
+      "swiftFile": "items/sec-list-faq-expandable.swift",
+      "htmlFile": "items/sec-list-faq-expandable.html"
+    },
+    {
+      "slug": "app-settings-group",
+      "kind": "section",
+      "title": "Grouped settings rows with toggles",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "settings",
+        "toggle"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-settings-group.json",
+      "kotlinFile": "items/app-settings-group.kt",
+      "swiftFile": "items/app-settings-group.swift",
+      "htmlFile": "items/app-settings-group.html"
+    },
+    {
+      "slug": "sec-list-checklist-tasks",
+      "kind": "section",
+      "title": "Interactive To-Do / Onboarding Checklist",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-list-checklist-tasks.json",
+      "kotlinFile": "items/sec-list-checklist-tasks.kt",
+      "swiftFile": "items/sec-list-checklist-tasks.swift",
+      "htmlFile": "items/sec-list-checklist-tasks.html"
+    },
+    {
+      "slug": "sec-list-tx-ledger-rows",
+      "kind": "section",
+      "title": "Recent Bank Transactions List",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-list-tx-ledger-rows.json",
+      "kotlinFile": "items/sec-list-tx-ledger-rows.kt",
+      "swiftFile": "items/sec-list-tx-ledger-rows.swift",
+      "htmlFile": "items/sec-list-tx-ledger-rows.html"
+    },
+    {
+      "slug": "sec-list-notification-prefs",
+      "kind": "section",
+      "title": "Toggleable Notification Preference Rows",
+      "category": "Lists, Settings & Rows",
+      "tags": [
+        "lists",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-list-notification-prefs.json",
+      "kotlinFile": "items/sec-list-notification-prefs.kt",
+      "swiftFile": "items/sec-list-notification-prefs.swift",
+      "htmlFile": "items/sec-list-notification-prefs.html"
+    },
+    {
+      "slug": "sec-stats-quota-progress",
+      "kind": "section",
+      "title": "API Usage & Quota Meter Row",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-stats-quota-progress.json",
+      "kotlinFile": "items/sec-stats-quota-progress.kt",
+      "swiftFile": "items/sec-stats-quota-progress.swift",
+      "htmlFile": "items/sec-stats-quota-progress.html"
+    },
+    {
+      "slug": "sec-stats-portfolio-split",
+      "kind": "section",
+      "title": "Asset Allocation Horizontal Bar",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-stats-portfolio-split.json",
+      "kotlinFile": "items/sec-stats-portfolio-split.kt",
+      "swiftFile": "items/sec-stats-portfolio-split.swift",
+      "htmlFile": "items/sec-stats-portfolio-split.html"
+    },
+    {
+      "slug": "sec-stats-battery-solar",
+      "kind": "section",
+      "title": "Home Solar & Battery Flow Card",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-stats-battery-solar.json",
+      "kotlinFile": "items/sec-stats-battery-solar.kt",
+      "swiftFile": "items/sec-stats-battery-solar.swift",
+      "htmlFile": "items/sec-stats-battery-solar.html"
+    },
+    {
+      "slug": "sec-stats-sparkline-mrr",
+      "kind": "section",
+      "title": "Revenue & Growth Metric Tile",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-stats-sparkline-mrr.json",
+      "kotlinFile": "items/sec-stats-sparkline-mrr.kt",
+      "swiftFile": "items/sec-stats-sparkline-mrr.swift",
+      "htmlFile": "items/sec-stats-sparkline-mrr.html"
+    },
+    {
+      "slug": "sec-stats-sleep-recovery",
+      "kind": "section",
+      "title": "Sleep & HRV Recovery Score Row",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-stats-sleep-recovery.json",
+      "kotlinFile": "items/sec-stats-sleep-recovery.kt",
+      "swiftFile": "items/sec-stats-sleep-recovery.swift",
+      "htmlFile": "items/sec-stats-sleep-recovery.html"
+    },
+    {
+      "slug": "app-kpi-grid",
+      "kind": "section",
+      "title": "Two-by-two KPI metric grid",
+      "category": "Stats, Charts & KPIs",
+      "tags": [
+        "stats",
+        "kpi",
+        "dashboard"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-kpi-grid.json",
+      "kotlinFile": "items/app-kpi-grid.kt",
+      "swiftFile": "items/app-kpi-grid.swift",
+      "htmlFile": "items/app-kpi-grid.html"
+    },
+    {
+      "slug": "sec-nav-stepper-breadcrumb",
+      "kind": "section",
+      "title": "Checkout 3-Step Progress Indicator",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-nav-stepper-breadcrumb.json",
+      "kotlinFile": "items/sec-nav-stepper-breadcrumb.kt",
+      "swiftFile": "items/sec-nav-stepper-breadcrumb.swift",
+      "htmlFile": "items/sec-nav-stepper-breadcrumb.html"
+    },
+    {
+      "slug": "sec-nav-floating-pill-dock",
+      "kind": "section",
+      "title": "Floating Glass Bottom Dock",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-nav-floating-pill-dock.json",
+      "kotlinFile": "items/sec-nav-floating-pill-dock.kt",
+      "swiftFile": "items/sec-nav-floating-pill-dock.swift",
+      "htmlFile": "items/sec-nav-floating-pill-dock.html"
+    },
+    {
+      "slug": "app-bottom-tab-bar",
+      "kind": "section",
+      "title": "Four-tab bottom navigation bar",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "tabs",
+        "bottom-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-bottom-tab-bar.json",
+      "kotlinFile": "items/app-bottom-tab-bar.kt",
+      "swiftFile": "items/app-bottom-tab-bar.swift",
+      "htmlFile": "items/app-bottom-tab-bar.html"
+    },
+    {
+      "slug": "sec-nav-top-scrollable-chips",
+      "kind": "section",
+      "title": "Horizontal Scrollable Category Chips",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-nav-top-scrollable-chips.json",
+      "kotlinFile": "items/sec-nav-top-scrollable-chips.kt",
+      "swiftFile": "items/sec-nav-top-scrollable-chips.swift",
+      "htmlFile": "items/sec-nav-top-scrollable-chips.html"
+    },
+    {
+      "slug": "sec-nav-drawer-account-menu",
+      "kind": "section",
+      "title": "Slide-Over Workspace Switcher Row",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-nav-drawer-account-menu.json",
+      "kotlinFile": "items/sec-nav-drawer-account-menu.kt",
+      "swiftFile": "items/sec-nav-drawer-account-menu.swift",
+      "htmlFile": "items/sec-nav-drawer-account-menu.html"
+    },
+    {
+      "slug": "sec-nav-rail-adaptive",
+      "kind": "section",
+      "title": "Tablet / Foldable Navigation Rail",
+      "category": "Tab Bars & Navigation",
+      "tags": [
+        "navigation",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-nav-rail-adaptive.json",
+      "kotlinFile": "items/sec-nav-rail-adaptive.kt",
+      "swiftFile": "items/sec-nav-rail-adaptive.swift",
+      "htmlFile": "items/sec-nav-rail-adaptive.html"
+    },
+    {
+      "slug": "sec-header-search-avatar",
+      "kind": "section",
+      "title": "Collapsible Search App Top Bar",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-header-search-avatar.json",
+      "kotlinFile": "items/sec-header-search-avatar.kt",
+      "swiftFile": "items/sec-header-search-avatar.swift",
+      "htmlFile": "items/sec-header-search-avatar.html"
+    },
+    {
+      "slug": "sec-header-location-picker",
+      "kind": "section",
+      "title": "Delivery Address Selector Top Bar",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-header-location-picker.json",
+      "kotlinFile": "items/sec-header-location-picker.kt",
+      "swiftFile": "items/sec-header-location-picker.swift",
+      "htmlFile": "items/sec-header-location-picker.html"
+    },
+    {
+      "slug": "sec-header-back-share",
+      "kind": "section",
+      "title": "Detail Back Navigation + Share Action",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-header-back-share.json",
+      "kotlinFile": "items/sec-header-back-share.kt",
+      "swiftFile": "items/sec-header-back-share.swift",
+      "htmlFile": "items/sec-header-back-share.html"
+    },
+    {
+      "slug": "sec-header-wallet-balance",
+      "kind": "section",
+      "title": "Header With Live Balance Pill",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-header-wallet-balance.json",
+      "kotlinFile": "items/sec-header-wallet-balance.kt",
+      "swiftFile": "items/sec-header-wallet-balance.swift",
+      "htmlFile": "items/sec-header-wallet-balance.html"
+    },
+    {
+      "slug": "app-top-bar",
+      "kind": "section",
+      "title": "Top app bar with back and action",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "navigation",
+        "top-bar"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/app-top-bar.json",
+      "kotlinFile": "items/app-top-bar.kt",
+      "swiftFile": "items/app-top-bar.swift",
+      "htmlFile": "items/app-top-bar.html"
+    },
+    {
+      "slug": "sec-header-segmented-toggle",
+      "kind": "section",
+      "title": "Top Bar With Segmented Mode Switch",
+      "category": "Top Bars & Headers",
+      "tags": [
+        "header",
+        "section",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/sec-header-segmented-toggle.json",
+      "kotlinFile": "items/sec-header-segmented-toggle.kt",
+      "swiftFile": "items/sec-header-segmented-toggle.swift",
+      "htmlFile": "items/sec-header-segmented-toggle.html"
+    },
+    {
+      "slug": "scr-med-photo-lightbox",
+      "kind": "screen",
+      "title": "Editorial Photo Gallery & EXIF Sheet Screen",
+      "category": "Audio, Video & Player",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-med-photo-lightbox.json",
+      "kotlinFile": "items/scr-med-photo-lightbox.kt",
+      "swiftFile": "items/scr-med-photo-lightbox.swift",
+      "htmlFile": "items/scr-med-photo-lightbox.html"
+    },
+    {
+      "slug": "scr-med-audio-player",
+      "kind": "screen",
+      "title": "Full-Screen Podcast & Audio Player Screen",
+      "category": "Audio, Video & Player",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-med-audio-player.json",
+      "kotlinFile": "items/scr-med-audio-player.kt",
+      "swiftFile": "items/scr-med-audio-player.swift",
+      "htmlFile": "items/scr-med-audio-player.html"
+    },
+    {
+      "slug": "scr-med-offline-downloads",
+      "kind": "screen",
+      "title": "Offline Library & Storage Manager Screen",
+      "category": "Audio, Video & Player",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-med-offline-downloads.json",
+      "kotlinFile": "items/scr-med-offline-downloads.kt",
+      "swiftFile": "items/scr-med-offline-downloads.swift",
+      "htmlFile": "items/scr-med-offline-downloads.html"
+    },
+    {
+      "slug": "scr-med-video-chapters",
+      "kind": "screen",
+      "title": "Video Course Lesson + Chapter List Screen",
+      "category": "Audio, Video & Player",
+      "tags": [
+        "media",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-med-video-chapters.json",
+      "kotlinFile": "items/scr-med-video-chapters.kt",
+      "swiftFile": "items/scr-med-video-chapters.swift",
+      "htmlFile": "items/scr-med-video-chapters.html"
+    },
+    {
+      "slug": "scr-auth-otp-verify",
+      "kind": "screen",
+      "title": "6-Digit 2FA Verification Screen",
+      "category": "Auth, Passkey & 2FA",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-auth-otp-verify.json",
+      "kotlinFile": "items/scr-auth-otp-verify.kt",
+      "swiftFile": "items/scr-auth-otp-verify.swift",
+      "htmlFile": "items/scr-auth-otp-verify.html"
+    },
+    {
+      "slug": "scr-auth-sso-domain",
+      "kind": "screen",
+      "title": "Enterprise Domain SSO Login Screen",
+      "category": "Auth, Passkey & 2FA",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-auth-sso-domain.json",
+      "kotlinFile": "items/scr-auth-sso-domain.kt",
+      "swiftFile": "items/scr-auth-sso-domain.swift",
+      "htmlFile": "items/scr-auth-sso-domain.html"
+    },
     {
       "slug": "screen-login",
       "kind": "screen",
       "title": "Full login screen",
-      "category": "Auth",
+      "category": "Auth, Passkey & 2FA",
       "tags": [
         "auth",
         "login",
@@ -15,17 +1407,63 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-login.json",
       "kotlinFile": "items/screen-login.kt",
-      "swiftFile": "items/screen-login.swift"
+      "swiftFile": "items/screen-login.swift",
+      "htmlFile": "items/screen-login.html"
+    },
+    {
+      "slug": "scr-auth-passkey-signin",
+      "kind": "screen",
+      "title": "Passkey & Magic-Link Sign-In Screen",
+      "category": "Auth, Passkey & 2FA",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-auth-passkey-signin.json",
+      "kotlinFile": "items/scr-auth-passkey-signin.kt",
+      "swiftFile": "items/scr-auth-passkey-signin.swift",
+      "htmlFile": "items/scr-auth-passkey-signin.html"
+    },
+    {
+      "slug": "scr-auth-forgot-password",
+      "kind": "screen",
+      "title": "Reset Password & Recovery Screen",
+      "category": "Auth, Passkey & 2FA",
+      "tags": [
+        "auth",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-auth-forgot-password.json",
+      "kotlinFile": "items/scr-auth-forgot-password.kt",
+      "swiftFile": "items/scr-auth-forgot-password.swift",
+      "htmlFile": "items/scr-auth-forgot-password.html"
     },
     {
       "slug": "screen-appointment-booking",
       "kind": "screen",
       "title": "Appointment booking screen",
-      "category": "Booking",
+      "category": "Booking & Scheduling",
       "tags": [
         "booking",
         "calendar",
@@ -33,17 +1471,305 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-appointment-booking.json",
       "kotlinFile": "items/screen-appointment-booking.kt",
-      "swiftFile": "items/screen-appointment-booking.swift"
+      "swiftFile": "items/screen-appointment-booking.swift",
+      "htmlFile": "items/screen-appointment-booking.html"
+    },
+    {
+      "slug": "scr-bk-service-menu",
+      "kind": "screen",
+      "title": "Service Catalog & Duration Picker Screen",
+      "category": "Booking & Scheduling",
+      "tags": [
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-bk-service-menu.json",
+      "kotlinFile": "items/scr-bk-service-menu.kt",
+      "swiftFile": "items/scr-bk-service-menu.swift",
+      "htmlFile": "items/scr-bk-service-menu.html"
+    },
+    {
+      "slug": "scr-bk-upcoming-passes",
+      "kind": "screen",
+      "title": "Upcoming Appointments & Reschedule Screen",
+      "category": "Booking & Scheduling",
+      "tags": [
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-bk-upcoming-passes.json",
+      "kotlinFile": "items/scr-bk-upcoming-passes.kt",
+      "swiftFile": "items/scr-bk-upcoming-passes.swift",
+      "htmlFile": "items/scr-bk-upcoming-passes.html"
+    },
+    {
+      "slug": "scr-bk-waitlist-claim",
+      "kind": "screen",
+      "title": "Waitlist Slot Opened Claim Screen",
+      "category": "Booking & Scheduling",
+      "tags": [
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-bk-waitlist-claim.json",
+      "kotlinFile": "items/scr-bk-waitlist-claim.kt",
+      "swiftFile": "items/scr-bk-waitlist-claim.swift",
+      "htmlFile": "items/scr-bk-waitlist-claim.html"
+    },
+    {
+      "slug": "scr-bk-class-schedule",
+      "kind": "screen",
+      "title": "Weekly Studio Class Timetable Screen",
+      "category": "Booking & Scheduling",
+      "tags": [
+        "booking",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-bk-class-schedule.json",
+      "kotlinFile": "items/scr-bk-class-schedule.kt",
+      "swiftFile": "items/scr-bk-class-schedule.swift",
+      "htmlFile": "items/scr-bk-class-schedule.html"
+    },
+    {
+      "slug": "scr-chat-conversation",
+      "kind": "screen",
+      "title": "1:1 & Group Chat Bubble Thread Screen",
+      "category": "Chat & Messaging",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-chat-conversation.json",
+      "kotlinFile": "items/scr-chat-conversation.kt",
+      "swiftFile": "items/scr-chat-conversation.swift",
+      "htmlFile": "items/scr-chat-conversation.html"
+    },
+    {
+      "slug": "scr-chat-channel-details",
+      "kind": "screen",
+      "title": "Channel Info, Shared Files & Members Screen",
+      "category": "Chat & Messaging",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-chat-channel-details.json",
+      "kotlinFile": "items/scr-chat-channel-details.kt",
+      "swiftFile": "items/scr-chat-channel-details.swift",
+      "htmlFile": "items/scr-chat-channel-details.html"
+    },
+    {
+      "slug": "scr-chat-inbox-list",
+      "kind": "screen",
+      "title": "Conversations Inbox With Unread Badges",
+      "category": "Chat & Messaging",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-chat-inbox-list.json",
+      "kotlinFile": "items/scr-chat-inbox-list.kt",
+      "swiftFile": "items/scr-chat-inbox-list.swift",
+      "htmlFile": "items/scr-chat-inbox-list.html"
+    },
+    {
+      "slug": "scr-chat-support-help",
+      "kind": "screen",
+      "title": "In-App Support Bot-to-Engineer Handoff",
+      "category": "Chat & Messaging",
+      "tags": [
+        "chat",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-chat-support-help.json",
+      "kotlinFile": "items/scr-chat-support-help.kt",
+      "swiftFile": "items/scr-chat-support-help.swift",
+      "htmlFile": "items/scr-chat-support-help.html"
+    },
+    {
+      "slug": "scr-fit-workout-logger",
+      "kind": "screen",
+      "title": "Active Strength Set & Rest Timer Screen",
+      "category": "Health, Workouts & Habits",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-fit-workout-logger.json",
+      "kotlinFile": "items/scr-fit-workout-logger.kt",
+      "swiftFile": "items/scr-fit-workout-logger.swift",
+      "htmlFile": "items/scr-fit-workout-logger.html"
+    },
+    {
+      "slug": "scr-fit-today-dashboard",
+      "kind": "screen",
+      "title": "Daily Activity Rings, Steps & Recovery Screen",
+      "category": "Health, Workouts & Habits",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-fit-today-dashboard.json",
+      "kotlinFile": "items/scr-fit-today-dashboard.kt",
+      "swiftFile": "items/scr-fit-today-dashboard.swift",
+      "htmlFile": "items/scr-fit-today-dashboard.html"
+    },
+    {
+      "slug": "scr-fit-sleep-stages",
+      "kind": "screen",
+      "title": "Sleep Stages & Overnight HRV Screen",
+      "category": "Health, Workouts & Habits",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-fit-sleep-stages.json",
+      "kotlinFile": "items/scr-fit-sleep-stages.kt",
+      "swiftFile": "items/scr-fit-sleep-stages.swift",
+      "htmlFile": "items/scr-fit-sleep-stages.html"
+    },
+    {
+      "slug": "scr-fit-habit-heatmap",
+      "kind": "screen",
+      "title": "Weekly Habit Tracker & Streak Calendar Screen",
+      "category": "Health, Workouts & Habits",
+      "tags": [
+        "fitness",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-fit-habit-heatmap.json",
+      "kotlinFile": "items/scr-fit-habit-heatmap.kt",
+      "swiftFile": "items/scr-fit-habit-heatmap.swift",
+      "htmlFile": "items/scr-fit-habit-heatmap.html"
+    },
+    {
+      "slug": "scr-home-creator-hub",
+      "kind": "screen",
+      "title": "Creator Analytics & Payout Home Screen",
+      "category": "Home & Dashboards",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-home-creator-hub.json",
+      "kotlinFile": "items/scr-home-creator-hub.kt",
+      "swiftFile": "items/scr-home-creator-hub.swift",
+      "htmlFile": "items/scr-home-creator-hub.html"
     },
     {
       "slug": "screen-dashboard-home",
       "kind": "screen",
       "title": "Dashboard home screen",
-      "category": "Home",
+      "category": "Home & Dashboards",
       "tags": [
         "home",
         "dashboard",
@@ -51,17 +1777,261 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-dashboard-home.json",
       "kotlinFile": "items/screen-dashboard-home.kt",
-      "swiftFile": "items/screen-dashboard-home.swift"
+      "swiftFile": "items/screen-dashboard-home.swift",
+      "htmlFile": "items/screen-dashboard-home.html"
+    },
+    {
+      "slug": "scr-home-ecommerce-store",
+      "kind": "screen",
+      "title": "Retail Brand Storefront Home Screen",
+      "category": "Home & Dashboards",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-home-ecommerce-store.json",
+      "kotlinFile": "items/scr-home-ecommerce-store.kt",
+      "swiftFile": "items/scr-home-ecommerce-store.swift",
+      "htmlFile": "items/scr-home-ecommerce-store.html"
+    },
+    {
+      "slug": "scr-home-saas-pulse",
+      "kind": "screen",
+      "title": "SaaS Metrics Mobile Command Screen",
+      "category": "Home & Dashboards",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-home-saas-pulse.json",
+      "kotlinFile": "items/scr-home-saas-pulse.kt",
+      "swiftFile": "items/scr-home-saas-pulse.swift",
+      "htmlFile": "items/scr-home-saas-pulse.html"
+    },
+    {
+      "slug": "scr-home-iot-smart-home",
+      "kind": "screen",
+      "title": "Smart Home Room & Climate Control Screen",
+      "category": "Home & Dashboards",
+      "tags": [
+        "home",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-home-iot-smart-home.json",
+      "kotlinFile": "items/scr-home-iot-smart-home.kt",
+      "swiftFile": "items/scr-home-iot-smart-home.swift",
+      "htmlFile": "items/scr-home-iot-smart-home.html"
+    },
+    {
+      "slug": "scr-map-ev-chargers",
+      "kind": "screen",
+      "title": "EV Fast-Charger Map & Stall Availability",
+      "category": "Maps & Delivery Tracking",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-map-ev-chargers.json",
+      "kotlinFile": "items/scr-map-ev-chargers.kt",
+      "swiftFile": "items/scr-map-ev-chargers.swift",
+      "htmlFile": "items/scr-map-ev-chargers.html"
+    },
+    {
+      "slug": "scr-map-live-delivery",
+      "kind": "screen",
+      "title": "Live Courier Map & ETA Tracking Screen",
+      "category": "Maps & Delivery Tracking",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-map-live-delivery.json",
+      "kotlinFile": "items/scr-map-live-delivery.kt",
+      "swiftFile": "items/scr-map-live-delivery.swift",
+      "htmlFile": "items/scr-map-live-delivery.html"
+    },
+    {
+      "slug": "scr-map-store-locator",
+      "kind": "screen",
+      "title": "Nearby Flagships & Pickup Inventory Screen",
+      "category": "Maps & Delivery Tracking",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-map-store-locator.json",
+      "kotlinFile": "items/scr-map-store-locator.kt",
+      "swiftFile": "items/scr-map-store-locator.swift",
+      "htmlFile": "items/scr-map-store-locator.html"
+    },
+    {
+      "slug": "scr-map-walk-route-stats",
+      "kind": "screen",
+      "title": "Recorded Trail / Run Route Summary Screen",
+      "category": "Maps & Delivery Tracking",
+      "tags": [
+        "maps",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-map-walk-route-stats.json",
+      "kotlinFile": "items/scr-map-walk-route-stats.kt",
+      "swiftFile": "items/scr-map-walk-route-stats.swift",
+      "htmlFile": "items/scr-map-walk-route-stats.html"
+    },
+    {
+      "slug": "scr-onb-workspace-create",
+      "kind": "screen",
+      "title": "Create Team Workspace Screen",
+      "category": "Onboarding & Welcome",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-onb-workspace-create.json",
+      "kotlinFile": "items/scr-onb-workspace-create.kt",
+      "swiftFile": "items/scr-onb-workspace-create.swift",
+      "htmlFile": "items/scr-onb-workspace-create.html"
+    },
+    {
+      "slug": "scr-onb-goal-personalize",
+      "kind": "screen",
+      "title": "Goal Personalization Onboarding Screen",
+      "category": "Onboarding & Welcome",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-onb-goal-personalize.json",
+      "kotlinFile": "items/scr-onb-goal-personalize.kt",
+      "swiftFile": "items/scr-onb-goal-personalize.swift",
+      "htmlFile": "items/scr-onb-goal-personalize.html"
+    },
+    {
+      "slug": "scr-onb-push-primer",
+      "kind": "screen",
+      "title": "Notification & Biometric Primer Screen",
+      "category": "Onboarding & Welcome",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-onb-push-primer.json",
+      "kotlinFile": "items/scr-onb-push-primer.kt",
+      "swiftFile": "items/scr-onb-push-primer.swift",
+      "htmlFile": "items/scr-onb-push-primer.html"
+    },
+    {
+      "slug": "scr-onb-plan-starter",
+      "kind": "screen",
+      "title": "Onboarding Starter Template Chooser",
+      "category": "Onboarding & Welcome",
+      "tags": [
+        "onboarding",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-onb-plan-starter.json",
+      "kotlinFile": "items/scr-onb-plan-starter.kt",
+      "swiftFile": "items/scr-onb-plan-starter.swift",
+      "htmlFile": "items/scr-onb-plan-starter.html"
     },
     {
       "slug": "screen-onboarding-welcome",
       "kind": "screen",
       "title": "Welcome onboarding screen",
-      "category": "Onboarding",
+      "category": "Onboarding & Welcome",
       "tags": [
         "onboarding",
         "welcome",
@@ -69,17 +2039,151 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-onboarding-welcome.json",
       "kotlinFile": "items/screen-onboarding-welcome.kt",
-      "swiftFile": "items/screen-onboarding-welcome.swift"
+      "swiftFile": "items/screen-onboarding-welcome.swift",
+      "htmlFile": "items/screen-onboarding-welcome.html"
+    },
+    {
+      "slug": "scr-pay-feature-matrix",
+      "kind": "screen",
+      "title": "Free vs Pro vs Team Comparison Paywall",
+      "category": "Paywalls, Plans & Billing",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-pay-feature-matrix.json",
+      "kotlinFile": "items/scr-pay-feature-matrix.kt",
+      "swiftFile": "items/scr-pay-feature-matrix.swift",
+      "htmlFile": "items/scr-pay-feature-matrix.html"
+    },
+    {
+      "slug": "scr-pay-two-tier-toggle",
+      "kind": "screen",
+      "title": "Monthly vs Annual Paywall With 2 Months Free",
+      "category": "Paywalls, Plans & Billing",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-pay-two-tier-toggle.json",
+      "kotlinFile": "items/scr-pay-two-tier-toggle.kt",
+      "swiftFile": "items/scr-pay-two-tier-toggle.swift",
+      "htmlFile": "items/scr-pay-two-tier-toggle.html"
+    },
+    {
+      "slug": "scr-pay-consumable-credits",
+      "kind": "screen",
+      "title": "One-Time Credit Pack & Top-Up Store Screen",
+      "category": "Paywalls, Plans & Billing",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-pay-consumable-credits.json",
+      "kotlinFile": "items/scr-pay-consumable-credits.kt",
+      "swiftFile": "items/scr-pay-consumable-credits.swift",
+      "htmlFile": "items/scr-pay-consumable-credits.html"
+    },
+    {
+      "slug": "scr-pay-trial-ending-save",
+      "kind": "screen",
+      "title": "Trial Wrap-Up Offer With Honest Free Downgrade",
+      "category": "Paywalls, Plans & Billing",
+      "tags": [
+        "paywall",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-pay-trial-ending-save.json",
+      "kotlinFile": "items/scr-pay-trial-ending-save.kt",
+      "swiftFile": "items/scr-pay-trial-ending-save.swift",
+      "htmlFile": "items/scr-pay-trial-ending-save.html"
+    },
+    {
+      "slug": "scr-prof-security-center",
+      "kind": "screen",
+      "title": "Account Security & Passkeys Screen",
+      "category": "Profile, Account & Settings",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-prof-security-center.json",
+      "kotlinFile": "items/scr-prof-security-center.kt",
+      "swiftFile": "items/scr-prof-security-center.swift",
+      "htmlFile": "items/scr-prof-security-center.html"
+    },
+    {
+      "slug": "scr-prof-data-export-gdpr",
+      "kind": "screen",
+      "title": "Privacy, Export & Account Deletion Screen",
+      "category": "Profile, Account & Settings",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-prof-data-export-gdpr.json",
+      "kotlinFile": "items/scr-prof-data-export-gdpr.kt",
+      "swiftFile": "items/scr-prof-data-export-gdpr.swift",
+      "htmlFile": "items/scr-prof-data-export-gdpr.html"
     },
     {
       "slug": "screen-profile-settings",
       "kind": "screen",
       "title": "Profile and settings screen",
-      "category": "Profile",
+      "category": "Profile, Account & Settings",
       "tags": [
         "profile",
         "settings",
@@ -87,17 +2191,173 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-profile-settings.json",
       "kotlinFile": "items/screen-profile-settings.kt",
-      "swiftFile": "items/screen-profile-settings.swift"
+      "swiftFile": "items/screen-profile-settings.swift",
+      "htmlFile": "items/screen-profile-settings.html"
+    },
+    {
+      "slug": "scr-prof-billing-plan",
+      "kind": "screen",
+      "title": "Subscription Plan & Invoices Screen",
+      "category": "Profile, Account & Settings",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-prof-billing-plan.json",
+      "kotlinFile": "items/scr-prof-billing-plan.kt",
+      "swiftFile": "items/scr-prof-billing-plan.swift",
+      "htmlFile": "items/scr-prof-billing-plan.html"
+    },
+    {
+      "slug": "scr-prof-appearance-theme",
+      "kind": "screen",
+      "title": "Theme, Accent Color & Density Screen",
+      "category": "Profile, Account & Settings",
+      "tags": [
+        "profile",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-prof-appearance-theme.json",
+      "kotlinFile": "items/scr-prof-appearance-theme.kt",
+      "swiftFile": "items/scr-prof-appearance-theme.swift",
+      "htmlFile": "items/scr-prof-appearance-theme.html"
+    },
+    {
+      "slug": "scr-srch-instant-history",
+      "kind": "screen",
+      "title": "Instant Search With Recent & Trending Tags",
+      "category": "Search, Filters & Discover",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-srch-instant-history.json",
+      "kotlinFile": "items/scr-srch-instant-history.kt",
+      "swiftFile": "items/scr-srch-instant-history.swift",
+      "htmlFile": "items/scr-srch-instant-history.html"
+    },
+    {
+      "slug": "scr-srch-command-palette",
+      "kind": "screen",
+      "title": "Mobile Global Command & Quick-Jump Screen",
+      "category": "Search, Filters & Discover",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-srch-command-palette.json",
+      "kotlinFile": "items/scr-srch-command-palette.kt",
+      "swiftFile": "items/scr-srch-command-palette.swift",
+      "htmlFile": "items/scr-srch-command-palette.html"
+    },
+    {
+      "slug": "scr-srch-multi-filter-results",
+      "kind": "screen",
+      "title": "Multi-Filter Catalog Grid & Sort Screen",
+      "category": "Search, Filters & Discover",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-srch-multi-filter-results.json",
+      "kotlinFile": "items/scr-srch-multi-filter-results.kt",
+      "swiftFile": "items/scr-srch-multi-filter-results.swift",
+      "htmlFile": "items/scr-srch-multi-filter-results.html"
+    },
+    {
+      "slug": "scr-srch-empty-recovery",
+      "kind": "screen",
+      "title": "Zero-Results Search With Smart Suggestions",
+      "category": "Search, Filters & Discover",
+      "tags": [
+        "search",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-srch-empty-recovery.json",
+      "kotlinFile": "items/scr-srch-empty-recovery.kt",
+      "swiftFile": "items/scr-srch-empty-recovery.swift",
+      "htmlFile": "items/scr-srch-empty-recovery.html"
+    },
+    {
+      "slug": "scr-shop-promo-code-cart",
+      "kind": "screen",
+      "title": "Bag With Promo Code & Shipping Meter",
+      "category": "Shop, Cart & Checkout",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-shop-promo-code-cart.json",
+      "kotlinFile": "items/scr-shop-promo-code-cart.kt",
+      "swiftFile": "items/scr-shop-promo-code-cart.swift",
+      "htmlFile": "items/scr-shop-promo-code-cart.html"
     },
     {
       "slug": "screen-cart-checkout",
       "kind": "screen",
       "title": "Cart and checkout summary screen",
-      "category": "Shop",
+      "category": "Shop, Cart & Checkout",
       "tags": [
         "shop",
         "cart",
@@ -106,17 +2366,63 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-cart-checkout.json",
       "kotlinFile": "items/screen-cart-checkout.kt",
-      "swiftFile": "items/screen-cart-checkout.swift"
+      "swiftFile": "items/screen-cart-checkout.swift",
+      "htmlFile": "items/screen-cart-checkout.html"
+    },
+    {
+      "slug": "scr-shop-order-history",
+      "kind": "screen",
+      "title": "Order History & Reorder Screen",
+      "category": "Shop, Cart & Checkout",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-shop-order-history.json",
+      "kotlinFile": "items/scr-shop-order-history.kt",
+      "swiftFile": "items/scr-shop-order-history.swift",
+      "htmlFile": "items/scr-shop-order-history.html"
+    },
+    {
+      "slug": "scr-shop-order-confirmed",
+      "kind": "screen",
+      "title": "Post-Checkout Celebration & Track Screen",
+      "category": "Shop, Cart & Checkout",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-shop-order-confirmed.json",
+      "kotlinFile": "items/scr-shop-order-confirmed.kt",
+      "swiftFile": "items/scr-shop-order-confirmed.swift",
+      "htmlFile": "items/scr-shop-order-confirmed.html"
     },
     {
       "slug": "screen-product-detail",
       "kind": "screen",
       "title": "Product detail screen",
-      "category": "Shop",
+      "category": "Shop, Cart & Checkout",
       "tags": [
         "shop",
         "product",
@@ -124,17 +2430,129 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-product-detail.json",
       "kotlinFile": "items/screen-product-detail.kt",
-      "swiftFile": "items/screen-product-detail.swift"
+      "swiftFile": "items/screen-product-detail.swift",
+      "htmlFile": "items/screen-product-detail.html"
+    },
+    {
+      "slug": "scr-shop-wishlist-saved",
+      "kind": "screen",
+      "title": "Saved Wishlist & Price-Drop Screen",
+      "category": "Shop, Cart & Checkout",
+      "tags": [
+        "shop",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-shop-wishlist-saved.json",
+      "kotlinFile": "items/scr-shop-wishlist-saved.kt",
+      "swiftFile": "items/scr-shop-wishlist-saved.swift",
+      "htmlFile": "items/scr-shop-wishlist-saved.html"
+    },
+    {
+      "slug": "scr-soc-member-directory",
+      "kind": "screen",
+      "title": "Community Builders Directory Screen",
+      "category": "Social Feed & Community",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-soc-member-directory.json",
+      "kotlinFile": "items/scr-soc-member-directory.kt",
+      "swiftFile": "items/scr-soc-member-directory.swift",
+      "htmlFile": "items/scr-soc-member-directory.html"
+    },
+    {
+      "slug": "scr-soc-create-post",
+      "kind": "screen",
+      "title": "Compose New Post & Tag Picker Screen",
+      "category": "Social Feed & Community",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-soc-create-post.json",
+      "kotlinFile": "items/scr-soc-create-post.kt",
+      "swiftFile": "items/scr-soc-create-post.swift",
+      "htmlFile": "items/scr-soc-create-post.html"
+    },
+    {
+      "slug": "scr-soc-thread-detail",
+      "kind": "screen",
+      "title": "Discussion Thread & Nested Replies Screen",
+      "category": "Social Feed & Community",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-soc-thread-detail.json",
+      "kotlinFile": "items/scr-soc-thread-detail.kt",
+      "swiftFile": "items/scr-soc-thread-detail.swift",
+      "htmlFile": "items/scr-soc-thread-detail.html"
+    },
+    {
+      "slug": "scr-soc-notifications-inbox",
+      "kind": "screen",
+      "title": "Mentions, Likes & Activity Inbox Screen",
+      "category": "Social Feed & Community",
+      "tags": [
+        "social",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
+      ],
+      "platforms": [
+        "android-kotlin",
+        "ios-swiftui",
+        "web-html"
+      ],
+      "file": "items/scr-soc-notifications-inbox.json",
+      "kotlinFile": "items/scr-soc-notifications-inbox.kt",
+      "swiftFile": "items/scr-soc-notifications-inbox.swift",
+      "htmlFile": "items/scr-soc-notifications-inbox.html"
     },
     {
       "slug": "screen-feed-list",
       "kind": "screen",
       "title": "Social activity feed screen",
-      "category": "Social",
+      "category": "Social Feed & Community",
       "tags": [
         "social",
         "feed",
@@ -142,155 +2560,101 @@
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
       "file": "items/screen-feed-list.json",
       "kotlinFile": "items/screen-feed-list.kt",
-      "swiftFile": "items/screen-feed-list.swift"
+      "swiftFile": "items/screen-feed-list.swift",
+      "htmlFile": "items/screen-feed-list.html"
     },
     {
-      "slug": "app-product-card",
-      "kind": "section",
-      "title": "Mobile product card with rating",
-      "category": "Cards",
+      "slug": "scr-fin-savings-vaults",
+      "kind": "screen",
+      "title": "High-Yield Goals & Auto-Sweep Vaults Screen",
+      "category": "Wallet, Transfers & Cards",
       "tags": [
-        "cards",
-        "product",
-        "shop"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
-      "file": "items/app-product-card.json",
-      "kotlinFile": "items/app-product-card.kt",
-      "swiftFile": "items/app-product-card.swift"
+      "file": "items/scr-fin-savings-vaults.json",
+      "kotlinFile": "items/scr-fin-savings-vaults.kt",
+      "swiftFile": "items/scr-fin-savings-vaults.swift",
+      "htmlFile": "items/scr-fin-savings-vaults.html"
     },
     {
-      "slug": "app-empty-state",
-      "kind": "section",
-      "title": "Empty state card with action",
-      "category": "Feedback",
+      "slug": "scr-fin-send-money-fx",
+      "kind": "screen",
+      "title": "International FX Transfer Calculator Screen",
+      "category": "Wallet, Transfers & Cards",
       "tags": [
-        "feedback",
-        "empty-state",
-        "cta"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
-      "file": "items/app-empty-state.json",
-      "kotlinFile": "items/app-empty-state.kt",
-      "swiftFile": "items/app-empty-state.swift"
+      "file": "items/scr-fin-send-money-fx.json",
+      "kotlinFile": "items/scr-fin-send-money-fx.kt",
+      "swiftFile": "items/scr-fin-send-money-fx.swift",
+      "htmlFile": "items/scr-fin-send-money-fx.html"
     },
     {
-      "slug": "app-auth-form",
-      "kind": "section",
-      "title": "Email and password sign-in form",
-      "category": "Forms",
+      "slug": "scr-fin-wallet-home",
+      "kind": "screen",
+      "title": "Multi-Currency Wallet & Quick Actions Screen",
+      "category": "Wallet, Transfers & Cards",
       "tags": [
-        "forms",
-        "auth",
-        "login"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
-      "file": "items/app-auth-form.json",
-      "kotlinFile": "items/app-auth-form.kt",
-      "swiftFile": "items/app-auth-form.swift"
+      "file": "items/scr-fin-wallet-home.json",
+      "kotlinFile": "items/scr-fin-wallet-home.kt",
+      "swiftFile": "items/scr-fin-wallet-home.swift",
+      "htmlFile": "items/scr-fin-wallet-home.html"
     },
     {
-      "slug": "app-top-bar",
-      "kind": "section",
-      "title": "Top app bar with back and action",
-      "category": "Header",
+      "slug": "scr-fin-card-controls",
+      "kind": "screen",
+      "title": "Physical & Virtual Card Controls Screen",
+      "category": "Wallet, Transfers & Cards",
       "tags": [
-        "header",
-        "navigation",
-        "top-bar"
+        "fintech",
+        "screen",
+        "kotlin",
+        "swiftui",
+        "html"
       ],
       "platforms": [
         "android-kotlin",
-        "ios-swiftui"
+        "ios-swiftui",
+        "web-html"
       ],
-      "file": "items/app-top-bar.json",
-      "kotlinFile": "items/app-top-bar.kt",
-      "swiftFile": "items/app-top-bar.swift"
-    },
-    {
-      "slug": "app-hero-banner",
-      "kind": "section",
-      "title": "Featured promo hero banner card",
-      "category": "Hero",
-      "tags": [
-        "hero",
-        "banner",
-        "cta"
-      ],
-      "platforms": [
-        "android-kotlin",
-        "ios-swiftui"
-      ],
-      "file": "items/app-hero-banner.json",
-      "kotlinFile": "items/app-hero-banner.kt",
-      "swiftFile": "items/app-hero-banner.swift"
-    },
-    {
-      "slug": "app-settings-group",
-      "kind": "section",
-      "title": "Grouped settings rows with toggles",
-      "category": "Lists",
-      "tags": [
-        "lists",
-        "settings",
-        "toggle"
-      ],
-      "platforms": [
-        "android-kotlin",
-        "ios-swiftui"
-      ],
-      "file": "items/app-settings-group.json",
-      "kotlinFile": "items/app-settings-group.kt",
-      "swiftFile": "items/app-settings-group.swift"
-    },
-    {
-      "slug": "app-bottom-tab-bar",
-      "kind": "section",
-      "title": "Four-tab bottom navigation bar",
-      "category": "Navigation",
-      "tags": [
-        "navigation",
-        "tabs",
-        "bottom-bar"
-      ],
-      "platforms": [
-        "android-kotlin",
-        "ios-swiftui"
-      ],
-      "file": "items/app-bottom-tab-bar.json",
-      "kotlinFile": "items/app-bottom-tab-bar.kt",
-      "swiftFile": "items/app-bottom-tab-bar.swift"
-    },
-    {
-      "slug": "app-kpi-grid",
-      "kind": "section",
-      "title": "Two-by-two KPI metric grid",
-      "category": "Stats",
-      "tags": [
-        "stats",
-        "kpi",
-        "dashboard"
-      ],
-      "platforms": [
-        "android-kotlin",
-        "ios-swiftui"
-      ],
-      "file": "items/app-kpi-grid.json",
-      "kotlinFile": "items/app-kpi-grid.kt",
-      "swiftFile": "items/app-kpi-grid.swift"
+      "file": "items/scr-fin-card-controls.json",
+      "kotlinFile": "items/scr-fin-card-controls.kt",
+      "swiftFile": "items/scr-fin-card-controls.swift",
+      "htmlFile": "items/scr-fin-card-controls.html"
     }
   ]
 }

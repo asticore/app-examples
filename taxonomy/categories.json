@@ -1,21 +1,30 @@
 {
   "sections": [
-    { "id": "header", "label": "Header" },
-    { "id": "navigation", "label": "Navigation" },
-    { "id": "hero", "label": "Hero" },
-    { "id": "cards", "label": "Cards" },
-    { "id": "stats", "label": "Stats" },
-    { "id": "lists", "label": "Lists" },
-    { "id": "forms", "label": "Forms" },
-    { "id": "feedback", "label": "Feedback" }
+    { "id": "header", "label": "Top Bars & Headers" },
+    { "id": "navigation", "label": "Tab Bars & Navigation" },
+    { "id": "hero", "label": "Hero & Banners" },
+    { "id": "cards", "label": "Cards & Media" },
+    { "id": "stats", "label": "Stats, Charts & KPIs" },
+    { "id": "lists", "label": "Lists, Settings & Rows" },
+    { "id": "forms", "label": "Forms, Inputs & OTP" },
+    { "id": "feedback", "label": "Alerts, Toasts & Empty States" },
+    { "id": "sheets", "label": "Bottom Sheets & Modals" },
+    { "id": "badges", "label": "Chips, Badges & Timelines" }
   ],
   "screens": [
-    { "id": "onboarding", "label": "Onboarding" },
-    { "id": "auth", "label": "Auth" },
-    { "id": "home", "label": "Home" },
-    { "id": "shop", "label": "Shop" },
-    { "id": "profile", "label": "Profile" },
-    { "id": "social", "label": "Social" },
-    { "id": "booking", "label": "Booking" }
+    { "id": "onboarding", "label": "Onboarding & Welcome" },
+    { "id": "auth", "label": "Auth, Passkey & 2FA" },
+    { "id": "home", "label": "Home & Dashboards" },
+    { "id": "shop", "label": "Shop, Cart & Checkout" },
+    { "id": "profile", "label": "Profile, Account & Settings" },
+    { "id": "social", "label": "Social Feed & Community" },
+    { "id": "booking", "label": "Booking & Scheduling" },
+    { "id": "fintech", "label": "Wallet, Transfers & Cards" },
+    { "id": "chat", "label": "Chat & Messaging" },
+    { "id": "media", "label": "Audio, Video & Player" },
+    { "id": "maps", "label": "Maps & Delivery Tracking" },
+    { "id": "fitness", "label": "Health, Workouts & Habits" },
+    { "id": "search", "label": "Search, Filters & Discover" },
+    { "id": "paywall", "label": "Paywalls, Plans & Billing" }
   ]
 }

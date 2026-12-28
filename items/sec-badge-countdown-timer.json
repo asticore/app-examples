@@ -1,0 +1,46 @@
+{
+  "format": "app-template",
+  "schemaVersion": 1,
+  "kind": "section",
+  "meta": {
+    "slug": "sec-badge-countdown-timer",
+    "title": "Flash Sale Countdown Pill Strip",
+    "category": "badges",
+    "categoryLabel": "Chips, Badges & Timelines",
+    "description": "Monospace hours/minutes/seconds urgency chip row.",
+    "tags": [
+      "badges",
+      "section",
+      "kotlin",
+      "swiftui",
+      "html"
+    ],
+    "platforms": [
+      "android-kotlin",
+      "ios-swiftui",
+      "web-html"
+    ]
+  },
+  "preview": {
+    "layout": "badges",
+    "badge": "COUNTDOWN",
+    "headline": "Flash Sale Countdown Pill Strip",
+    "subtitle": "Monospace hours/minutes/seconds urgency chip row.",
+    "kpiLabel": "Ends In",
+    "kpiVal": "07h : 42m : 19s",
+    "cta": "Shop Flash Sale",
+    "rows": [
+      [
+        "Offer",
+        "25% Off"
+      ],
+      [
+        "Code",
+        "FLASH25"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.badges\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun SecBadgeCountdownTimer(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"COUNTDOWN\") })\n            Text(\"Flash Sale Countdown Pill Strip\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Monospace hours/minutes/seconds urgency chip row.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Ends In\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"07h : 42m : 19s\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Offer\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"25% Off\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"Code\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"FLASH25\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Shop Flash Sale\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct SecBadgeCountdownTimerView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"COUNTDOWN\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Flash Sale Countdown Pill Strip\")\n                    .font(.title2.bold())\n\n                Text(\"Monospace hours/minutes/seconds urgency chip row.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Ends In\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"07h : 42m : 19s\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"Offer\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"25% Off\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"Code\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"FLASH25\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Shop Flash Sale\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Flash Sale Countdown Pill Strip</title>\n  <style>\n    :root { --ap-primary: #4f46e5; --ap-accent: #f59e0b; --ap-secondary: #0891b2; --ap-bg: #f4f6f8; --ap-surface: #ffffff; --ap-surface2: #eef2ff; --ap-text: #111827; --ap-muted: #64748b; --ap-border: #e2e8f0; }\n    * { box-sizing: border-box; }\n    body { margin: 0; padding: 18px; background: var(--ap-bg); color: var(--ap-text); font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; display: flex; justify-content: center; }\n    .ap-phone { width: 100%; max-width: 390px; background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 24px; padding: 16px; box-shadow: 0 12px 32px rgba(15,23,42,.08); }\n    .ap-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--ap-surface2); color: var(--ap-primary); }\n    .ap-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--ap-primary); color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; text-align: center; }\n    .ap-card { border: 1px solid var(--ap-border); border-radius: 14px; padding: 12px; margin-top: 10px; background: var(--ap-surface); }\n    .ap-muted { color: var(--ap-muted); font-size: 12px; }\n    \n  </style>\n</head>\n<body>\n  <div class=\"ap-phone\">\n<span class=\"ap-pill\">COUNTDOWN</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Flash Sale Countdown Pill Strip</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Monospace hours/minutes/seconds urgency chip row.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Ends In</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">07h : 42m : 19s</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Offer</span><strong>25% Off</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Code</span><strong>FLASH25</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#sec-badge-countdown-timer\">Shop Flash Sale</a></div>\n  </div>\n</body>\n</html>"
+}

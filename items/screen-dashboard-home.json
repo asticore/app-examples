@@ -6,7 +6,7 @@
     "slug": "screen-dashboard-home",
     "title": "Dashboard home screen",
     "category": "home",
-    "categoryLabel": "Home",
+    "categoryLabel": "Home & Dashboards",
     "description": "Mobile home overview with greeting header, 2×2 KPI metrics, activity list, and bottom tab bar.",
     "tags": [
       "home",
@@ -15,12 +15,14 @@
     ],
     "platforms": [
       "android-kotlin",
-      "ios-swiftui"
+      "ios-swiftui",
+      "web-html"
     ]
   },
   "preview": {
     "layout": "screen-dashboard"
   },
   "kotlin": "import androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.lazy.LazyColumn\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.unit.dp\n\n@OptIn(ExperimentalMaterial3Api::class)\n@Composable\nfun DashboardHomeScreen() {\n    Scaffold(\n        topBar = { TopAppBar(title = { Text(\"Good morning, Alex\") }) },\n        bottomBar = { AppBottomTabBar() }\n    ) { pad ->\n        LazyColumn(Modifier.fillMaxSize().padding(pad), contentPadding = PaddingValues(bottom = 24.dp)) {\n            item { AppKpiGrid() }\n            item { AppHeroBanner() }\n        }\n    }\n}",
-  "swift": "import SwiftUI\n\nstruct DashboardHomeScreen: View {\n    var body: some View {\n        NavigationStack {\n            ScrollView {\n                VStack(spacing: 8) {\n                    AppKpiGrid()\n                    AppHeroBanner()\n                }\n            }\n            .navigationTitle(\"Good morning, Alex\")\n        }\n    }\n}"
+  "swift": "import SwiftUI\n\nstruct DashboardHomeScreen: View {\n    var body: some View {\n        NavigationStack {\n            ScrollView {\n                VStack(spacing: 8) {\n                    AppKpiGrid()\n                    AppHeroBanner()\n                }\n            }\n            .navigationTitle(\"Good morning, Alex\")\n        }\n    }\n}",
+  "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Dashboard home screen</title>\n  <style>\n    :root { --ap-primary: #4f46e5; --ap-accent: #f59e0b; --ap-secondary: #0891b2; --ap-bg: #f4f6f8; --ap-surface: #ffffff; --ap-surface2: #eef2ff; --ap-text: #111827; --ap-muted: #64748b; --ap-border: #e2e8f0; }\n    * { box-sizing: border-box; }\n    body { margin: 0; padding: 18px; background: var(--ap-bg); color: var(--ap-text); font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; display: flex; justify-content: center; }\n    .ap-phone { width: 100%; max-width: 390px; background: var(--ap-surface); border: 1px solid var(--ap-border); border-radius: 24px; padding: 16px; box-shadow: 0 12px 32px rgba(15,23,42,.08); }\n    .ap-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--ap-surface2); color: var(--ap-primary); }\n    .ap-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--ap-primary); color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; text-align: center; }\n    .ap-card { border: 1px solid var(--ap-border); border-radius: 14px; padding: 12px; margin-top: 10px; background: var(--ap-surface); }\n    .ap-muted { color: var(--ap-muted); font-size: 12px; }\n    \n  </style>\n</head>\n<body>\n  <div class=\"ap-phone\">\n    <span class=\"ap-pill\">HOME</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:19px;\">Dashboard home screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;\">Mobile home overview with greeting header, 2×2 KPI metrics, activity list, and bottom tab bar.</p>\n    <div class=\"ap-card\">\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Screen Layout</span><strong>home</strong></div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">Platforms</span><strong>Android (Compose) · iOS (SwiftUI)</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#action\">Continue</a></div>\n  </div>\n</body>\n</html>"
 }

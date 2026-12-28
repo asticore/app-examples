@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "slug": "scr-fin-wallet-home",
+    "kind": "screen",
+    "category": "fintech",
+    "title": "Multi-Currency Wallet & Quick Actions Screen",
+    "description": "Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.",
+    "tags": [
+      "fintech",
+      "screen",
+      "kotlin",
+      "swiftui",
+      "html"
+    ]
+  },
+  "preview": {
+    "layout": "fintech",
+    "badge": "TREASURY",
+    "headline": "Multi-Currency Wallet & Quick Actions Screen",
+    "subtitle": "Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.",
+    "kpiLabel": "Total Cash",
+    "kpiVal": "$162,090.25",
+    "cta": "Send Transfer",
+    "rows": [
+      [
+        "USD Checking",
+        "$84,210"
+      ],
+      [
+        "4.95% Vault",
+        "$77,880"
+      ]
+    ]
+  },
+  "kotlin": "package com.asticore.appexamples.fintech\n\nimport androidx.compose.foundation.layout.*\nimport androidx.compose.foundation.shape.RoundedCornerShape\nimport androidx.compose.material3.*\nimport androidx.compose.runtime.*\nimport androidx.compose.ui.Modifier\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.dp\n\n@Composable\nfun ScrFinWalletHome(onAction: () -> Unit = {}) {\n    Surface(\n        modifier = Modifier.fillMaxWidth(),\n        color = MaterialTheme.colorScheme.background\n    ) {\n        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {\n            AssistChip(onClick = {}, label = { Text(\"TREASURY\") })\n            Text(\"Multi-Currency Wallet & Quick Actions Screen\", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)\n            Text(\"Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.\", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)\n            Card(shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()) {\n                Column(modifier = Modifier.padding(16.dp)) {\n                    Text(\"Total Cash\", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)\n                    Text(\"$162,090.25\", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.ExtraBold)\n                    Spacer(Modifier.height(8.dp))\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"USD Checking\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"$84,210\", fontWeight = FontWeight.SemiBold)\n                }\n                HorizontalDivider()\n                Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {\n                    Text(\"4.95% Vault\", color = MaterialTheme.colorScheme.onSurfaceVariant)\n                    Text(\"$77,880\", fontWeight = FontWeight.SemiBold)\n                }\n                }\n            }\n            Button(onClick = onAction, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {\n                Text(\"Send Transfer\")\n            }\n        }\n    }\n}",
+  "swift": "import SwiftUI\n\nstruct ScrFinWalletHomeView: View {\n    var onAction: () -> Void = {}\n\n    var body: some View {\n        ScrollView {\n            VStack(alignment: .leading, spacing: 14) {\n                Text(\"TREASURY\")\n                    .font(.caption.weight(.bold))\n                    .padding(.horizontal, 10)\n                    .padding(.vertical, 4)\n                    .background(Color.accentColor.opacity(0.14))\n                    .foregroundStyle(Color.accentColor)\n                    .clipShape(Capsule())\n\n                Text(\"Multi-Currency Wallet & Quick Actions Screen\")\n                    .font(.title2.bold())\n\n                Text(\"Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.\")\n                    .font(.subheadline)\n                    .foregroundStyle(.secondary)\n\n                VStack(alignment: .leading, spacing: 10) {\n                    Text(\"Total Cash\")\n                        .font(.caption.weight(.semibold))\n                        .foregroundStyle(Color.accentColor)\n                    Text(\"$162,090.25\")\n                        .font(.title3.bold())\n                HStack {\n                    Text(\"USD Checking\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"$84,210\").fontWeight(.semibold)\n                }\n                Divider()\n                HStack {\n                    Text(\"4.95% Vault\").foregroundStyle(.secondary)\n                    Spacer()\n                    Text(\"$77,880\").fontWeight(.semibold)\n                }\n                }\n                .padding(16)\n                .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))\n\n                Button(action: onAction) {\n                    Text(\"Send Transfer\")\n                        .fontWeight(.semibold)\n                        .frame(maxWidth: .infinity)\n                        .padding(.vertical, 12)\n                }\n                .buttonStyle(.borderedProminent)\n            }\n            .padding(16)\n        }\n    }\n}",
+  "html": "    <span class=\"ap-pill\">TREASURY</span>\n    <h2 style=\"margin:10px 0 4px 0;font-size:18px;line-height:1.3;\">Multi-Currency Wallet & Quick Actions Screen</h2>\n    <p class=\"ap-muted\" style=\"margin:0 0 12px 0;line-height:1.45;\">Neobank home screen showing total balance, USD/EUR/GBP pills, and Send/Add.</p>\n    <div class=\"ap-card\">\n      <div style=\"font-size:11px;font-weight:700;color:var(--ap-primary);text-transform:uppercase;\">Total Cash</div>\n      <div style=\"font-size:20px;font-weight:800;margin:2px 0 8px 0;\">$162,090.25</div>\n      <div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">USD Checking</span><strong>$84,210</strong></div><div style=\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ap-border);font-size:13px;\"><span style=\"color:var(--ap-muted);\">4.95% Vault</span><strong>$77,880</strong></div>\n    </div>\n    <div style=\"margin-top:14px;\"><a class=\"ap-btn\" style=\"width:100%;\" href=\"#scr-fin-wallet-home\">Send Transfer</a></div>"
+}
